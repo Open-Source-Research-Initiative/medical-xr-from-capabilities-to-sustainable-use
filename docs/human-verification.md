@@ -18,4 +18,4 @@ Report denominators separately: attempted, source accessed, complete required ex
 
 A later probability-based validation needs a prespecified frame, uncertainty/precision plan, justified sample size and independent methods/domain input. Missing evidence outside the inventory needs an independent search or sentinel-paper assessment; it cannot be measured from this corpus alone. A human result never silently overwrites initials: corrections need attributed, ordered evidence records and coordinator integration under the current workflow.
 
-Screening proceeds through the [issue-driven model workflow](screening-workflow.md), with required human scientific review after all model work and the final PI packet. This procedure and the blank schema prepare review; they perform no human reviews, draw no final sample and change no research labels.
+Screening proceeds through the [Terra-led model workflow](screening-workflow.md). Fable reviews the completed scientific packet, and the human maintainer records formal acceptance and publication authorization. Use this procedure and the blank schema to record any individual human source verification separately.
