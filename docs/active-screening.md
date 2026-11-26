@@ -6,6 +6,12 @@ The [B0229 checkpoint](https://github.com/Open-Source-Research-Initiative/medica
 
 Cole first authorized resumption from B0183/source audit 0217 on 15 November, including a new Sol actor with documented provenance. The November 17 instructions govern bounded issue work and checked provisional integration. Scientific conclusions, deeper extraction and eligibility-method changes require separate decisions.
 
+## 26 November local screening closure
+
+Both original assessments and a provisional adjudication are present for all 18,976 publication groups. The coordinator integrated the remaining 2,050 adjudications and accounted for the remaining 1,996 required per-record source audits. All five program-wide audits are closed. The final replay reproduced all 18,976 adjudications and the installed-manifest validator checked 28,569 referenced paths with zero errors. [Checkpoint counts and digests](../data/runs/2026-11-26/screening-complete.json)
+
+The provisional dispositions are 4,038 include, 8,244 exclude and 6,694 uncertain. Unresolved source access, report identity and eligibility remain documented. The full ledger and source receipts are saved in the research workspace. The revision 2 handoff binds 28 verified inputs for Claude Fable 5.2. Fable could not start the scientific review because CLI sign-in is required. Formal acceptance, human verification and feasibility extraction remain pending.
+
 ## 25 November local pause at B0332
 
 Cole paused the local research goal after the validated B0332 checkpoint. Both initial passes cover 18,976 publication groups. The local ledger contains 16,926 provisional adjudications, with 2,050 remaining across 41 batches and 1,996 required source audits unperformed. Five program-wide audits and human verification remain pending. Additional work prepared for later batches remains in staging. The published B0229 record and the November 13 archive retain their original scope. [Local pause summary](../data/runs/2026-11-25/B0332-local-pause.json)

@@ -20,7 +20,7 @@ The November 13 evidence release preserves the pause after B0182/audit 0216; it 
 | Publication-checker review | Agent investigation, repair and synthetic regression validation |
 | Repository remediation acceptance | Accepted at `c9f1949`; merged as `71cb2bb` |
 | Current provisional model work | Authorized through bounded issues; model/source checks and required CI apply |
-| Fable scientific review | Pending until all screening work, audits and the immutable packet are complete |
+| Fable scientific review | Revision 2 packet ready after local screening and audit closure. CLI sign-in required. [26 November checkpoint](active-screening.md#26-november-local-screening-closure) |
 | Formal acceptance and publication authorization | Pending a recorded human maintainer decision on the reviewed packet |
 | Measurement-framework scientific approval | Draft; pending human methods review |
 | Source-based human study verification | 0 documented; procedure and blank template prepared |

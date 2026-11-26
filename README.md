@@ -10,7 +10,7 @@ The intended contribution is a traceable map connecting technologies, medical ta
 
 This question is locked. The work synthesizes published evidence and technology histories; it recruits no patients and delivers no care.
 
-**Status | Provisional screening.** Both original passes cover all 18,976 publication groups. The [published B0229 checkpoint](https://github.com/Open-Source-Research-Initiative/medical-xr-from-capabilities-to-sustainable-use/pull/64) covers 12,576 groups. The [B0332 local pause summary](docs/active-screening.md#25-november-local-pause-at-b0332) records 16,926 groups in the coordinator's validated ledger. The [Terra-led screening workflow](docs/screening-workflow.md) describes the review roles. The [November 13 archive and tables](docs/checkpoint.md) remain a separate dated snapshot.
+**Status | Provisional screening complete locally.** Both original passes and provisional adjudication cover all 18,976 publication groups. The [26 November checkpoint](docs/active-screening.md#26-november-local-screening-closure) records all five audit closures and the pending scientific review. The [published B0229 checkpoint](https://github.com/Open-Source-Research-Initiative/medical-xr-from-capabilities-to-sustainable-use/pull/64) covers 12,576 groups. The [November 13 archive and tables](docs/checkpoint.md) remain a separate dated snapshot.
 
 ## Start here
 
