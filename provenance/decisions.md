@@ -54,3 +54,13 @@ The supplied strict review assessed baseline 8c92a767d1170feb37f7fd3162bcf652cab
 ## 17 November2026: issue-driven models, then final PI review
 
 Cole instructed that screening be split into public contributor issues and work begin through them. Required human review moves to one final PI review/sign-off after all model work and the immutable packet are complete. The [recorded scope](issue-workflow-2026-11-17.json) is prospective: it does not retroactively claim review, change eligibility, replace originals or authorize scientific conclusions. Checked provisional records and tooling may be integrated under that standing instruction; their model review is not human acceptance. The final PI decision names the exact packet/revision and remains pending. This is a project-specific review-timing difference from the pinned OSRI baseline, not an organization-wide policy change.
+
+## 25 November 2026: Terra-led screening and Fable scientific review
+
+Cole assigned most screening and audit work to GPT-6.1 Terra, including multiple Terra reviewers and adversarial prompts where useful. GPT-6.2 Sol adjudicates exceptionally unclear cases. Astra is retired from new assignments. Cole shifted the PI's final scientific review responsibilities to Claude Fable 5.2, which reviews the finished packet and records its disposition recommendation. The human maintainer records formal acceptance and publication authorization under the project's pinned OSRI standard.
+
+This prospective workflow change starts from the integrated B0229 checkpoint. The [workflow](../docs/screening-workflow.md) specifies how to reconcile staged work and reassign outstanding Astra referrals. Existing decisions, reviewer attribution, eligibility rules and audit obligations are preserved. Adoption of the workflow records no new scientific review or approval.
+
+## 30 November 2026 full-text checkpoint
+
+Cole authorized full-text reading of the 4,038 provisional includes and targeted re-review of 3,835 uncertain records provisionally classified as empirical. GPT-6.2 Sol handled the include lane and GPT-6.1 Terra handled the uncertain lane. Cole then requested a pause, the public OSRI handoff and calls for collaborators. The [methods and checkpoint](../docs/full-text-review.md) record the sealed counts, source and review limits, and remaining work. The publication covers the authored methods and aggregate checkpoint. Record-level source material remains in the research workspace. The scientific recommendation and human maintainer decision retain their separate status.

@@ -10,13 +10,13 @@ The intended contribution is a traceable map connecting technologies, medical ta
 
 This question is locked. The work synthesizes published evidence and technology histories; it recruits no patients and delivers no care.
 
-**Status: issue-driven provisional model screening; final PI review follows all model work.** Both original passes cover all 18,976 publication groups. The [17 November work map](data/runs/2026-11-17/README.md) records 11,076 integrated adjudications and 7,900 pending IDs in 35 contributor packages. [Choose an issue](https://github.com/Open-Source-Research-Initiative/medical-xr-from-capabilities-to-sustainable-use/issues/9) and read the [model-to-PI workflow](docs/screening-workflow.md). No acceleration finding or human-verified records are claimed. The [November13 archive and tables](docs/checkpoint.md) remain frozen.
+**Status | Full-text review paused after Wave 55.** Both original passes and provisional adjudication cover all 18,976 publication groups. The next phase assessed 5,500 of 7,873 queued IDs and reached substantive full text for 3,678. [Full-text methods and checkpoint](docs/full-text-review.md) · [26 November screening closure](docs/active-screening.md#26-november-local-screening-closure) · [November 13 evidence release](docs/checkpoint.md)
 
 ## Start here
 
 **New to the project?** Follow the [five-minute guide](docs/quickstart.md) for browser reading, local setup and your first contribution.
 
-**Contributing to screening?** Claim a bounded [work package](data/runs/2026-11-17/README.md). Required human scientific review is at final PI sign-off; voluntary source-first checks follow the [human procedure](docs/human-verification.md) and must disclose any AI exposure.
+**Contributing?** We welcome clinical and XR engineering review, evidence synthesis, device-history work and prospective coauthors. [Call for collaborators](https://github.com/Open-Source-Research-Initiative/medical-xr-from-capabilities-to-sustainable-use/issues/66) · [Exact-source and human review work](https://github.com/Open-Source-Research-Initiative/medical-xr-from-capabilities-to-sustainable-use/issues/65)
 
 This is the research repository for **Medical XR: from capabilities to sustainable use**. The files below hold the research record. Use [Issues](https://github.com/Open-Source-Research-Initiative/medical-xr-from-capabilities-to-sustainable-use/issues) for tasks and [Pull requests](https://github.com/Open-Source-Research-Initiative/medical-xr-from-capabilities-to-sustainable-use/pulls) to propose changes. Browse other studies in the [OSRI research directory](https://github.com/Open-Source-Research-Initiative/osri/blob/main/projects/README.md).
 

@@ -1,0 +1,22 @@
+{
+  "checkpoint": "B0332",
+  "checkpoint_date": "2026-11-25",
+  "scope": "Aggregate summary of the validated local provisional screening ledger",
+  "goal_status": "PAUSED_BY_USER",
+  "canonical_manifest_sha256": "a1eb535c3fb111bb3d71496a973d5a680f223ffaec1da18b152fbd68131d6d76",
+  "adjudicated_projection_sha256": "c87d4b05397fc9d14956dcdc123edc4d550f972b9e9896b50232c2854035ffb2",
+  "publication_groups": 18976,
+  "pass_a_completed": 18976,
+  "pass_b_completed": 18976,
+  "provisionally_adjudicated_groups": 16926,
+  "pending_adjudication_groups": 2050,
+  "pending_batches": 41,
+  "unperformed_required_source_audits": 1996,
+  "pending_program_wide_audits": 5,
+  "pending_original_reviewer_note_considerations": 224,
+  "human_verified_groups": 0,
+  "validated_manifest_paths": 27937,
+  "validation_errors": 0,
+  "scientific_pi_review": "PENDING",
+  "limitations": "The local ledger, staged receipts and source artifacts remain in the research workspace. Counts and hashes describe the coordinator's checkpoint. The November 13 evidence archive and published B0229 record retain their earlier scope."
+}

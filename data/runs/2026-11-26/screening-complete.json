@@ -1,0 +1,33 @@
+{
+  "checkpoint_date": "2026-11-26",
+  "scope": "Aggregate summary of the validated local provisional screening ledger",
+  "canonical_manifest_sha256": "db7fb6ac42d0bfd36541f5985bfd7ab2d72d02679badda14561c49ee3982eac0",
+  "publication_groups": 18976,
+  "pass_a_completed": 18976,
+  "pass_b_completed": 18976,
+  "provisionally_adjudicated_groups": 18976,
+  "provisional_dispositions": {
+    "INCLUDE": 4038,
+    "EXCLUDE": 8244,
+    "UNCERTAIN": 6694
+  },
+  "pending_adjudication_groups": 0,
+  "unperformed_required_source_audits": 0,
+  "program_wide_audits_closed": [
+    "medical scope",
+    "date window",
+    "integrity",
+    "context and source accounting",
+    "source-derived publication year"
+  ],
+  "human_verified_groups": 0,
+  "validated_manifest_paths": 28569,
+  "validation_errors": 0,
+  "scientific_review": {
+    "assigned_model": "claude-fable-5-2",
+    "state": "PENDING",
+    "packet_revision": 2,
+    "packet_manifest_sha256": "549acf7400871276595b97ee9b2c12b40f9d85923be91768a03d0c884cdb7d45",
+    "packet_inputs_verified": 28
+  }
+}

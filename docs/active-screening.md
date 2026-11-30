@@ -1,10 +1,28 @@
-# Screening work: 17 November 2026
+# Screening work and dated checkpoints
 
-Screening is organized through [tracker #9](https://github.com/Open-Source-Research-Initiative/medical-xr-from-capabilities-to-sustainable-use/issues/9), with 35 bounded source packages open to contributors. Cole's 17 November instruction authorizes checked provisional model work through these issues. Required human scientific review follows completion of all model work, prescribed audits and the final PI packet. Read the [review sequence and contribution procedure](screening-workflow.md) before claiming work.
+Screening is organized through [tracker #9](https://github.com/Open-Source-Research-Initiative/medical-xr-from-capabilities-to-sustainable-use/issues/9). Follow the [25 November workflow](screening-workflow.md) for new assignments. GPT-6.1 Terra leads screening, GPT-6.2 Sol adjudicates exceptional ambiguity, and Claude Fable 5.2 leads final scientific review.
 
-Cole first authorized resumption from B0183/source audit 0217 on 15 November, including a new Sol actor with documented provenance. The subsequently paused persistent goal was cleared. The current authorization is bounded issue work; no persistent goal is active. Neither instruction approves scientific conclusions, deeper extraction or a replacement eligibility method.
+The [B0229 checkpoint](https://github.com/Open-Source-Research-Initiative/medical-xr-from-capabilities-to-sustainable-use/pull/64) records 12,576 integrated publication groups, 6,400 pending adjudications and zero human-verified records. The transition starts from this ledger and accounts for already saved work in B0230–B0232.
 
-## Dated checkpoint
+Cole first authorized resumption from B0183/source audit 0217 on 15 November, including a new Sol actor with documented provenance. The November 17 instructions govern bounded issue work and checked provisional integration. Scientific conclusions, deeper extraction and eligibility-method changes require separate decisions.
+
+## 30 November full-text checkpoint
+
+The full-text review is paused after Wave 55. The sealed ledger contains 5,500 assessments of 7,873 queued publication IDs, including 3,678 substantive full-text reads. [Methods, limits and handoff](full-text-review.md)
+
+Fable 5.2 supplied a scientific recommendation and two addenda on 29 November. The recommendation supports a descriptive map of the inherited export, with provisional includes and uncertain records separate and unresolved report pairs handled by a conservative counting rule. Formal maintainer acceptance, report-level human verification and feasibility extraction are separate pending steps. [Scientific review tracker](https://github.com/Open-Source-Research-Initiative/medical-xr-from-capabilities-to-sustainable-use/issues/22)
+
+## 26 November local screening closure
+
+Both original assessments and a provisional adjudication are present for all 18,976 publication groups. The coordinator integrated the remaining 2,050 adjudications and accounted for the remaining 1,996 required per-record source audits. All five program-wide audits are closed. The final replay reproduced all 18,976 adjudications and the installed-manifest validator checked 28,569 referenced paths with zero errors. [Checkpoint counts and digests](../data/runs/2026-11-26/screening-complete.json)
+
+The provisional dispositions are 4,038 include, 8,244 exclude and 6,694 uncertain. Unresolved source access, report identity and eligibility remain documented. The full ledger and source receipts are saved in the research workspace. The revision 2 handoff binds 28 verified inputs for Claude Fable 5.2. At the 26 November checkpoint the review was awaiting CLI sign-in.
+
+## 25 November local pause at B0332
+
+Cole paused the local research goal after the validated B0332 checkpoint. Both initial passes cover 18,976 publication groups. The local ledger contains 16,926 provisional adjudications, with 2,050 remaining across 41 batches and 1,996 required source audits unperformed. Five program-wide audits and human verification remain pending. Additional work prepared for later batches remains in staging. The published B0229 record and the November 13 archive retain their original scope. [Local pause summary](../data/runs/2026-11-25/B0332-local-pause.json)
+
+## 17 November checkpoint
 
 The [17 November checkpoint](../data/runs/2026-11-17/checkpoint.json) describes the validated canonical manifest `bdbd5bd5364d2e7df2a13e8d54728aa696f93a953bb1c0407cbc0770e4738a00`. This is a saved checkpoint, not a live counter. Saved results awaiting integration are not counted as completed adjudications.
 
@@ -28,7 +46,7 @@ The 15 November scientific actor **Adjudicator_Sol_resume_20261115**, configured
 
 The locked question, method **0.4.6**, addenda **01–04** and capability codebook **0.2** remain operative. Preserve complete original records, actual or unknown authors/models, memberships, correction order and fixed audit samples. Source adjudication deliberately reads both original passes; it is exposed adjudication. Complete source reading, attributed access limits and exact-ID/hash-linked note consideration add no AI, cost, comparator, language, headset or full-text-availability eligibility gate.
 
-The coordinator alone integrates checked results through a separately versioned identity-aware path. The old watcher remains stopped. Identity/hash/membership checks and source accounting are model or software checks, not human verification. The [17 November workflow](screening-workflow.md) records the project-specific review-timing difference under pinned OSRI-0.1.0: provisional integration may proceed after required checks under Cole's standing instruction; actual PI scientific acceptance is reserved for the completed packet.
+The coordinator alone integrates checked results through a separately versioned identity-aware path. The old watcher remains stopped. Identity/hash/membership checks and source accounting are model or software checks, not human verification. The 17 November standing instruction authorizes checked provisional integration. The [current workflow](screening-workflow.md) assigns final scientific review to Fable and records the human maintainer's formal decision separately under pinned OSRI-0.1.0.
 
 ## Which data version am I viewing?
 
@@ -36,6 +54,6 @@ The [November 13 archive and 43 CSV tables](../data/README.md) remain unchanged 
 
 The [17 November work map](../data/runs/2026-11-17/README.md) adds exact remaining publication IDs, issue assignments and hashes for each batch's five frozen inputs. Those inputs can be reconstructed from the original public archive using `scripts/prepare_screening_packet.py`. Artifact-presence flags describe saved files, not accepted results or proof of source reading.
 
-The newer checkpoint reports 25,136 validated hash references with zero errors in the coordinator's local manifest check. It is a summary, not the complete resumed decisions, rationales, captures or integration code. Those newer artifacts are absent from the November 13 archive and need a versioned accessible package with its own checks and provenance. A manifest hash alone does not let collaborators reproduce the resumed science.
+The 17 November checkpoint reports 25,136 validated hash references with zero errors in the coordinator's local manifest check. It is a summary, not the complete resumed decisions, rationales, captures or integration code. Those newer artifacts are absent from the November 13 archive and need a versioned accessible package with its own checks and provenance. A manifest hash alone does not let collaborators reproduce the resumed science.
 
-To help now, follow [Join the project](join-the-project.md). Required PI review is tracked in [issue #22](https://github.com/Open-Source-Research-Initiative/medical-xr-from-capabilities-to-sustainable-use/issues/22); it remains pending. Voluntary human source-first work must follow the [human procedure](human-verification.md), disclose exposure and remain separately attributable.
+To help now, follow [Join the project](join-the-project.md). The final packet review and formal decision are pending in [issue #22](https://github.com/Open-Source-Research-Initiative/medical-xr-from-capabilities-to-sustainable-use/issues/22). Voluntary human source-first work must follow the [human procedure](human-verification.md), disclose exposure and remain separately attributable.
