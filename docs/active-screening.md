@@ -6,11 +6,17 @@ The [B0229 checkpoint](https://github.com/Open-Source-Research-Initiative/medica
 
 Cole first authorized resumption from B0183/source audit 0217 on 15 November, including a new Sol actor with documented provenance. The November 17 instructions govern bounded issue work and checked provisional integration. Scientific conclusions, deeper extraction and eligibility-method changes require separate decisions.
 
+## 30 November full-text checkpoint
+
+The full-text review is paused after Wave 55. The sealed ledger contains 5,500 assessments of 7,873 queued publication IDs, including 3,678 substantive full-text reads. [Methods, limits and handoff](full-text-review.md)
+
+Fable 5.2 supplied a scientific recommendation and two addenda on 29 November. The recommendation supports a descriptive map of the inherited export, with provisional includes and uncertain records separate and unresolved report pairs handled by a conservative counting rule. Formal maintainer acceptance, report-level human verification and feasibility extraction are separate pending steps. [Scientific review tracker](https://github.com/Open-Source-Research-Initiative/medical-xr-from-capabilities-to-sustainable-use/issues/22)
+
 ## 26 November local screening closure
 
 Both original assessments and a provisional adjudication are present for all 18,976 publication groups. The coordinator integrated the remaining 2,050 adjudications and accounted for the remaining 1,996 required per-record source audits. All five program-wide audits are closed. The final replay reproduced all 18,976 adjudications and the installed-manifest validator checked 28,569 referenced paths with zero errors. [Checkpoint counts and digests](../data/runs/2026-11-26/screening-complete.json)
 
-The provisional dispositions are 4,038 include, 8,244 exclude and 6,694 uncertain. Unresolved source access, report identity and eligibility remain documented. The full ledger and source receipts are saved in the research workspace. The revision 2 handoff binds 28 verified inputs for Claude Fable 5.2. Fable could not start the scientific review because CLI sign-in is required. Formal acceptance, human verification and feasibility extraction remain pending.
+The provisional dispositions are 4,038 include, 8,244 exclude and 6,694 uncertain. Unresolved source access, report identity and eligibility remain documented. The full ledger and source receipts are saved in the research workspace. The revision 2 handoff binds 28 verified inputs for Claude Fable 5.2. At the 26 November checkpoint the review was awaiting CLI sign-in.
 
 ## 25 November local pause at B0332
 

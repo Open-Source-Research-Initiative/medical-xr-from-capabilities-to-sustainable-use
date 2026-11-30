@@ -1,0 +1,23 @@
+{
+  "checkpoint_date": "2026-11-30",
+  "status": "PAUSED_AT_CHECKPOINT",
+  "unit": "original publication ID",
+  "last_sealed_wave": 55,
+  "queue_by_lane": {
+    "provisional_include_gpt_6_2_sol": 4038,
+    "empirical_uncertain_gpt_6_1_terra": 3835
+  },
+  "total_queued": 7873,
+  "assessed": 5500,
+  "awaiting_first_assessment": 2373,
+  "full_text_read": 3678,
+  "assessed_without_full_text": 1822,
+  "full_text_read_but_decision_unresolved": 603,
+  "remaining_full_text_reads": 4195,
+  "decision_counts": {
+    "UNRESOLVED": 2425,
+    "EXCLUDE": 511,
+    "ADVANCE": 2564
+  },
+  "human_verified": 0
+}

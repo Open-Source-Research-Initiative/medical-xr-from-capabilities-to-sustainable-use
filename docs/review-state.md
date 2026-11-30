@@ -1,6 +1,6 @@
 # Review and acceptance state
 
-**Current instruction, 25 November.** The [Terra-led workflow](screening-workflow.md) assigns routine and specialist work to GPT-6.1 Terra, exceptional adjudication to GPT-6.2 Sol, and final scientific review to Claude Fable 5.2. The 17 November standing instruction continues to authorize checked provisional integration. [Issue #22](https://github.com/Open-Source-Research-Initiative/medical-xr-from-capabilities-to-sustainable-use/issues/22) tracks the pending Fable review and the human maintainer's formal decision for the exact packet.
+The [Terra-led screening workflow](screening-workflow.md) assigns routine and specialist work to GPT-6.1 Terra and exceptional adjudication to GPT-6.2 Sol. The later [full-text phase](full-text-review.md) uses separate Sol and Terra queues. Fable 5.2 supplied the screening packet recommendation on 29 November. [Issue #22](https://github.com/Open-Source-Research-Initiative/medical-xr-from-capabilities-to-sustainable-use/issues/22) tracks the recommendation and the human maintainer's formal decision for the exact packet.
 
 **Earlier exact repository approvals:** Cole approved [PR #8](https://github.com/Open-Source-Research-Initiative/medical-xr-from-capabilities-to-sustainable-use/pull/8) at `1feeb887d1e74b66bdefddc08b847743caf2d805` for the dated resumption status. Before that, Cole approved [PR #7](https://github.com/Open-Source-Research-Initiative/medical-xr-from-capabilities-to-sustainable-use/pull/7) at `1e16eae376ecc6185e369d475655f7b45c77e077`; it merged as `8b15bc3ea07f58ec8609d837a4ac4015ad8947fd` on 15 November 2026. [Post-merge Linux/Windows checks passed](https://github.com/Open-Source-Research-Initiative/medical-xr-from-capabilities-to-sustainable-use/actions/runs/43752124955). Earlier [PR #6](https://github.com/Open-Source-Research-Initiative/medical-xr-from-capabilities-to-sustainable-use/pull/6), accepted at `18932a46f9dafa363493c49fb1a6c629085822ee`, supplied public data access. These approvals cover those exact revisions, not scientific conclusions or later PI acceptance.
 
@@ -20,7 +20,7 @@ The November 13 evidence release preserves the pause after B0182/audit 0216; it 
 | Publication-checker review | Agent investigation, repair and synthetic regression validation |
 | Repository remediation acceptance | Accepted at `c9f1949`; merged as `71cb2bb` |
 | Current provisional model work | Authorized through bounded issues; model/source checks and required CI apply |
-| Fable scientific review | Revision 2 packet ready after local screening and audit closure. CLI sign-in required. [26 November checkpoint](active-screening.md#26-november-local-screening-closure) |
+| Fable scientific review | Recommendation and two addenda received on 29 November. [Current screening status](active-screening.md#30-november-full-text-checkpoint) |
 | Formal acceptance and publication authorization | Pending a recorded human maintainer decision on the reviewed packet |
 | Measurement-framework scientific approval | Draft; pending human methods review |
 | Source-based human study verification | 0 documented; procedure and blank template prepared |
