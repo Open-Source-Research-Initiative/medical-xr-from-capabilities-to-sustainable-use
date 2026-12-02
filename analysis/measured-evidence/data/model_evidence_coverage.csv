@@ -1,0 +1,51 @@
+model,medical_publications,external_sources,external_observations
+Apple Vision Pro,6,4,7
+Augmedics xvision,2,0,0
+Epson Moverio,4,0,0
+Google Cardboard,16,0,0
+Google Daydream View,2,0,0
+HP Reverb,1,0,0
+HP Reverb G2,14,0,0
+HTC Vive (model unspecified),155,0,0
+HTC Vive Cosmos,5,0,0
+HTC Vive Focus (model unspecified),4,0,0
+HTC Vive Focus 3,16,0,0
+HTC Vive Pro,93,2,3
+HTC Vive Pro 2,19,0,0
+HTC Vive Pro Eye,66,3,10
+HoloLens (generation unspecified),68,0,0
+Lenovo Mirage Solo,2,0,0
+Magic Leap (model unspecified),9,0,0
+Magic Leap 2,10,2,4
+Magic Leap One,11,1,1
+Merge VR,1,0,0
+Meta Quest 2,353,13,68
+Meta Quest 3,78,7,20
+Meta Quest 3S,6,0,0
+Meta Quest Pro,19,3,7
+Microsoft HoloLens 1,13,1,2
+Microsoft HoloLens 2,167,9,24
+Oculus Go,67,4,7
+Oculus Quest 1,11,3,4
+Oculus Rift (model unspecified),74,0,0
+Oculus Rift CV1,8,1,2
+Oculus Rift DK1,2,0,0
+Oculus Rift DK2,7,1,1
+Oculus Rift S,42,2,6
+Pico (model unspecified),11,0,0
+Pico 4,14,0,0
+Pico 4 Enterprise,5,0,0
+Pico G2,5,0,0
+Pico G2 4K,24,0,0
+Pico Neo 2,7,0,0
+Pico Neo 3,19,0,0
+Quest (model unspecified),56,0,0
+Samsung Gear VR,38,0,0
+Samsung Odyssey,8,0,0
+Shinecon headset,8,0,0
+Sony PlayStation VR,2,0,0
+VR BOX,7,0,0
+Valve Index,16,1,8
+Varjo XR-3,3,1,3
+Vive Pro Eye II (as reported),1,0,0
+Vuzix AV,1,0,0

@@ -1,0 +1,33 @@
+device,matched_model,scope
+Acer WMR,\N,No specific matching label in the current medical device register.
+Apple Vision Pro,Apple Vision Pro,"Same marketed model label only. Software, accessories, revision and task can differ."
+Google Pixel (phone in VR holder),\N,No specific matching label in the current medical device register.
+HTC VIVE Pro Eye,HTC Vive Pro Eye,"Same marketed model label only. Software, accessories, revision and task can differ."
+HTC VIVE XR Elite,\N,No specific matching label in the current medical device register.
+HTC Vive,\N,Original device in benchmark. The available medical label has unspecified model.
+HTC Vive Pro,HTC Vive Pro,"Same marketed model label only. Software, accessories, revision and task can differ."
+HTC Vive Pro Eye,HTC Vive Pro Eye,"Same marketed model label only. Software, accessories, revision and task can differ."
+HTC Vive Pro with Ultraleap Leap Motion sensor,\N,Accessory-dependent hand tracking. Base headset alone is insufficient.
+HTC Vive XR Elite,\N,No specific matching label in the current medical device register.
+Magic Leap 2,Magic Leap 2,"Same marketed model label only. Software, accessories, revision and task can differ."
+Magic Leap One,Magic Leap One,"Same marketed model label only. Software, accessories, revision and task can differ."
+Meta Quest 2,Meta Quest 2,"Same marketed model label only. Software, accessories, revision and task can differ."
+Meta Quest 3,Meta Quest 3,"Same marketed model label only. Software, accessories, revision and task can differ."
+Meta Quest Pro,Meta Quest Pro,"Same marketed model label only. Software, accessories, revision and task can differ."
+Microsoft HoloLens (first generation),Microsoft HoloLens 1,"Same marketed model label only. Software, accessories, revision and task can differ."
+Microsoft HoloLens 2,Microsoft HoloLens 2,"Same marketed model label only. Software, accessories, revision and task can differ."
+Oculus Go,Oculus Go,"Same marketed model label only. Software, accessories, revision and task can differ."
+Oculus Quest,Oculus Quest 1,"Same marketed model label only. Software, accessories, revision and task can differ."
+Oculus Quest (first generation),Oculus Quest 1,"Same marketed model label only. Software, accessories, revision and task can differ."
+Oculus Quest 2,Meta Quest 2,"Same marketed model label only. Software, accessories, revision and task can differ."
+Oculus Rift CV1,Oculus Rift CV1,"Same marketed model label only. Software, accessories, revision and task can differ."
+Oculus Rift DK2,Oculus Rift DK2,"Same marketed model label only. Software, accessories, revision and task can differ."
+Oculus Rift S,Oculus Rift S,"Same marketed model label only. Software, accessories, revision and task can differ."
+Samsung Gear VR Innovator Edition with Galaxy S6 Edge,\N,No specific matching label in the current medical device register.
+Samsung Gear VR with Galaxy S8,\N,No specific matching label in the current medical device register.
+Samsung Odyssey,\N,The medical matcher permits Odyssey and Odyssey+ in the same group.
+Sony PlayStation VR2,\N,No specific matching label in the current medical device register.
+Valve Index,Valve Index,"Same marketed model label only. Software, accessories, revision and task can differ."
+Varjo VR-2,\N,No specific matching label in the current medical device register.
+Varjo XR-3,Varjo XR-3,"Same marketed model label only. Software, accessories, revision and task can differ."
+XREAL Air 2 Ultra with Beam Pro,\N,No specific matching label in the current medical device register.

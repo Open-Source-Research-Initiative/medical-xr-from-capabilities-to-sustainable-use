@@ -1,0 +1,21 @@
+medical_family_label,device,scope
+HTC Vive (model unspecified),HTC VIVE Pro Eye,The medical report identifies the Vive family. Check the original apparatus and accessories before applying any result for a tested configuration.
+HTC Vive (model unspecified),HTC VIVE XR Elite,The medical report identifies the Vive family. Check the original apparatus and accessories before applying any result for a tested configuration.
+HTC Vive (model unspecified),HTC Vive,The medical report identifies the Vive family. Check the original apparatus and accessories before applying any result for a tested configuration.
+HTC Vive (model unspecified),HTC Vive Pro,The medical report identifies the Vive family. Check the original apparatus and accessories before applying any result for a tested configuration.
+HTC Vive (model unspecified),HTC Vive Pro Eye,The medical report identifies the Vive family. Check the original apparatus and accessories before applying any result for a tested configuration.
+HTC Vive (model unspecified),HTC Vive Pro with Ultraleap Leap Motion sensor,The medical report identifies the Vive family. Check the original apparatus and accessories before applying any result for a tested configuration.
+HTC Vive (model unspecified),HTC Vive XR Elite,The medical report identifies the Vive family. Check the original apparatus and accessories before applying any result for a tested configuration.
+HoloLens (generation unspecified),Microsoft HoloLens (first generation),The medical generation is unresolved. Both HoloLens generations are available for contextual lookup.
+HoloLens (generation unspecified),Microsoft HoloLens 2,The medical generation is unresolved. Both HoloLens generations are available for contextual lookup.
+Oculus Rift (model unspecified),Oculus Rift CV1,The medical report identifies Rift. The commercial test specifies a particular hardware revision; confirm it in the original apparatus description.
+Oculus Rift (model unspecified),Oculus Rift DK2,The medical report identifies Rift. The commercial test specifies a particular hardware revision; confirm it in the original apparatus description.
+Oculus Rift (model unspecified),Oculus Rift S,The medical report identifies Rift. The commercial test specifies a particular hardware revision; confirm it in the original apparatus description.
+Quest (model unspecified),Meta Quest 2,"The medical generation is unresolved. Quest generations have different displays, tracking systems and software."
+Quest (model unspecified),Meta Quest 3,"The medical generation is unresolved. Quest generations have different displays, tracking systems and software."
+Quest (model unspecified),Meta Quest Pro,"The medical generation is unresolved. Quest generations have different displays, tracking systems and software."
+Quest (model unspecified),Oculus Quest,"The medical generation is unresolved. Quest generations have different displays, tracking systems and software."
+Quest (model unspecified),Oculus Quest (first generation),"The medical generation is unresolved. Quest generations have different displays, tracking systems and software."
+Quest (model unspecified),Oculus Quest 2,"The medical generation is unresolved. Quest generations have different displays, tracking systems and software."
+Samsung Gear VR,Samsung Gear VR Innovator Edition with Galaxy S6 Edge,The test identifies a Gear VR phone configuration. Confirm the phone and headset edition in the individual medical report before comparing performance.
+Samsung Gear VR,Samsung Gear VR with Galaxy S8,The test identifies a Gear VR phone configuration. Confirm the phone and headset edition in the individual medical report before comparing performance.

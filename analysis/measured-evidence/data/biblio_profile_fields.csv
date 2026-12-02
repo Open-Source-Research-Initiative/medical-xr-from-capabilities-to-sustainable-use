@@ -1,0 +1,9 @@
+indicator,status,basis
+Article vs review CPP / t test,unavailable,WoS DT distinguishing original articles from reviews is absent. RIS JOUR does not distinguish the groups.
+Core vs noncore CPP,observed citation subset,Bradford source-title classes from biblio_bradford_publications. Missing or conflicting citations omitted. Dates of citation accrual are not normalized; paper specifies a two-sample test without a variance assumption.
+Document types,RIS proxy,"RIS TY has one source tag per export record. JOUR includes multiple WoS document classes. Mixed TY values within a publication group are shown together. WoS DT was absent, including Article plus Proceedings Paper double tags."
+Most-cited publications,observed citation subset,WoS Core Collection Times Cited in N1. Missing or conflicting counts are unranked. Equal counts share competition rank including ties at tenth place. Order within ties by publication_id for a stable display.
+Publication language,partially available,RIS LA is available for some export files. Unrecorded language contributes to the cohort denominator.
+Publication year,available,WoS RIS PY and the frozen source-year grouping. The pre-export query and November 2026 freeze are documented. Final export filters are unresolved.
+Research areas and area-specific CPP / ANOVA,unavailable,"No WoS SC or WC field. WE identifies a WoS index or edition, not a subject area. The six original area rankings and reverse-priority article assignment cannot be reproduced from this export."
+Simulation keyword articles (Yeung Table 7),RIS keyword proxy,"Whole RIS KW equals simulation ignoring case and extra whitespace. Distinct KW provenance is unavailable, including the author keyword vs Keywords Plus split. Missing keywords leave membership unknown."

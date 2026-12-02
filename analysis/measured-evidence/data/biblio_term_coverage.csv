@@ -1,0 +1,4 @@
+analysis,groups,with_input,with_citations,threshold,unit,limits
+RIS keywords,10277,8328,8328,11,groups with KW,"RIS KW cannot distinguish author keywords from indexing keywords. Three XR search labels, including their hyphenated spellings, are hidden in the display."
+abstract trend topics,10277,9937,8358,5,groups with AB,"Five-publication minimum. Year is the rounded occurrence-weighted median, not annual frequency rank."
+title and abstract phrases,10277,10277,8650,52,groups with title or abstract,"VOSviewer uses one document per group. Abstracts present in 9,937 groups."

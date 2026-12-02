@@ -1,0 +1,21 @@
+historical_ranking,keyword,historic_n,historic_cpp
+highest CPP,"education, medical",9,56.6
+highest CPP,fear,9,45.2
+highest CPP,hemiparesis,9,83.1
+highest CPP,hemiplegia,10,54.8
+highest CPP,laparoscopic,9,54.8
+highest CPP,laparoscopic skills,9,74.4
+highest CPP,motor control,21,46.3
+highest CPP,optical flow,9,104.8
+highest CPP,patient simulation,13,78.0
+highest CPP,research,10,60.4
+highest frequency,education,263,15.9
+highest frequency,laparoscopy,145,22.5
+highest frequency,medical education,209,16.1
+highest frequency,parkinson's disease,126,17.1
+highest frequency,rehabilitation,357,13.9
+highest frequency,simulation,399,19.3
+highest frequency,stroke,211,11.8
+highest frequency,surgery,104,18.3
+highest frequency,technology,109,9.5
+highest frequency,training,259,21.0

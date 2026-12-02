@@ -1,0 +1,13 @@
+model,medical_publications,external_sources,external_observations,new_sources,new_values,selected_medical_reports,selected_medical_values,family_context_sources
+HTC Vive (model unspecified),155,0,0,0,0,0,0,10
+HTC Vive Pro,93,2,3,1,2,8,15,0
+HTC Vive Pro Eye,66,3,10,2,8,1,2,0
+HoloLens (generation unspecified),68,0,0,0,0,0,0,9
+Meta Quest 2,353,13,68,12,60,89,157,0
+Meta Quest 3,78,7,20,5,17,3,8,0
+Microsoft HoloLens 2,167,9,24,6,19,9,19,0
+Oculus Go,67,4,7,4,7,2,3,0
+Oculus Rift (model unspecified),74,0,0,0,0,0,0,3
+Oculus Rift S,42,2,6,1,4,1,2,0
+Quest (model unspecified),56,0,0,0,0,0,0,22
+Samsung Gear VR,38,0,0,0,0,2,7,2

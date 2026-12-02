@@ -1,0 +1,9 @@
+source_year,year_status,publications,citation_observed_n,citation_unavailable_n,observed_zero_n,observed_citation_sum,observed_cpp
+2020,lower export boundary; completeness unresolved,462,395,67,10,13883,35.14683544303797
+2021,complete calendar year; export completeness unresolved,1488,1251,237,99,40087,32.04396482813749
+2022,complete calendar year; export completeness unresolved,1682,1425,257,117,31155,21.86315789473684
+2023,complete calendar year; export completeness unresolved,1855,1566,289,145,24705,15.775862068965518
+2024,complete calendar year; export completeness unresolved,2489,2055,434,288,18936,9.214598540145985
+2025,complete calendar year; export completeness unresolved,2763,2353,410,603,9902,4.208244793880153
+2026,partial calendar year at November 2026 inventory freeze,2251,1946,305,1356,1573,0.8083247687564235
+2027,future-dated PY at export,9,8,1,8,0,0.0
