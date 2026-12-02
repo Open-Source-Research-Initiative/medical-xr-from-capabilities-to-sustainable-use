@@ -9,7 +9,6 @@ import subprocess
 import sys
 import tempfile
 import unittest
-from unittest.mock import patch
 
 CHECKER = Path(__file__).resolve().parents[1] / "scripts/verify_public_tree.py"
 spec = importlib.util.spec_from_file_location("publication_checker", CHECKER)
@@ -168,8 +167,15 @@ class BoundaryTests(unittest.TestCase):
         self.optimized_process("-O", False)
 
     def test_external_graft_file_fails_closed(self):
-        with patch.dict(os.environ, {"GIT_GRAFT_FILE": str(self.root / "synthetic-grafts")}):
-            self.expect_rejected("EXTERNAL_GRAFT_FILE_UNVERIFIED")
+        # Restoring all of os.environ drops inherited empty values on Windows.
+        key = "GIT_GRAFT_FILE"
+        previous = os.environ.get(key)
+        if previous is None:
+            self.addCleanup(os.environ.pop, key, None)
+        else:
+            self.addCleanup(os.environ.__setitem__, key, previous)
+        os.environ[key] = str(self.root / "synthetic-grafts")
+        self.expect_rejected("EXTERNAL_GRAFT_FILE_UNVERIFIED")
 
     def test_case_and_separator_variants(self):
         self.write("probe.txt", self.marker().replace("Users", "users").replace(chr(92), "/"))

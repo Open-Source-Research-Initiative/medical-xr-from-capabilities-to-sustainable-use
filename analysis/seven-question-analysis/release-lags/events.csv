@@ -1,0 +1,33 @@
+device,event_type,event_date,date_precision,selection_status,doi,source_url
+Meta Quest 2,retail_release,2020-10-13,day,selected,,https://about.fb.com/news/2020/10/oculus-quest-2-is-now-available/
+Meta Quest 2,first_online_exact_mention,2020-12-14,day,selected,10.3389/frvir.2020.553492,https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2020.553492/full
+Meta Quest 2,first_online_confirmed_use,2021-06-14,day,selected,10.3390/biom11060884,https://www.mdpi.com/2218-273X/11/6/884
+Apple Vision Pro,retail_release,2024-02-02,day,selected,,https://www.apple.com/newsroom/2024/02/apple-vision-pro-arrives-in-apple-store-locations-across-the-us/
+Apple Vision Pro,first_online_frozen_inventory_mention,2023-06-27,day,context,10.1007/s11845-023-03437-z,https://link.springer.com/article/10.1007/s11845-023-03437-z
+Apple Vision Pro,earlier_candidate_reference_only,2023-07-28,day,context,10.3390/jcm12154985,https://www.mdpi.com/2077-0383/12/15/4985
+Apple Vision Pro,first_online_exact_mention,2024-02-14,day,selected,10.7759/cureus.54205,https://pmc.ncbi.nlm.nih.gov/articles/PMC10942844/
+Apple Vision Pro,first_online_confirmed_use,2024-02-14,day,selected,10.7759/cureus.54205,https://pmc.ncbi.nlm.nih.gov/articles/PMC10942844/
+Apple Vision Pro,manuscript_review_start,2024-02-07,day,context,10.7759/cureus.54205,https://pmc.ncbi.nlm.nih.gov/articles/PMC10942844/
+Microsoft HoloLens 2,retail_release,2019-11-07,day,selected,,https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/wmcfx/documents/presentations/UK_DOC_1855_040924.pdf#page=2
+Microsoft HoloLens 2,first_online_exact_mention,2020-08-14,day,selected,10.2196/21486,https://www.jmir.org/2020/8/e21486
+Microsoft HoloLens 2,first_online_confirmed_use,2020-08-14,day,selected,10.2196/21486,https://www.jmir.org/2020/8/e21486
+Microsoft HoloLens 2,preprint_publication,2020-06-16,day,context,10.2196/preprints.21486,https://preprints.jmir.org/preprint/21486
+Meta Quest 3,retail_release,2023-10-10,day,selected,,https://about.fb.com/news/2023/09/meet-meta-quest-3-mixed-reality-headset/
+Meta Quest 3,first_online_exact_mention,2024-04-09,day,selected,10.1007/s00414-024-03229-9,https://link.springer.com/article/10.1007/s00414-024-03229-9
+Meta Quest 3,first_online_confirmed_use,2024-05-31,day,selected,10.3390/app14114780,https://www.mdpi.com/2076-3417/14/11/4780
+Meta Quest Pro,retail_release,2022-10-25,day,selected,,https://about.fb.com/news/2022/10/meta-quest-pro-is-now-available/
+Meta Quest Pro,first_online_exact_mention,2022-11-29,day,selected,10.3390/jimaging8120319,https://www.mdpi.com/2313-433X/8/12/319
+Meta Quest Pro,first_online_confirmed_use,2024-03-15,day,selected,10.3390/brainsci14030283,https://www.mdpi.com/2076-3425/14/3/283
+Meta Quest 2,earlier_candidate_unresolved,2021,season,context,,https://ris.utwente.nl/ws/portalfiles/portal/327903648/ARCTT_2021.pdf#page=127
+Apple Vision Pro,earlier_candidate_unresolved,2024-02-12,day,context,10.1038/s41598-024-54274-8,https://www.nature.com/articles/s41598-024-54274-8
+Meta Quest Pro,earlier_candidate_unresolved,2024-02-12,day,context,10.1038/s41598-024-54274-8,https://www.nature.com/articles/s41598-024-54274-8
+Meta Quest 3,study_conduct_bound,2024-04-15,day,context,10.3390/app14114780,https://www.mdpi.com/2076-3417/14/11/4780
+Microsoft HoloLens 2,study_conduct_bound,2020-06-16,day,context,10.2196/21486,https://www.jmir.org/2020/8/e21486
+Valve Index,first_online_exact_mention,2020-08-25,day,context,10.2196/16947,https://games.jmir.org/2020/3/e16947
+Meta Quest Pro,study_conduct,2023,semester,context,10.1186/s12909-024-05957-3,https://link.springer.com/article/10.1186/s12909-024-05957-3
+Meta Quest Pro,later_online_confirmed_use,2024-09-09,day,context,10.1186/s12909-024-05957-3,https://link.springer.com/article/10.1186/s12909-024-05957-3
+Meta Quest Pro,study_enrollment_start,2023-11-08,day,context,10.2196/62842,https://games.jmir.org/2024/1/e62842
+Meta Quest Pro,study_enrollment_end,2024-02-06,day,context,10.2196/62842,https://games.jmir.org/2024/1/e62842
+Meta Quest Pro,preprint_publication,2024-06-02,day,context,10.2196/preprints.62842,https://preprints.jmir.org/preprint/62842
+Microsoft HoloLens 2,external_deployment_report,2020-05-19,day,context,,https://ukstories.microsoft.com/features/imperial-college-healthcare-nhs-trust-uses-microsoft-hololens-to-protect-doctors-and-reduce-need-for-ppe/
+Microsoft HoloLens 2,external_deployment_month,2020-03,month,context,,https://www.microsoft.com/en-gb/microsoft-cloud/blog/health/2020/07/03/measuring-patient-and-clinical-effectiveness/

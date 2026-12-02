@@ -1,0 +1,209 @@
+era,source,vendors,count
+0,EBSCOhost,(none),58
+0,EBSCOhost,Epson,1
+0,EBSCOhost,HP,1
+0,EBSCOhost,HTC,6
+0,EBSCOhost,Meta,16
+0,EBSCOhost,Microsoft,4
+0,EBSCOhost,Pico,1
+0,EBSCOhost,Samsung,2
+0,EBSCOhost,Valve,1
+0,EBSCOhost+ProQuest,(none),28
+0,EBSCOhost+ProQuest,HP,1
+0,EBSCOhost+ProQuest,HTC,2
+0,EBSCOhost+ProQuest,Meta,15
+0,EBSCOhost+ProQuest,Microsoft,1
+0,EBSCOhost+ProQuest,Samsung,1
+0,EBSCOhost+ProQuest,Unresolved vendor,1
+0,EBSCOhost+ProQuest+Web of Science,(none),68
+0,EBSCOhost+ProQuest+Web of Science,Google,1
+0,EBSCOhost+ProQuest+Web of Science,HP,2
+0,EBSCOhost+ProQuest+Web of Science,HTC,15
+0,EBSCOhost+ProQuest+Web of Science,Magic Leap,1
+0,EBSCOhost+ProQuest+Web of Science,Magic Leap|Microsoft,1
+0,EBSCOhost+ProQuest+Web of Science,Meta,32
+0,EBSCOhost+ProQuest+Web of Science,Meta|Pico,1
+0,EBSCOhost+ProQuest+Web of Science,Microsoft,12
+0,EBSCOhost+ProQuest+Web of Science,Pico,2
+0,EBSCOhost+ProQuest+Web of Science,Samsung,1
+0,EBSCOhost+Web of Science,(none),80
+0,EBSCOhost+Web of Science,HTC,21
+0,EBSCOhost+Web of Science,Magic Leap,2
+0,EBSCOhost+Web of Science,Meta,19
+0,EBSCOhost+Web of Science,Microsoft,4
+0,EBSCOhost+Web of Science,Pico,2
+0,EBSCOhost+Web of Science,Samsung,2
+0,EBSCOhost+Web of Science,Unresolved vendor,1
+0,ProQuest,(none),97
+0,ProQuest,Apple,1
+0,ProQuest,HTC,11
+0,ProQuest,Magic Leap,1
+0,ProQuest,Meta,27
+0,ProQuest,Microsoft,12
+0,ProQuest,Pico,5
+0,ProQuest,Shinecon,1
+0,ProQuest+Web of Science,(none),112
+0,ProQuest+Web of Science,Google,2
+0,ProQuest+Web of Science,HTC,23
+0,ProQuest+Web of Science,HTC|Merge,1
+0,ProQuest+Web of Science,HTC|Meta,1
+0,ProQuest+Web of Science,Magic Leap,3
+0,ProQuest+Web of Science,Meta,39
+0,ProQuest+Web of Science,Meta|Microsoft,1
+0,ProQuest+Web of Science,Microsoft,21
+0,ProQuest+Web of Science,Pico,9
+0,ProQuest+Web of Science,Samsung,1
+0,ProQuest+Web of Science,Shinecon,2
+0,Web of Science,(none),220
+0,Web of Science,Apple,1
+0,Web of Science,Apple|Magic Leap|Microsoft,1
+0,Web of Science,Google,4
+0,Web of Science,HP,2
+0,Web of Science,HTC,41
+0,Web of Science,HTC|Microsoft,1
+0,Web of Science,Lenovo,1
+0,Web of Science,Magic Leap,3
+0,Web of Science,Magic Leap|Microsoft,1
+0,Web of Science,Meta,113
+0,Web of Science,Meta|Microsoft,2
+0,Web of Science,Microsoft,43
+0,Web of Science,Pico,22
+0,Web of Science,Samsung,6
+0,Web of Science,Shinecon,2
+0,Web of Science,Sony,1
+0,Web of Science,Valve,2
+1,EBSCOhost,(none),40
+1,EBSCOhost,Google,2
+1,EBSCOhost,HTC,7
+1,EBSCOhost,Meta,8
+1,EBSCOhost,Meta|Vuzix,1
+1,EBSCOhost,Microsoft,1
+1,EBSCOhost,Pico,1
+1,EBSCOhost,Samsung,1
+1,EBSCOhost+ProQuest,(none),24
+1,EBSCOhost+ProQuest,HTC,4
+1,EBSCOhost+ProQuest,Meta,3
+1,EBSCOhost+ProQuest,Pico,1
+1,EBSCOhost+ProQuest,Samsung,1
+1,EBSCOhost+ProQuest+Web of Science,(none),50
+1,EBSCOhost+ProQuest+Web of Science,Google,2
+1,EBSCOhost+ProQuest+Web of Science,HTC,19
+1,EBSCOhost+ProQuest+Web of Science,Meta,17
+1,EBSCOhost+ProQuest+Web of Science,Meta|Pico,1
+1,EBSCOhost+ProQuest+Web of Science,Microsoft,4
+1,EBSCOhost+ProQuest+Web of Science,Pico,1
+1,EBSCOhost+ProQuest+Web of Science,Pico|Samsung,1
+1,EBSCOhost+ProQuest+Web of Science,Samsung,4
+1,EBSCOhost+Web of Science,(none),72
+1,EBSCOhost+Web of Science,Epson,1
+1,EBSCOhost+Web of Science,HTC,18
+1,EBSCOhost+Web of Science,HTC|Meta,1
+1,EBSCOhost+Web of Science,Magic Leap,2
+1,EBSCOhost+Web of Science,Meta,18
+1,EBSCOhost+Web of Science,Microsoft,9
+1,EBSCOhost+Web of Science,Samsung,1
+1,ProQuest,(none),42
+1,ProQuest,Google,1
+1,ProQuest,HTC,4
+1,ProQuest,Meta,11
+1,ProQuest,Microsoft,2
+1,ProQuest,Samsung,2
+1,ProQuest+Web of Science,(none),93
+1,ProQuest+Web of Science,Google,1
+1,ProQuest+Web of Science,Google|HTC|Meta,1
+1,ProQuest+Web of Science,HTC,13
+1,ProQuest+Web of Science,Magic Leap,1
+1,ProQuest+Web of Science,Meta,13
+1,ProQuest+Web of Science,Microsoft,10
+1,ProQuest+Web of Science,Pico,2
+1,ProQuest+Web of Science,Samsung,2
+1,ProQuest+Web of Science,Valve,1
+1,Web of Science,(none),176
+1,Web of Science,Augmedics,2
+1,Web of Science,HTC,34
+1,Web of Science,HTC|Microsoft,2
+1,Web of Science,HTC|Valve,1
+1,Web of Science,Lenovo,1
+1,Web of Science,Magic Leap,2
+1,Web of Science,Meta,44
+1,Web of Science,Meta|Microsoft,1
+1,Web of Science,Microsoft,17
+1,Web of Science,Pico,3
+1,Web of Science,Pico|Samsung,1
+1,Web of Science,Samsung,8
+1,Web of Science,Unresolved vendor,1
+1,Web of Science,Valve,4
+2,EBSCOhost,(none),72
+2,EBSCOhost,HP,1
+2,EBSCOhost,HTC,6
+2,EBSCOhost,Meta,23
+2,EBSCOhost,Meta|Pico,1
+2,EBSCOhost,Microsoft,6
+2,EBSCOhost,Pico,2
+2,EBSCOhost,Samsung,1
+2,EBSCOhost,Sony,1
+2,EBSCOhost,Valve,1
+2,EBSCOhost+ProQuest,(none),40
+2,EBSCOhost+ProQuest,Google,1
+2,EBSCOhost+ProQuest,HTC,8
+2,EBSCOhost+ProQuest,Meta,12
+2,EBSCOhost+ProQuest,Microsoft,3
+2,EBSCOhost+ProQuest,Pico,2
+2,EBSCOhost+ProQuest,Samsung,1
+2,EBSCOhost+ProQuest+Web of Science,(none),111
+2,EBSCOhost+ProQuest+Web of Science,HP,1
+2,EBSCOhost+ProQuest+Web of Science,HTC,21
+2,EBSCOhost+ProQuest+Web of Science,HTC|Microsoft,1
+2,EBSCOhost+ProQuest+Web of Science,Meta,40
+2,EBSCOhost+ProQuest+Web of Science,Microsoft,7
+2,EBSCOhost+ProQuest+Web of Science,Pico,5
+2,EBSCOhost+ProQuest+Web of Science,Samsung,3
+2,EBSCOhost+ProQuest+Web of Science,Shinecon,1
+2,EBSCOhost+ProQuest+Web of Science,Valve,2
+2,EBSCOhost+Web of Science,(none),77
+2,EBSCOhost+Web of Science,Google,1
+2,EBSCOhost+Web of Science,HTC,19
+2,EBSCOhost+Web of Science,Magic Leap,1
+2,EBSCOhost+Web of Science,Meta,41
+2,EBSCOhost+Web of Science,Microsoft,13
+2,EBSCOhost+Web of Science,Pico,1
+2,EBSCOhost+Web of Science,Samsung,2
+2,EBSCOhost+Web of Science,Valve,1
+2,ProQuest,(none),66
+2,ProQuest,Apple,1
+2,ProQuest,Google,2
+2,ProQuest,HP,1
+2,ProQuest,HTC,13
+2,ProQuest,Magic Leap,1
+2,ProQuest,Meta,26
+2,ProQuest,Microsoft,6
+2,ProQuest,Pico,3
+2,ProQuest,Unresolved vendor,1
+2,ProQuest+Web of Science,(none),119
+2,ProQuest+Web of Science,HP,2
+2,ProQuest+Web of Science,HTC,19
+2,ProQuest+Web of Science,Magic Leap,1
+2,ProQuest+Web of Science,Magic Leap|Microsoft,2
+2,ProQuest+Web of Science,Meta,48
+2,ProQuest+Web of Science,Meta|Microsoft,1
+2,ProQuest+Web of Science,Microsoft,20
+2,ProQuest+Web of Science,Pico,5
+2,ProQuest+Web of Science,Shinecon,1
+2,ProQuest+Web of Science,Unresolved vendor,2
+2,Web of Science,(none),248
+2,Web of Science,Apple,2
+2,Web of Science,Epson,1
+2,Web of Science,Epson|HTC|Microsoft,1
+2,Web of Science,HP,2
+2,Web of Science,HP|Meta,2
+2,Web of Science,HTC,44
+2,Web of Science,Magic Leap,7
+2,Web of Science,Meta,138
+2,Web of Science,Meta|Microsoft,1
+2,Web of Science,Meta|Unresolved vendor,1
+2,Web of Science,Microsoft,37
+2,Web of Science,Pico,13
+2,Web of Science,Samsung,5
+2,Web of Science,Shinecon,1
+2,Web of Science,Valve,3
+2,Web of Science,Varjo,3

@@ -1,0 +1,4 @@
+checkpoint,inventory,queued,assessed,not_assessed,UNAVAILABLE,ABSTRACT_ONLY,PARTIAL,FULL_TEXT,ADVANCE,EXCLUDE,UNRESOLVED,full_text_unresolved,advance_strict_unheld,full_text_fraction_of_queued
+waves_01_76_recoveries_01_50,18976,7873,7600,273,26,2256,315,5003,3311,661,3628,1031,3284,0.635463
+waves_01_81_recoveries_01_50,18976,7873,7873,0,26,2340,332,5175,3459,677,3737,1039,3430,0.65731
+waves_01_81_recoveries_01_52,18976,7873,7873,0,26,2340,330,5177,3460,678,3735,1039,3431,0.657564

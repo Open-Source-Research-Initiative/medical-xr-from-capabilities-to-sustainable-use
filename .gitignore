@@ -18,3 +18,6 @@ publication-support*/
 *.RIS
 *.pdf
 analysis/screening_qa/coordinator_screen_B0380.py
+
+# Local reruns reproduce the versioned MATLAB reference results.
+/analysis/seven-question-analysis/matlab-results/

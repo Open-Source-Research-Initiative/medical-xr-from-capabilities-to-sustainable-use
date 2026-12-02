@@ -8,7 +8,7 @@ This project maps how XR and related 3D/AI capabilities become useful, sustainab
 
 No installation or GitHub account is needed to read the public record:
 
-1. Read the [question and status](../README.md), then the [current checkpoint](checkpoint.md) for exact counts and pending work.
+1. Read the [current manuscript](../writing/manuscript.md), [Wave 81 full-text checkpoint](full-text-review.md) and [open scientific questions](coauthor-next-steps.md). The [November 13 checkpoint](checkpoint.md) documents the earlier archive.
 2. Use the [data walkthrough](data-walkthrough.md) to understand the tables and decision labels. Large CSVs need **Download raw file**; GitHub cannot preview the largest ones.
 3. Read the [methods index](../methods/README.md) for the rule packet, dictionary and historical versions.
 4. To offer help, choose **Join the project** in [New issue](https://github.com/Open-Source-Research-Initiative/medical-xr-from-capabilities-to-sustainable-use/issues/new/choose). A GitHub account is needed to open issues or pull requests; organization membership is not required.

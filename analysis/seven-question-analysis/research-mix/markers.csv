@@ -1,0 +1,21 @@
+marker_index,characteristic,marker,population
+1,design_markers,randomized design,eligible screened reports
+2,design_markers,pilot feasibility usability,eligible screened reports
+3,design_markers,single case or case series,eligible screened reports
+4,design_markers,technical or phantom,eligible screened reports
+5,design_markers,qualitative or mixed methods,eligible screened reports
+6,design_markers,nonrandomized or observational,eligible screened reports
+7,application_markers,clinical and procedural training,eligible screened reports
+8,application_markers,procedural guidance and navigation,eligible screened reports
+9,application_markers,planning and rehearsal,eligible screened reports
+10,application_markers,rehabilitation and motor therapy,eligible screened reports
+11,application_markers,mental and behavioral support,eligible screened reports
+12,application_markers,patient education and communication,eligible screened reports
+13,application_markers,anatomy and spatial learning,eligible screened reports
+14,AI_receipt_marker,AI marker,eligible screened reports
+15,AI_role_from_receipt,implemented in workflow,eligible screened reports
+16,design_field_available,structured design field present,eligible screened reports
+17,structured_design_markers,randomized design,design field available
+18,affiliation_markers,academic affiliation marker,affiliation tags available
+19,affiliation_markers,hospital or clinical affiliation marker,affiliation tags available
+20,affiliation_markers,company legal-form affiliation marker,affiliation tags available

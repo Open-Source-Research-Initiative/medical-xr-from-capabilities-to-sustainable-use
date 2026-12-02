@@ -1,0 +1,22 @@
+scope,source,unit,denominator,FU_nonempty,FX_nonempty,FU_or_FX_nonempty
+RIS export,175152.RIS,record,6710,0,0,0
+RIS export,fd78a853-f806-44a9-95f0-2f8ccb452375.ris,record,6382,0,0,0
+RIS export,savedrecs (1).ris,record,1000,0,0,0
+RIS export,savedrecs (2).ris,record,1000,501,503,514
+RIS export,savedrecs (3).ris,record,1000,545,550,556
+RIS export,savedrecs (4).ris,record,1000,545,547,554
+RIS export,savedrecs (5).ris,record,1000,538,544,552
+RIS export,savedrecs (6).ris,record,1000,559,553,568
+RIS export,savedrecs (7).ris,record,1000,578,589,596
+RIS export,savedrecs (8).ris,record,1000,581,588,592
+RIS export,savedrecs (9).ris,record,1000,565,573,577
+RIS export,savedrecs (10).ris,record,1000,577,571,582
+RIS export,savedrecs (11).ris,record,1000,576,587,589
+RIS export,savedrecs (12).ris,record,1000,0,0,0
+RIS export,savedrecs (13).ris,record,1000,598,599,603
+RIS export,savedrecs.ris,record,50,0,0,0
+Frozen inventory,linked to source-record RIS tags,publication ID,18976,6162,6203,6282
+Sealed reading queue,linked to source-record RIS tags,publication ID,7873,3265,3272,3315
+Sealed FULL_TEXT subset,linked to source-record RIS tags,publication ID,5177,2324,2321,2355
+Sealed ADVANCE subset,linked to source-record RIS tags,publication ID,3460,1626,1620,1647
+All frozen RIS exports,all source files,record,26142,6163,6204,6283

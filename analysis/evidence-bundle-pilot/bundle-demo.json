@@ -1,0 +1,158 @@
+{
+  "cases": [
+    {
+      "publication_id": "P0001297",
+      "budget_words": 64,
+      "roles": [
+        "medical_rationale",
+        "delivered_scene",
+        "original_comparison"
+      ],
+      "source_check": "",
+      "candidates": [
+        {
+          "line": 182,
+          "words": 29,
+          "comparison": "optokinetic_squat",
+          "covers": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "line": 99,
+          "words": 16,
+          "comparison": "optokinetic_squat",
+          "covers": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "line": 121,
+          "words": 17,
+          "comparison": "optokinetic_squat",
+          "covers": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "line": 99,
+          "words": 22,
+          "comparison": "optokinetic_squat",
+          "covers": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "publication_id": "P0013971",
+      "budget_words": 73,
+      "roles": [
+        "implemented_workflow",
+        "original_observations"
+      ],
+      "source_check": "",
+      "candidates": [
+        {
+          "line": 91,
+          "words": 26,
+          "comparison": "compounding_app",
+          "covers": [
+            1,
+            0
+          ]
+        },
+        {
+          "line": 113,
+          "words": 26,
+          "comparison": "compounding_app",
+          "covers": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "publication_id": "P0017624",
+      "budget_words": 81,
+      "roles": [
+        "evaluated_task",
+        "delivered_scene",
+        "original_comparison"
+      ],
+      "source_check": "Linked trial registry discrepancy reported in the sealed review. Reconcile dates, denominators and outcome timing.",
+      "candidates": [
+        {
+          "line": 63,
+          "words": 31,
+          "comparison": "cesarean_training",
+          "covers": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "line": 107,
+          "words": 22,
+          "comparison": "cesarean_training",
+          "covers": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "line": 67,
+          "words": 28,
+          "comparison": "cesarean_training",
+          "covers": [
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    }
+  ],
+  "expected_results": [
+    {
+      "publication_id": "P0001297",
+      "route": "BUNDLE_FOR_REVIEW",
+      "words": 62,
+      "selected_lines": [
+        182,
+        99,
+        121
+      ]
+    },
+    {
+      "publication_id": "P0013971",
+      "route": "BUNDLE_FOR_REVIEW",
+      "words": 52,
+      "selected_lines": [
+        91,
+        113
+      ]
+    },
+    {
+      "publication_id": "P0017624",
+      "route": "SOURCE_CHECK",
+      "words": 81,
+      "selected_lines": [
+        63,
+        107,
+        67
+      ]
+    }
+  ]
+}

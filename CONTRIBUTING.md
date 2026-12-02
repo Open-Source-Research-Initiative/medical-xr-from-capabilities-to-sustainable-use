@@ -4,6 +4,8 @@ Read the locked question, [issue-driven workflow](docs/screening-workflow.md), [
 
 ## Make a first contribution
 
+Prospective coauthors can read the [current manuscript](writing/manuscript.md) and choose a bounded contribution from the [scientific work plan](docs/coauthor-next-steps.md). Anyone doing a blinded source check should read the [source-first procedure](docs/human-verification.md) before consulting AI decisions for the papers assigned to them.
+
 1. For a question or problem, open [an issue](https://github.com/Open-Source-Research-Initiative/medical-xr-from-capabilities-to-sustainable-use/issues/new/choose) with the page, file, command or publication ID. Use **Join the project** to offer help.
 2. For a small documentation fix, use GitHub's edit button on the file. GitHub can create a fork and branch for your proposed change. For local work, fork the project, clone your fork and create a branch; [setup instructions](docs/quickstart.md#explore-locally) explain the tools.
 3. Make a bounded change and open a pull request from your branch to this repository's `main`. Link the issue or relevant source/result version.

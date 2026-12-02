@@ -1,0 +1,13 @@
+{
+  "analysis_date": "2026-12-01",
+  "checkpoint_sha256": "54fdeb20647e3837b54a4b7adbed86812cfa3431ded08afa33175456b149e9d1",
+  "source_bundle_sha256s_sha256": "03fa7ba538d57eb39cf24a9f59a2202ca2594fd9d1a91c3d47cdd776234ccbff",
+  "original_matlab_files_sha256": {
+    "analyze_evidence.m": "4fb15e79def39cf320e14b35351027d6efc2aacff3bc12e64cf934438a181dff",
+    "analyze_headsets.m": "94f03608dcc6c7ac4f1fde1ab7171cac67a6f0d982a2d41d9bdbfb245bd16bac",
+    "analyze_mix.m": "763f699d57d111ce99e5e35564f4548e50d96f23af68dfa10b336ecf7c50857c",
+    "analyze_volume.m": "0b92b1e18d4b56715ed4c45196436ad4b7482bd2ffb4874738ab4a000714b00f",
+    "plot_findings.m": "f9f21148993e18c5d7151250c3a59878460a70d678d059b499a09069602bf89c",
+    "run_analysis.m": "ca28f07ed919e35f1b78285d50ae0bc6815819ba3b3b7f5de532e7097df248b1"
+  }
+}

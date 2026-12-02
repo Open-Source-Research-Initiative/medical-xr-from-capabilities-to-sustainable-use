@@ -1,0 +1,36 @@
+model,early,late
+Apple Vision Pro,0,3
+Augmedics xvision,2,0
+Google Cardboard,5,4
+Google Daydream View,2,0
+HP Reverb G2,0,8
+HTC Vive Cosmos,0,5
+HTC Vive Focus 3,0,9
+HTC Vive Pro,23,38
+HTC Vive Pro 2,0,11
+HTC Vive Pro Eye,12,31
+Lenovo Mirage Solo,1,0
+Magic Leap 2,0,5
+Magic Leap One,3,4
+Meta Quest 2,13,209
+Meta Quest 3,0,39
+Meta Quest 3S,0,1
+Meta Quest Pro,0,13
+Microsoft HoloLens 1,5,3
+Microsoft HoloLens 2,17,78
+Oculus Go,26,17
+Oculus Quest 1,2,4
+Oculus Rift CV1,3,3
+Oculus Rift DK1,1,1
+Oculus Rift DK2,6,0
+Oculus Rift S,10,19
+Pico 4,0,5
+Pico 4 Enterprise,0,2
+Pico G2,0,4
+Pico G2 4K,7,7
+Pico Neo 2,2,2
+Pico Neo 3,0,7
+Samsung Gear VR,19,10
+Sony PlayStation VR,0,1
+Valve Index,6,7
+Varjo XR-3,0,3
