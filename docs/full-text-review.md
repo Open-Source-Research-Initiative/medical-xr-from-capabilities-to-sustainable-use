@@ -1,4 +1,4 @@
-# Full-text review methods and 30 November checkpoint
+# Full-text review methods and 1 December checkpoint
 
 We are studying whether progress from commercially available XR and AI capabilities to useful, sustained medical applications has accelerated since 2020 and which conditions explain that progress. The initial map describes the inherited literature export at title and abstract level. It retains publication groups as the unit and shows provisional includes and uncertain records separately. Multiple publications can describe one study or deployment.
 
@@ -16,21 +16,29 @@ Reviewers seek the exact report in publisher, institutional, or public archives.
 
 The coordinator checks packet membership, author attribution, required fields and hashes before sealing a wave. Later source recoveries link to an earlier assessment and receive their own receipt. Reviewers reported several incidental displays of unassigned metadata during later staging. The coordinator recorded those incidents and verified packet-specific source lists against assigned IDs. Separately retrieved figures require a caption or content match to the needed figure in addition to a checksum match to the archive asset.
 
+## Evidence-packet trial
+
+We tested deterministic passage selection as a way to reduce reading time. In an initial paired audit of 16 reports, focused packets left 14 unresolved. Full-text reviewers resolved ten of those 14. Tuning improved agreement on calibration cases. In a 24-report holdout, the tuned and Astra selectors recovered none of the 16 decisive full-text model reference decisions. The analysis identified omitted implementation details, missing links between the intervention and observed results, access gaps, and source integrity questions.
+
+A blinded comparison on 16 fresh reports gave both automatic and Terra-selected packets a 95-word ceiling. At first review, Terra-selected packets matched seven of 12 decisive full-text model references. Automatic packets matched zero. With follow-up, the automatic and Terra-selected arms matched 11 and ten, respectively. Gross runtime tokens, including selection and follow-up, were 6,279,289 for the automatic arm and 9,687,617 for the Terra-selected arm. The small audit used model reference decisions and has no human accuracy estimate. We recorded the trial and returned to the original exact-source procedure.
+
 ## Handoff
 
-| Status through Wave 55 | Publication IDs |
+| Status through Wave 81, 1 December 2026 | Publication IDs |
 | --- | ---: |
 | Active full-text queue | 7,873 |
-| Assessed | 5,500 |
-| Substantive full text read | 3,678 |
-| Assessed with incomplete access | 1,822 |
-| Full text read, eligibility still unresolved | 603 |
-| Awaiting first assessment | 2,373 |
-| Provisional advance | 2,564 |
-| Provisional exclude | 511 |
-| Unresolved overall | 2,425 |
+| First assessment sealed | 7,873 |
+| Substantive full text read | 5,177 |
+| Assessed with incomplete access | 2,696 |
+| Full text read, eligibility still unresolved | 1,039 |
+| Awaiting first assessment | 0 |
+| Provisional advance | 3,460 |
+| Provisional exclude | 678 |
+| Unresolved overall | 3,735 |
 | Human verified | 0 |
 
-The checkpoint counts sealed work. Later saved packet work is staged. The authored summary and aggregate machine-readable receipt are available here. The underlying source files and record-level notes are held in the project workspace. A rights-checked reproducibility package and independent verification remain open. [Aggregate receipt](../data/runs/2026-11-30/full-text-checkpoint.json) · [Reproducibility issue](https://github.com/Open-Source-Research-Initiative/medical-xr-from-capabilities-to-sustainable-use/issues/20)
+Incomplete access covers 2,340 abstract-only, 330 partial and 26 unavailable reports. Ten Sol reviewers at a time worked across the final waves, where the remaining assignments were in the Sol queue. They completed 538 first assessments across Waves 71–81, including 364 substantive reads. Terra reviewers also completed two separately recorded exact-source recoveries during that final stage.
+
+The coordinator matched all first-review IDs to the frozen queue, with each present once, and verified hashes for 81 wave receipts and 52 recovery receipts. After a reviewer made two wording edits following the Wave 75 seal, the coordinator restored the checksum-matching result and saved the edited version separately. The decision and source-access fields matched. Later seals followed reviewers’ final confirmations. Source papers, record-level assessments and experimental packets remain in the research workspace. The public checkpoint contains aggregate counts. Source access and independent verification remain open. [1 December aggregate receipt](../data/runs/2026-12-01/full-text-checkpoint.json) · [30 November checkpoint](../data/runs/2026-11-30/full-text-checkpoint.json) · [Exact-source and human verification work](https://github.com/Open-Source-Research-Initiative/medical-xr-from-capabilities-to-sustainable-use/issues/65) · [Reproducibility issue](https://github.com/Open-Source-Research-Initiative/medical-xr-from-capabilities-to-sustainable-use/issues/20)
 
 The initial feasibility candidate is head-mounted AR navigation for pedicle screw placement. The proposed comparison would trace dated availability, actual implementation, comparable accuracy outcomes and continued use. The project has yet to establish comparability, feasibility or acceleration. Formal scientific acceptance remains with the maintainer after review of the exact packet. [Scientific review and sign-off](https://github.com/Open-Source-Research-Initiative/medical-xr-from-capabilities-to-sustainable-use/issues/22)
