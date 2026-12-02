@@ -1,0 +1,16 @@
+# Scientific work before journal submission
+
+The [manuscript](../writing/manuscript.md) is ready for coauthor review. The [MATLAB release](../analysis/seven-question-analysis/README.md) establishes what can be computed from the December 1 checkpoint. The remaining work concerns source coverage, measurement and interpretation.
+
+| Priority | Contribution | Evidence of completion |
+| --- | --- | --- |
+| 1. Search reconstruction | An information specialist should recover the final query and export settings if available, or run a new, dated Web of Science search using the Yeung criteria. | Exact query, indexes, filters, search date, hit count, export ranges and file hashes. Preserve the inherited corpus and compare results using a named version. |
+| 2. Device validation | Two independent human reviewers should assess source methods and equipment details in both eras, drawing from matched and unmatched reports across database groups. | Freeze the sampling frame and assignments, record access and ambiguity, adjudicate disagreements and use sampling weights for accuracy estimates. After changes to matching rules, assess a fresh sample. |
+| 3. Clinical comparison | A spine navigation clinician and evidence reviewer should reconcile report families, dates, hardware configurations and CT timing. | Record postoperative grading scale, assessor, denominators, study/site dates and shared cases. Use another reviewer for a collaborator's own work. Report the number of genuinely comparable observations. |
+| 4. Training and sustained use | Clinical educators, human-factors and implementation researchers should check what tasks, retention, transfer, staffing, maintenance and follow-up the papers actually document. | Link measurements and continued-use claims to source locations, retain contrary findings and mark unavailable cost or follow-up information. |
+| 5. Funding attribution | Verify public award dates, sponsors, equipment donations, recipients and links between reports from the same project. | A deduplicated project-level table distinguishes operating loss, research funding and in-kind support. A causal estimate requires comparable exposed and unexposed observations. |
+| 6. Manuscript decisions | The human lead and participating coauthors should review the revised tables and conclusions, confirm contributions, competing interests, funding, data availability and the AI disclosure, then select the submission category. | An identified manuscript version approved by each author, with a reproducible search-flow account and journal-specific reporting materials. |
+
+The two first priorities can proceed in parallel. The original review receipts remain versioned. Corrections and new human judgments should be deposited separately with the material reviewed, the source locator, reviewer identity, date and prior exposure to the automated classification. [Source-first review](human-verification.md) · [Contribution procedure](../CONTRIBUTING.md)
+
+Invite colleagues to make a substantive contribution and take part in revision and final approval. Authorship depends on what each person contributes and accepts responsibility for. Individual invitations do not establish a byline. [ICMJE authorship recommendations](https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html)

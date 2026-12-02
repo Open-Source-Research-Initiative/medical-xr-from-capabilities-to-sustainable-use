@@ -1,0 +1,8 @@
+exact_source_membership,GroupCount,sum_inventory,sum_queued,sum_FULL_TEXT,sum_ADVANCE,percent_queued_read
+EBSCOhost,8,2500,952,508,265,53.3613445378151
+EBSCOhost | ProQuest,7,664,325,261,149,80.3076923076923
+EBSCOhost | ProQuest | Web of Science,7,1228,701,593,427,84.5934379457917
+EBSCOhost | Web of Science,8,1936,1037,626,409,60.3664416586307
+ProQuest,7,2813,846,533,337,63.0023640661939
+ProQuest | Web of Science,7,1844,933,798,572,85.5305466237942
+Web of Science,8,7991,3079,1858,1301,60.3442676193569

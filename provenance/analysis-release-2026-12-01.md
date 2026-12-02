@@ -1,0 +1,16 @@
+# December 1 coauthor review release
+
+This release publishes the [IMRAD working manuscript](../writing/manuscript.md), [seven-question MATLAB analysis](../analysis/seven-question-analysis/README.md), [methods pilot](../analysis/evidence-bundle-pilot/README.md) and [open scientific assignments](../docs/coauthor-next-steps.md) for OSRI-0001. The human project lead requested publication of the research and code for prospective coauthors. Publication here is a working-draft milestone. The scientific judgments, byline and declarations await human review.
+
+The underlying full-text checkpoint has SHA-256 `54fdeb20647e3837b54a4b7adbed86812cfa3431ded08afa33175456b149e9d1`. The preceding five-thousand milestone comprised 5,003 substantive reads. The released analysis used 5,177. A publication group, a clinical study, a site, a headset and a funding award represent different units.
+
+## What can be reproduced
+
+The [companion manifest](../analysis/evidence-companion/manifest.csv) accounts for all 91 files in the original frozen analysis. The [case register](../analysis/evidence-companion/cases.md) links the dated device, clinical workflow and funding evidence to public primary sources.
+
+- The six original MATLAB source files are accounted for by [content hashes](../analysis/seven-question-analysis/frozen-source-sha256.json). The portable entry points operate on inspected aggregate inputs. They reproduce 17 historical tables. Individual-level article text and internal review notes are unnecessary for this calculation.
+- The public bootstrap archive holds aggregate counts from the 5,000 original replicates for each of the two periods. Historical endpoints can be reconstructed from those counts. A second analysis draws independently from the published counts of device combinations, preserving the sampling design with a different ordering of records. These ranges measure stability of the selected reports.
+- A seventh original MATLAB file is the stand-alone Optimization Toolbox methods pilot. Its three source-text-free fixtures reproduce the recorded review routes, word counts and line selections. These diagnostics supply no additional clinical outcome evidence.
+- The [earlier evidence release](https://github.com/Open-Source-Research-Initiative/medical-xr-from-capabilities-to-sustainable-use/releases/tag/evidence-2026-11-13) and the [Wave 81 checkpoint](../docs/full-text-review.md) remain available. Licensed publication text, database-export terms, the machine-local work environment and private coauthor correspondence have separate access and redistribution conditions. [Licenses and notices](../LICENSE.md)
+
+GPT-6.2 Sol research assistants contributed to extraction, source checking, manuscript drafting, release preparation and journal research. The coordinating Codex agent inspected the manuscript and case evidence, ran MATLAB R2026b Update 1, checked the public projections against the original results, and reviewed the staged files. Eight Sol assistants participated in the original analysis. Earlier screening model assignments remain identified in the full-text methods. Prospective coauthors have neither been named as authors nor credited with reviewing these results.

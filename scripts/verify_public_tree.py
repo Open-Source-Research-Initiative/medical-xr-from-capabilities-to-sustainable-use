@@ -21,7 +21,7 @@ BLOCKED_COMMITS = {"2515272b6feb75854082fc14344fe06d5fcfc822", "d7d11a583c5594ac
 BLOCKED_BLOB = "cc8e20c3a1b5115e05935ead3af281a28d396812"
 WITHHELD_PATH = "analysis/screening_qa/coordinator_screen_B0380.py"
 MAX_OBJECT_BYTES = 100 * 1024 * 1024
-TEXT_SUFFIXES = {".py", ".md", ".txt", ".json", ".csv", ".tsv", ".yml", ".yaml", ".toml", ".svg"}
+TEXT_SUFFIXES = {".py", ".m", ".md", ".txt", ".json", ".csv", ".tsv", ".psv", ".yml", ".yaml", ".toml", ".svg"}
 FORBIDDEN_DIRS = {"outputs", "restricted", "supporting-context", "source-review", "meta analysis exports"}
 CONTENT_RULES = (
     ("CREDENTIAL_PATTERN", re.compile(rb"(?:gh[pousr]_|github_pat_)[A-Za-z0-9_]{20,}")),

@@ -1,0 +1,30 @@
+{
+  "checkpoint_sha256": "54fdeb20647e3837b54a4b7adbed86812cfa3431ded08afa33175456b149e9d1",
+  "checkpoint_fulltext": 5177,
+  "inventory_rows": 18976,
+  "nonblank_inventory_abstracts": 17432,
+  "receipt_files": 133,
+  "scanned_sources": {
+    "title_abstract": 18976,
+    "receipt_text": 7938,
+    "text_cache": 2991,
+    "pdf_unsearched": 80,
+    "pdf_cache": 474
+  },
+  "scanned_publication_ids": {
+    "title_abstract": 18976,
+    "receipt_text": 7873,
+    "text_cache": 2919,
+    "pdf_cache": 460
+  },
+  "cached_publication_ids": 2920,
+  "cached_ids_with_checkpoint_fulltext": 2841,
+  "unique_device_publication_candidates": {
+    "Apple Vision Pro": 71,
+    "Microsoft HoloLens 2": 438,
+    "Meta Quest Pro": 51,
+    "Meta Quest 2": 696,
+    "Meta Quest 3": 185,
+    "Valve Index": 43
+  }
+}

@@ -1,9 +1,5 @@
-# Future outputs
+# Research writing
 
-The present work is a provisional screening record and migration review. It establishes no finding of accelerated medical XR adoption.
+The [December 1 IMRAD manuscript](manuscript.md) reports the seven-question evidence map, with a structured abstract, four tables, references and a reproducibility statement. Its publication on GitHub makes the working draft available for coauthor review. Human scientific verification, author contributions and submission declarations are pending.
 
-After required source work, full-text selection and human review, develop the approved capability analysis. Keep claim/source links, conflicting evidence, missingness and credit.
-
-A substantive blog, preprint, full conference paper or journal article may become an output. Choose its form from the evidence and audience. Repository acceptance, external peer review and public publication remain separate.
-
-Retain inherited draft dates and exploration status. Add a genuinely public output to OSRI's register only after checking its identity, type, date, project/work relationship and review status. A routine checkpoint or migration announcement does not automatically count as research publication.
+The [analysis guide](../analysis/seven-question-analysis/README.md) links the frozen aggregate inputs and expected results. The [collaborator work plan](../docs/coauthor-next-steps.md) identifies the scientific questions where human expertise would most improve the draft.

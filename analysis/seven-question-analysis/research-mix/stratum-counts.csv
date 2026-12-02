@@ -1,0 +1,1047 @@
+include_assigned_conflicts,marker_index,era,stratum,denominator,hits
+0,1,1,EBSCOhost / INCLUDE,52,10
+0,1,1,EBSCOhost / UNCERTAIN,9,2
+0,1,1,EBSCOhost | Web of Science / INCLUDE,102,20
+0,1,1,EBSCOhost | Web of Science / UNCERTAIN,20,4
+0,1,1,ProQuest / INCLUDE,36,8
+0,1,1,ProQuest / UNCERTAIN,26,7
+0,1,1,ProQuest | EBSCOhost / INCLUDE,19,6
+0,1,1,ProQuest | EBSCOhost / UNCERTAIN,14,5
+0,1,1,ProQuest | EBSCOhost | Web of Science / INCLUDE,76,19
+0,1,1,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,23,4
+0,1,1,ProQuest | Web of Science / INCLUDE,100,24
+0,1,1,ProQuest | Web of Science / UNCERTAIN,36,9
+0,1,1,Web of Science / INCLUDE,232,47
+0,1,1,Web of Science / UNCERTAIN,65,13
+0,1,2,EBSCOhost / INCLUDE,64,8
+0,1,2,EBSCOhost / UNCERTAIN,50,7
+0,1,2,EBSCOhost | Web of Science / INCLUDE,94,23
+0,1,2,EBSCOhost | Web of Science / UNCERTAIN,60,17
+0,1,2,ProQuest / INCLUDE,80,19
+0,1,2,ProQuest / UNCERTAIN,40,9
+0,1,2,ProQuest | EBSCOhost / INCLUDE,37,10
+0,1,2,ProQuest | EBSCOhost / UNCERTAIN,30,11
+0,1,2,ProQuest | EBSCOhost | Web of Science / INCLUDE,137,49
+0,1,2,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,52,10
+0,1,2,ProQuest | Web of Science / INCLUDE,149,37
+0,1,2,ProQuest | Web of Science / UNCERTAIN,67,16
+0,1,2,Web of Science / INCLUDE,385,70
+0,1,2,Web of Science / UNCERTAIN,124,31
+0,2,1,EBSCOhost / INCLUDE,52,17
+0,2,1,EBSCOhost / UNCERTAIN,9,2
+0,2,1,EBSCOhost | Web of Science / INCLUDE,102,29
+0,2,1,EBSCOhost | Web of Science / UNCERTAIN,20,6
+0,2,1,ProQuest / INCLUDE,36,13
+0,2,1,ProQuest / UNCERTAIN,26,8
+0,2,1,ProQuest | EBSCOhost / INCLUDE,19,4
+0,2,1,ProQuest | EBSCOhost / UNCERTAIN,14,2
+0,2,1,ProQuest | EBSCOhost | Web of Science / INCLUDE,76,34
+0,2,1,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,23,6
+0,2,1,ProQuest | Web of Science / INCLUDE,100,43
+0,2,1,ProQuest | Web of Science / UNCERTAIN,36,11
+0,2,1,Web of Science / INCLUDE,232,77
+0,2,1,Web of Science / UNCERTAIN,65,19
+0,2,2,EBSCOhost / INCLUDE,64,15
+0,2,2,EBSCOhost / UNCERTAIN,50,13
+0,2,2,EBSCOhost | Web of Science / INCLUDE,94,34
+0,2,2,EBSCOhost | Web of Science / UNCERTAIN,60,12
+0,2,2,ProQuest / INCLUDE,80,30
+0,2,2,ProQuest / UNCERTAIN,40,11
+0,2,2,ProQuest | EBSCOhost / INCLUDE,37,14
+0,2,2,ProQuest | EBSCOhost / UNCERTAIN,30,7
+0,2,2,ProQuest | EBSCOhost | Web of Science / INCLUDE,137,43
+0,2,2,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,52,9
+0,2,2,ProQuest | Web of Science / INCLUDE,149,43
+0,2,2,ProQuest | Web of Science / UNCERTAIN,67,16
+0,2,2,Web of Science / INCLUDE,385,166
+0,2,2,Web of Science / UNCERTAIN,124,25
+0,3,1,EBSCOhost / INCLUDE,52,4
+0,3,1,EBSCOhost / UNCERTAIN,9,0
+0,3,1,EBSCOhost | Web of Science / INCLUDE,102,5
+0,3,1,EBSCOhost | Web of Science / UNCERTAIN,20,1
+0,3,1,ProQuest / INCLUDE,36,4
+0,3,1,ProQuest / UNCERTAIN,26,1
+0,3,1,ProQuest | EBSCOhost / INCLUDE,19,0
+0,3,1,ProQuest | EBSCOhost / UNCERTAIN,14,1
+0,3,1,ProQuest | EBSCOhost | Web of Science / INCLUDE,76,2
+0,3,1,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,23,0
+0,3,1,ProQuest | Web of Science / INCLUDE,100,6
+0,3,1,ProQuest | Web of Science / UNCERTAIN,36,3
+0,3,1,Web of Science / INCLUDE,232,11
+0,3,1,Web of Science / UNCERTAIN,65,5
+0,3,2,EBSCOhost / INCLUDE,64,5
+0,3,2,EBSCOhost / UNCERTAIN,50,2
+0,3,2,EBSCOhost | Web of Science / INCLUDE,94,6
+0,3,2,EBSCOhost | Web of Science / UNCERTAIN,60,2
+0,3,2,ProQuest / INCLUDE,80,6
+0,3,2,ProQuest / UNCERTAIN,40,2
+0,3,2,ProQuest | EBSCOhost / INCLUDE,37,1
+0,3,2,ProQuest | EBSCOhost / UNCERTAIN,30,0
+0,3,2,ProQuest | EBSCOhost | Web of Science / INCLUDE,137,3
+0,3,2,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,52,1
+0,3,2,ProQuest | Web of Science / INCLUDE,149,6
+0,3,2,ProQuest | Web of Science / UNCERTAIN,67,1
+0,3,2,Web of Science / INCLUDE,385,20
+0,3,2,Web of Science / UNCERTAIN,124,3
+0,4,1,EBSCOhost / INCLUDE,52,6
+0,4,1,EBSCOhost / UNCERTAIN,9,1
+0,4,1,EBSCOhost | Web of Science / INCLUDE,102,21
+0,4,1,EBSCOhost | Web of Science / UNCERTAIN,20,3
+0,4,1,ProQuest / INCLUDE,36,6
+0,4,1,ProQuest / UNCERTAIN,26,2
+0,4,1,ProQuest | EBSCOhost / INCLUDE,19,3
+0,4,1,ProQuest | EBSCOhost / UNCERTAIN,14,1
+0,4,1,ProQuest | EBSCOhost | Web of Science / INCLUDE,76,10
+0,4,1,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,23,3
+0,4,1,ProQuest | Web of Science / INCLUDE,100,13
+0,4,1,ProQuest | Web of Science / UNCERTAIN,36,4
+0,4,1,Web of Science / INCLUDE,232,40
+0,4,1,Web of Science / UNCERTAIN,65,9
+0,4,2,EBSCOhost / INCLUDE,64,5
+0,4,2,EBSCOhost / UNCERTAIN,50,1
+0,4,2,EBSCOhost | Web of Science / INCLUDE,94,10
+0,4,2,EBSCOhost | Web of Science / UNCERTAIN,60,6
+0,4,2,ProQuest / INCLUDE,80,9
+0,4,2,ProQuest / UNCERTAIN,40,2
+0,4,2,ProQuest | EBSCOhost / INCLUDE,37,3
+0,4,2,ProQuest | EBSCOhost / UNCERTAIN,30,0
+0,4,2,ProQuest | EBSCOhost | Web of Science / INCLUDE,137,10
+0,4,2,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,52,3
+0,4,2,ProQuest | Web of Science / INCLUDE,149,15
+0,4,2,ProQuest | Web of Science / UNCERTAIN,67,5
+0,4,2,Web of Science / INCLUDE,385,43
+0,4,2,Web of Science / UNCERTAIN,124,7
+0,5,1,EBSCOhost / INCLUDE,52,2
+0,5,1,EBSCOhost / UNCERTAIN,9,1
+0,5,1,EBSCOhost | Web of Science / INCLUDE,102,8
+0,5,1,EBSCOhost | Web of Science / UNCERTAIN,20,3
+0,5,1,ProQuest / INCLUDE,36,7
+0,5,1,ProQuest / UNCERTAIN,26,1
+0,5,1,ProQuest | EBSCOhost / INCLUDE,19,1
+0,5,1,ProQuest | EBSCOhost / UNCERTAIN,14,0
+0,5,1,ProQuest | EBSCOhost | Web of Science / INCLUDE,76,6
+0,5,1,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,23,1
+0,5,1,ProQuest | Web of Science / INCLUDE,100,11
+0,5,1,ProQuest | Web of Science / UNCERTAIN,36,4
+0,5,1,Web of Science / INCLUDE,232,26
+0,5,1,Web of Science / UNCERTAIN,65,8
+0,5,2,EBSCOhost / INCLUDE,64,8
+0,5,2,EBSCOhost / UNCERTAIN,50,3
+0,5,2,EBSCOhost | Web of Science / INCLUDE,94,11
+0,5,2,EBSCOhost | Web of Science / UNCERTAIN,60,4
+0,5,2,ProQuest / INCLUDE,80,10
+0,5,2,ProQuest / UNCERTAIN,40,5
+0,5,2,ProQuest | EBSCOhost / INCLUDE,37,6
+0,5,2,ProQuest | EBSCOhost / UNCERTAIN,30,6
+0,5,2,ProQuest | EBSCOhost | Web of Science / INCLUDE,137,11
+0,5,2,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,52,3
+0,5,2,ProQuest | Web of Science / INCLUDE,149,22
+0,5,2,ProQuest | Web of Science / UNCERTAIN,67,7
+0,5,2,Web of Science / INCLUDE,385,58
+0,5,2,Web of Science / UNCERTAIN,124,13
+0,6,1,EBSCOhost / INCLUDE,52,2
+0,6,1,EBSCOhost / UNCERTAIN,9,0
+0,6,1,EBSCOhost | Web of Science / INCLUDE,102,9
+0,6,1,EBSCOhost | Web of Science / UNCERTAIN,20,1
+0,6,1,ProQuest / INCLUDE,36,2
+0,6,1,ProQuest / UNCERTAIN,26,1
+0,6,1,ProQuest | EBSCOhost / INCLUDE,19,1
+0,6,1,ProQuest | EBSCOhost / UNCERTAIN,14,0
+0,6,1,ProQuest | EBSCOhost | Web of Science / INCLUDE,76,7
+0,6,1,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,23,1
+0,6,1,ProQuest | Web of Science / INCLUDE,100,14
+0,6,1,ProQuest | Web of Science / UNCERTAIN,36,3
+0,6,1,Web of Science / INCLUDE,232,14
+0,6,1,Web of Science / UNCERTAIN,65,2
+0,6,2,EBSCOhost / INCLUDE,64,7
+0,6,2,EBSCOhost / UNCERTAIN,50,9
+0,6,2,EBSCOhost | Web of Science / INCLUDE,94,6
+0,6,2,EBSCOhost | Web of Science / UNCERTAIN,60,4
+0,6,2,ProQuest / INCLUDE,80,11
+0,6,2,ProQuest / UNCERTAIN,40,7
+0,6,2,ProQuest | EBSCOhost / INCLUDE,37,4
+0,6,2,ProQuest | EBSCOhost / UNCERTAIN,30,2
+0,6,2,ProQuest | EBSCOhost | Web of Science / INCLUDE,137,18
+0,6,2,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,52,4
+0,6,2,ProQuest | Web of Science / INCLUDE,149,25
+0,6,2,ProQuest | Web of Science / UNCERTAIN,67,1
+0,6,2,Web of Science / INCLUDE,385,35
+0,6,2,Web of Science / UNCERTAIN,124,9
+0,7,1,EBSCOhost / INCLUDE,52,15
+0,7,1,EBSCOhost / UNCERTAIN,9,4
+0,7,1,EBSCOhost | Web of Science / INCLUDE,102,37
+0,7,1,EBSCOhost | Web of Science / UNCERTAIN,20,6
+0,7,1,ProQuest / INCLUDE,36,17
+0,7,1,ProQuest / UNCERTAIN,26,9
+0,7,1,ProQuest | EBSCOhost / INCLUDE,19,5
+0,7,1,ProQuest | EBSCOhost / UNCERTAIN,14,3
+0,7,1,ProQuest | EBSCOhost | Web of Science / INCLUDE,76,23
+0,7,1,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,23,8
+0,7,1,ProQuest | Web of Science / INCLUDE,100,45
+0,7,1,ProQuest | Web of Science / UNCERTAIN,36,19
+0,7,1,Web of Science / INCLUDE,232,94
+0,7,1,Web of Science / UNCERTAIN,65,23
+0,7,2,EBSCOhost / INCLUDE,64,31
+0,7,2,EBSCOhost / UNCERTAIN,50,24
+0,7,2,EBSCOhost | Web of Science / INCLUDE,94,39
+0,7,2,EBSCOhost | Web of Science / UNCERTAIN,60,29
+0,7,2,ProQuest / INCLUDE,80,33
+0,7,2,ProQuest / UNCERTAIN,40,15
+0,7,2,ProQuest | EBSCOhost / INCLUDE,37,16
+0,7,2,ProQuest | EBSCOhost / UNCERTAIN,30,13
+0,7,2,ProQuest | EBSCOhost | Web of Science / INCLUDE,137,54
+0,7,2,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,52,26
+0,7,2,ProQuest | Web of Science / INCLUDE,149,68
+0,7,2,ProQuest | Web of Science / UNCERTAIN,67,37
+0,7,2,Web of Science / INCLUDE,385,172
+0,7,2,Web of Science / UNCERTAIN,124,52
+0,8,1,EBSCOhost / INCLUDE,52,0
+0,8,1,EBSCOhost / UNCERTAIN,9,0
+0,8,1,EBSCOhost | Web of Science / INCLUDE,102,4
+0,8,1,EBSCOhost | Web of Science / UNCERTAIN,20,0
+0,8,1,ProQuest / INCLUDE,36,3
+0,8,1,ProQuest / UNCERTAIN,26,0
+0,8,1,ProQuest | EBSCOhost / INCLUDE,19,0
+0,8,1,ProQuest | EBSCOhost / UNCERTAIN,14,0
+0,8,1,ProQuest | EBSCOhost | Web of Science / INCLUDE,76,2
+0,8,1,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,23,0
+0,8,1,ProQuest | Web of Science / INCLUDE,100,4
+0,8,1,ProQuest | Web of Science / UNCERTAIN,36,0
+0,8,1,Web of Science / INCLUDE,232,12
+0,8,1,Web of Science / UNCERTAIN,65,0
+0,8,2,EBSCOhost / INCLUDE,64,2
+0,8,2,EBSCOhost / UNCERTAIN,50,2
+0,8,2,EBSCOhost | Web of Science / INCLUDE,94,3
+0,8,2,EBSCOhost | Web of Science / UNCERTAIN,60,0
+0,8,2,ProQuest / INCLUDE,80,3
+0,8,2,ProQuest / UNCERTAIN,40,0
+0,8,2,ProQuest | EBSCOhost / INCLUDE,37,0
+0,8,2,ProQuest | EBSCOhost / UNCERTAIN,30,0
+0,8,2,ProQuest | EBSCOhost | Web of Science / INCLUDE,137,5
+0,8,2,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,52,1
+0,8,2,ProQuest | Web of Science / INCLUDE,149,9
+0,8,2,ProQuest | Web of Science / UNCERTAIN,67,2
+0,8,2,Web of Science / INCLUDE,385,10
+0,8,2,Web of Science / UNCERTAIN,124,3
+0,9,1,EBSCOhost / INCLUDE,52,1
+0,9,1,EBSCOhost / UNCERTAIN,9,0
+0,9,1,EBSCOhost | Web of Science / INCLUDE,102,1
+0,9,1,EBSCOhost | Web of Science / UNCERTAIN,20,0
+0,9,1,ProQuest / INCLUDE,36,0
+0,9,1,ProQuest / UNCERTAIN,26,1
+0,9,1,ProQuest | EBSCOhost / INCLUDE,19,0
+0,9,1,ProQuest | EBSCOhost / UNCERTAIN,14,0
+0,9,1,ProQuest | EBSCOhost | Web of Science / INCLUDE,76,3
+0,9,1,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,23,0
+0,9,1,ProQuest | Web of Science / INCLUDE,100,4
+0,9,1,ProQuest | Web of Science / UNCERTAIN,36,0
+0,9,1,Web of Science / INCLUDE,232,6
+0,9,1,Web of Science / UNCERTAIN,65,3
+0,9,2,EBSCOhost / INCLUDE,64,1
+0,9,2,EBSCOhost / UNCERTAIN,50,0
+0,9,2,EBSCOhost | Web of Science / INCLUDE,94,2
+0,9,2,EBSCOhost | Web of Science / UNCERTAIN,60,1
+0,9,2,ProQuest / INCLUDE,80,3
+0,9,2,ProQuest / UNCERTAIN,40,1
+0,9,2,ProQuest | EBSCOhost / INCLUDE,37,1
+0,9,2,ProQuest | EBSCOhost / UNCERTAIN,30,0
+0,9,2,ProQuest | EBSCOhost | Web of Science / INCLUDE,137,1
+0,9,2,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,52,1
+0,9,2,ProQuest | Web of Science / INCLUDE,149,4
+0,9,2,ProQuest | Web of Science / UNCERTAIN,67,2
+0,9,2,Web of Science / INCLUDE,385,8
+0,9,2,Web of Science / UNCERTAIN,124,1
+0,10,1,EBSCOhost / INCLUDE,52,3
+0,10,1,EBSCOhost / UNCERTAIN,9,2
+0,10,1,EBSCOhost | Web of Science / INCLUDE,102,12
+0,10,1,EBSCOhost | Web of Science / UNCERTAIN,20,3
+0,10,1,ProQuest / INCLUDE,36,6
+0,10,1,ProQuest / UNCERTAIN,26,6
+0,10,1,ProQuest | EBSCOhost / INCLUDE,19,4
+0,10,1,ProQuest | EBSCOhost / UNCERTAIN,14,1
+0,10,1,ProQuest | EBSCOhost | Web of Science / INCLUDE,76,12
+0,10,1,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,23,5
+0,10,1,ProQuest | Web of Science / INCLUDE,100,10
+0,10,1,ProQuest | Web of Science / UNCERTAIN,36,7
+0,10,1,Web of Science / INCLUDE,232,32
+0,10,1,Web of Science / UNCERTAIN,65,7
+0,10,2,EBSCOhost / INCLUDE,64,5
+0,10,2,EBSCOhost / UNCERTAIN,50,10
+0,10,2,EBSCOhost | Web of Science / INCLUDE,94,11
+0,10,2,EBSCOhost | Web of Science / UNCERTAIN,60,10
+0,10,2,ProQuest / INCLUDE,80,12
+0,10,2,ProQuest / UNCERTAIN,40,7
+0,10,2,ProQuest | EBSCOhost / INCLUDE,37,7
+0,10,2,ProQuest | EBSCOhost / UNCERTAIN,30,6
+0,10,2,ProQuest | EBSCOhost | Web of Science / INCLUDE,137,19
+0,10,2,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,52,8
+0,10,2,ProQuest | Web of Science / INCLUDE,149,12
+0,10,2,ProQuest | Web of Science / UNCERTAIN,67,8
+0,10,2,Web of Science / INCLUDE,385,50
+0,10,2,Web of Science / UNCERTAIN,124,14
+0,11,1,EBSCOhost / INCLUDE,52,4
+0,11,1,EBSCOhost / UNCERTAIN,9,0
+0,11,1,EBSCOhost | Web of Science / INCLUDE,102,3
+0,11,1,EBSCOhost | Web of Science / UNCERTAIN,20,3
+0,11,1,ProQuest / INCLUDE,36,1
+0,11,1,ProQuest / UNCERTAIN,26,3
+0,11,1,ProQuest | EBSCOhost / INCLUDE,19,1
+0,11,1,ProQuest | EBSCOhost / UNCERTAIN,14,1
+0,11,1,ProQuest | EBSCOhost | Web of Science / INCLUDE,76,4
+0,11,1,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,23,1
+0,11,1,ProQuest | Web of Science / INCLUDE,100,6
+0,11,1,ProQuest | Web of Science / UNCERTAIN,36,2
+0,11,1,Web of Science / INCLUDE,232,7
+0,11,1,Web of Science / UNCERTAIN,65,5
+0,11,2,EBSCOhost / INCLUDE,64,0
+0,11,2,EBSCOhost / UNCERTAIN,50,4
+0,11,2,EBSCOhost | Web of Science / INCLUDE,94,7
+0,11,2,EBSCOhost | Web of Science / UNCERTAIN,60,5
+0,11,2,ProQuest / INCLUDE,80,2
+0,11,2,ProQuest / UNCERTAIN,40,1
+0,11,2,ProQuest | EBSCOhost / INCLUDE,37,0
+0,11,2,ProQuest | EBSCOhost / UNCERTAIN,30,1
+0,11,2,ProQuest | EBSCOhost | Web of Science / INCLUDE,137,3
+0,11,2,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,52,0
+0,11,2,ProQuest | Web of Science / INCLUDE,149,10
+0,11,2,ProQuest | Web of Science / UNCERTAIN,67,5
+0,11,2,Web of Science / INCLUDE,385,24
+0,11,2,Web of Science / UNCERTAIN,124,12
+0,12,1,EBSCOhost / INCLUDE,52,0
+0,12,1,EBSCOhost / UNCERTAIN,9,0
+0,12,1,EBSCOhost | Web of Science / INCLUDE,102,0
+0,12,1,EBSCOhost | Web of Science / UNCERTAIN,20,0
+0,12,1,ProQuest / INCLUDE,36,0
+0,12,1,ProQuest / UNCERTAIN,26,0
+0,12,1,ProQuest | EBSCOhost / INCLUDE,19,0
+0,12,1,ProQuest | EBSCOhost / UNCERTAIN,14,0
+0,12,1,ProQuest | EBSCOhost | Web of Science / INCLUDE,76,1
+0,12,1,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,23,0
+0,12,1,ProQuest | Web of Science / INCLUDE,100,1
+0,12,1,ProQuest | Web of Science / UNCERTAIN,36,0
+0,12,1,Web of Science / INCLUDE,232,1
+0,12,1,Web of Science / UNCERTAIN,65,2
+0,12,2,EBSCOhost / INCLUDE,64,0
+0,12,2,EBSCOhost / UNCERTAIN,50,0
+0,12,2,EBSCOhost | Web of Science / INCLUDE,94,0
+0,12,2,EBSCOhost | Web of Science / UNCERTAIN,60,0
+0,12,2,ProQuest / INCLUDE,80,1
+0,12,2,ProQuest / UNCERTAIN,40,0
+0,12,2,ProQuest | EBSCOhost / INCLUDE,37,1
+0,12,2,ProQuest | EBSCOhost / UNCERTAIN,30,1
+0,12,2,ProQuest | EBSCOhost | Web of Science / INCLUDE,137,1
+0,12,2,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,52,1
+0,12,2,ProQuest | Web of Science / INCLUDE,149,5
+0,12,2,ProQuest | Web of Science / UNCERTAIN,67,0
+0,12,2,Web of Science / INCLUDE,385,2
+0,12,2,Web of Science / UNCERTAIN,124,1
+0,13,1,EBSCOhost / INCLUDE,52,4
+0,13,1,EBSCOhost / UNCERTAIN,9,1
+0,13,1,EBSCOhost | Web of Science / INCLUDE,102,12
+0,13,1,EBSCOhost | Web of Science / UNCERTAIN,20,3
+0,13,1,ProQuest / INCLUDE,36,6
+0,13,1,ProQuest / UNCERTAIN,26,0
+0,13,1,ProQuest | EBSCOhost / INCLUDE,19,2
+0,13,1,ProQuest | EBSCOhost / UNCERTAIN,14,0
+0,13,1,ProQuest | EBSCOhost | Web of Science / INCLUDE,76,8
+0,13,1,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,23,1
+0,13,1,ProQuest | Web of Science / INCLUDE,100,11
+0,13,1,ProQuest | Web of Science / UNCERTAIN,36,3
+0,13,1,Web of Science / INCLUDE,232,24
+0,13,1,Web of Science / UNCERTAIN,65,3
+0,13,2,EBSCOhost / INCLUDE,64,12
+0,13,2,EBSCOhost / UNCERTAIN,50,5
+0,13,2,EBSCOhost | Web of Science / INCLUDE,94,11
+0,13,2,EBSCOhost | Web of Science / UNCERTAIN,60,1
+0,13,2,ProQuest / INCLUDE,80,6
+0,13,2,ProQuest / UNCERTAIN,40,1
+0,13,2,ProQuest | EBSCOhost / INCLUDE,37,2
+0,13,2,ProQuest | EBSCOhost / UNCERTAIN,30,2
+0,13,2,ProQuest | EBSCOhost | Web of Science / INCLUDE,137,10
+0,13,2,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,52,1
+0,13,2,ProQuest | Web of Science / INCLUDE,149,23
+0,13,2,ProQuest | Web of Science / UNCERTAIN,67,4
+0,13,2,Web of Science / INCLUDE,385,38
+0,13,2,Web of Science / UNCERTAIN,124,2
+0,14,1,EBSCOhost / INCLUDE,52,3
+0,14,1,EBSCOhost / UNCERTAIN,9,0
+0,14,1,EBSCOhost | Web of Science / INCLUDE,102,1
+0,14,1,EBSCOhost | Web of Science / UNCERTAIN,20,0
+0,14,1,ProQuest / INCLUDE,36,0
+0,14,1,ProQuest / UNCERTAIN,26,1
+0,14,1,ProQuest | EBSCOhost / INCLUDE,19,0
+0,14,1,ProQuest | EBSCOhost / UNCERTAIN,14,0
+0,14,1,ProQuest | EBSCOhost | Web of Science / INCLUDE,76,0
+0,14,1,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,23,1
+0,14,1,ProQuest | Web of Science / INCLUDE,100,0
+0,14,1,ProQuest | Web of Science / UNCERTAIN,36,1
+0,14,1,Web of Science / INCLUDE,232,6
+0,14,1,Web of Science / UNCERTAIN,65,0
+0,14,2,EBSCOhost / INCLUDE,64,2
+0,14,2,EBSCOhost / UNCERTAIN,50,0
+0,14,2,EBSCOhost | Web of Science / INCLUDE,94,1
+0,14,2,EBSCOhost | Web of Science / UNCERTAIN,60,3
+0,14,2,ProQuest / INCLUDE,80,2
+0,14,2,ProQuest / UNCERTAIN,40,0
+0,14,2,ProQuest | EBSCOhost / INCLUDE,37,1
+0,14,2,ProQuest | EBSCOhost / UNCERTAIN,30,0
+0,14,2,ProQuest | EBSCOhost | Web of Science / INCLUDE,137,1
+0,14,2,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,52,1
+0,14,2,ProQuest | Web of Science / INCLUDE,149,3
+0,14,2,ProQuest | Web of Science / UNCERTAIN,67,5
+0,14,2,Web of Science / INCLUDE,385,8
+0,14,2,Web of Science / UNCERTAIN,124,5
+0,15,1,EBSCOhost / INCLUDE,52,1
+0,15,1,EBSCOhost / UNCERTAIN,9,0
+0,15,1,EBSCOhost | Web of Science / INCLUDE,102,0
+0,15,1,EBSCOhost | Web of Science / UNCERTAIN,20,0
+0,15,1,ProQuest / INCLUDE,36,0
+0,15,1,ProQuest / UNCERTAIN,26,1
+0,15,1,ProQuest | EBSCOhost / INCLUDE,19,0
+0,15,1,ProQuest | EBSCOhost / UNCERTAIN,14,0
+0,15,1,ProQuest | EBSCOhost | Web of Science / INCLUDE,76,0
+0,15,1,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,23,0
+0,15,1,ProQuest | Web of Science / INCLUDE,100,0
+0,15,1,ProQuest | Web of Science / UNCERTAIN,36,0
+0,15,1,Web of Science / INCLUDE,232,2
+0,15,1,Web of Science / UNCERTAIN,65,0
+0,15,2,EBSCOhost / INCLUDE,64,0
+0,15,2,EBSCOhost / UNCERTAIN,50,0
+0,15,2,EBSCOhost | Web of Science / INCLUDE,94,0
+0,15,2,EBSCOhost | Web of Science / UNCERTAIN,60,1
+0,15,2,ProQuest / INCLUDE,80,0
+0,15,2,ProQuest / UNCERTAIN,40,0
+0,15,2,ProQuest | EBSCOhost / INCLUDE,37,0
+0,15,2,ProQuest | EBSCOhost / UNCERTAIN,30,0
+0,15,2,ProQuest | EBSCOhost | Web of Science / INCLUDE,137,0
+0,15,2,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,52,0
+0,15,2,ProQuest | Web of Science / INCLUDE,149,2
+0,15,2,ProQuest | Web of Science / UNCERTAIN,67,3
+0,15,2,Web of Science / INCLUDE,385,6
+0,15,2,Web of Science / UNCERTAIN,124,2
+0,16,1,EBSCOhost / INCLUDE,52,23
+0,16,1,EBSCOhost / UNCERTAIN,9,0
+0,16,1,EBSCOhost | Web of Science / INCLUDE,102,42
+0,16,1,EBSCOhost | Web of Science / UNCERTAIN,20,4
+0,16,1,ProQuest / INCLUDE,36,16
+0,16,1,ProQuest / UNCERTAIN,26,3
+0,16,1,ProQuest | EBSCOhost / INCLUDE,19,2
+0,16,1,ProQuest | EBSCOhost / UNCERTAIN,14,3
+0,16,1,ProQuest | EBSCOhost | Web of Science / INCLUDE,76,27
+0,16,1,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,23,3
+0,16,1,ProQuest | Web of Science / INCLUDE,100,39
+0,16,1,ProQuest | Web of Science / UNCERTAIN,36,7
+0,16,1,Web of Science / INCLUDE,232,99
+0,16,1,Web of Science / UNCERTAIN,65,8
+0,16,2,EBSCOhost / INCLUDE,64,31
+0,16,2,EBSCOhost / UNCERTAIN,50,9
+0,16,2,EBSCOhost | Web of Science / INCLUDE,94,35
+0,16,2,EBSCOhost | Web of Science / UNCERTAIN,60,6
+0,16,2,ProQuest / INCLUDE,80,35
+0,16,2,ProQuest / UNCERTAIN,40,5
+0,16,2,ProQuest | EBSCOhost / INCLUDE,37,11
+0,16,2,ProQuest | EBSCOhost / UNCERTAIN,30,6
+0,16,2,ProQuest | EBSCOhost | Web of Science / INCLUDE,137,56
+0,16,2,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,52,7
+0,16,2,ProQuest | Web of Science / INCLUDE,149,52
+0,16,2,ProQuest | Web of Science / UNCERTAIN,67,10
+0,16,2,Web of Science / INCLUDE,385,159
+0,16,2,Web of Science / UNCERTAIN,124,18
+0,17,1,EBSCOhost / INCLUDE,23,4
+0,17,1,EBSCOhost | Web of Science / INCLUDE,42,12
+0,17,1,EBSCOhost | Web of Science / UNCERTAIN,4,1
+0,17,1,ProQuest / INCLUDE,16,5
+0,17,1,ProQuest / UNCERTAIN,3,1
+0,17,1,ProQuest | EBSCOhost / INCLUDE,2,1
+0,17,1,ProQuest | EBSCOhost / UNCERTAIN,3,2
+0,17,1,ProQuest | EBSCOhost | Web of Science / INCLUDE,27,6
+0,17,1,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,3,1
+0,17,1,ProQuest | Web of Science / INCLUDE,39,9
+0,17,1,ProQuest | Web of Science / UNCERTAIN,7,2
+0,17,1,Web of Science / INCLUDE,99,23
+0,17,1,Web of Science / UNCERTAIN,8,3
+0,17,2,EBSCOhost / INCLUDE,31,6
+0,17,2,EBSCOhost / UNCERTAIN,9,1
+0,17,2,EBSCOhost | Web of Science / INCLUDE,35,9
+0,17,2,EBSCOhost | Web of Science / UNCERTAIN,6,1
+0,17,2,ProQuest / INCLUDE,35,6
+0,17,2,ProQuest / UNCERTAIN,5,1
+0,17,2,ProQuest | EBSCOhost / INCLUDE,11,5
+0,17,2,ProQuest | EBSCOhost / UNCERTAIN,6,0
+0,17,2,ProQuest | EBSCOhost | Web of Science / INCLUDE,56,18
+0,17,2,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,7,4
+0,17,2,ProQuest | Web of Science / INCLUDE,52,9
+0,17,2,ProQuest | Web of Science / UNCERTAIN,10,4
+0,17,2,Web of Science / INCLUDE,159,31
+0,17,2,Web of Science / UNCERTAIN,18,4
+0,18,1,EBSCOhost | Web of Science / INCLUDE,86,83
+0,18,1,EBSCOhost | Web of Science / UNCERTAIN,19,18
+0,18,1,ProQuest | EBSCOhost | Web of Science / INCLUDE,69,67
+0,18,1,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,20,19
+0,18,1,ProQuest | Web of Science / INCLUDE,91,86
+0,18,1,ProQuest | Web of Science / UNCERTAIN,32,29
+0,18,1,Web of Science / INCLUDE,204,199
+0,18,1,Web of Science / UNCERTAIN,57,55
+0,18,2,EBSCOhost | Web of Science / INCLUDE,81,77
+0,18,2,EBSCOhost | Web of Science / UNCERTAIN,54,51
+0,18,2,ProQuest | EBSCOhost | Web of Science / INCLUDE,122,117
+0,18,2,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,45,43
+0,18,2,ProQuest | Web of Science / INCLUDE,129,123
+0,18,2,ProQuest | Web of Science / UNCERTAIN,60,57
+0,18,2,Web of Science / INCLUDE,331,315
+0,18,2,Web of Science / UNCERTAIN,113,107
+0,19,1,EBSCOhost | Web of Science / INCLUDE,86,38
+0,19,1,EBSCOhost | Web of Science / UNCERTAIN,19,5
+0,19,1,ProQuest | EBSCOhost | Web of Science / INCLUDE,69,37
+0,19,1,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,20,11
+0,19,1,ProQuest | Web of Science / INCLUDE,91,52
+0,19,1,ProQuest | Web of Science / UNCERTAIN,32,17
+0,19,1,Web of Science / INCLUDE,204,88
+0,19,1,Web of Science / UNCERTAIN,57,17
+0,19,2,EBSCOhost | Web of Science / INCLUDE,81,28
+0,19,2,EBSCOhost | Web of Science / UNCERTAIN,54,24
+0,19,2,ProQuest | EBSCOhost | Web of Science / INCLUDE,122,61
+0,19,2,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,45,22
+0,19,2,ProQuest | Web of Science / INCLUDE,129,77
+0,19,2,ProQuest | Web of Science / UNCERTAIN,60,33
+0,19,2,Web of Science / INCLUDE,331,132
+0,19,2,Web of Science / UNCERTAIN,113,49
+0,20,1,EBSCOhost | Web of Science / INCLUDE,86,5
+0,20,1,EBSCOhost | Web of Science / UNCERTAIN,19,1
+0,20,1,ProQuest | EBSCOhost | Web of Science / INCLUDE,69,1
+0,20,1,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,20,2
+0,20,1,ProQuest | Web of Science / INCLUDE,91,2
+0,20,1,ProQuest | Web of Science / UNCERTAIN,32,1
+0,20,1,Web of Science / INCLUDE,204,15
+0,20,1,Web of Science / UNCERTAIN,57,2
+0,20,2,EBSCOhost | Web of Science / INCLUDE,81,5
+0,20,2,EBSCOhost | Web of Science / UNCERTAIN,54,2
+0,20,2,ProQuest | EBSCOhost | Web of Science / INCLUDE,122,5
+0,20,2,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,45,2
+0,20,2,ProQuest | Web of Science / INCLUDE,129,6
+0,20,2,ProQuest | Web of Science / UNCERTAIN,60,6
+0,20,2,Web of Science / INCLUDE,331,20
+0,20,2,Web of Science / UNCERTAIN,113,11
+1,1,1,EBSCOhost / INCLUDE,52,10
+1,1,1,EBSCOhost / UNCERTAIN,9,2
+1,1,1,EBSCOhost | Web of Science / INCLUDE,102,20
+1,1,1,EBSCOhost | Web of Science / UNCERTAIN,20,4
+1,1,1,ProQuest / INCLUDE,36,8
+1,1,1,ProQuest / UNCERTAIN,26,7
+1,1,1,ProQuest | EBSCOhost / INCLUDE,19,6
+1,1,1,ProQuest | EBSCOhost / UNCERTAIN,14,5
+1,1,1,ProQuest | EBSCOhost | Web of Science / INCLUDE,76,19
+1,1,1,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,23,4
+1,1,1,ProQuest | Web of Science / INCLUDE,100,24
+1,1,1,ProQuest | Web of Science / UNCERTAIN,37,10
+1,1,1,Web of Science / INCLUDE,232,47
+1,1,1,Web of Science / UNCERTAIN,65,13
+1,1,2,EBSCOhost / INCLUDE,64,8
+1,1,2,EBSCOhost / UNCERTAIN,50,7
+1,1,2,EBSCOhost | Web of Science / INCLUDE,94,23
+1,1,2,EBSCOhost | Web of Science / UNCERTAIN,61,18
+1,1,2,ProQuest / INCLUDE,80,19
+1,1,2,ProQuest / UNCERTAIN,40,9
+1,1,2,ProQuest | EBSCOhost / INCLUDE,37,10
+1,1,2,ProQuest | EBSCOhost / UNCERTAIN,30,11
+1,1,2,ProQuest | EBSCOhost | Web of Science / INCLUDE,138,50
+1,1,2,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,54,10
+1,1,2,ProQuest | Web of Science / INCLUDE,152,39
+1,1,2,ProQuest | Web of Science / UNCERTAIN,68,16
+1,1,2,Web of Science / INCLUDE,385,70
+1,1,2,Web of Science / UNCERTAIN,124,31
+1,2,1,EBSCOhost / INCLUDE,52,17
+1,2,1,EBSCOhost / UNCERTAIN,9,2
+1,2,1,EBSCOhost | Web of Science / INCLUDE,102,29
+1,2,1,EBSCOhost | Web of Science / UNCERTAIN,20,6
+1,2,1,ProQuest / INCLUDE,36,13
+1,2,1,ProQuest / UNCERTAIN,26,8
+1,2,1,ProQuest | EBSCOhost / INCLUDE,19,4
+1,2,1,ProQuest | EBSCOhost / UNCERTAIN,14,2
+1,2,1,ProQuest | EBSCOhost | Web of Science / INCLUDE,76,34
+1,2,1,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,23,6
+1,2,1,ProQuest | Web of Science / INCLUDE,100,43
+1,2,1,ProQuest | Web of Science / UNCERTAIN,37,11
+1,2,1,Web of Science / INCLUDE,232,77
+1,2,1,Web of Science / UNCERTAIN,65,19
+1,2,2,EBSCOhost / INCLUDE,64,15
+1,2,2,EBSCOhost / UNCERTAIN,50,13
+1,2,2,EBSCOhost | Web of Science / INCLUDE,94,34
+1,2,2,EBSCOhost | Web of Science / UNCERTAIN,61,12
+1,2,2,ProQuest / INCLUDE,80,30
+1,2,2,ProQuest / UNCERTAIN,40,11
+1,2,2,ProQuest | EBSCOhost / INCLUDE,37,14
+1,2,2,ProQuest | EBSCOhost / UNCERTAIN,30,7
+1,2,2,ProQuest | EBSCOhost | Web of Science / INCLUDE,138,43
+1,2,2,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,54,10
+1,2,2,ProQuest | Web of Science / INCLUDE,152,44
+1,2,2,ProQuest | Web of Science / UNCERTAIN,68,16
+1,2,2,Web of Science / INCLUDE,385,166
+1,2,2,Web of Science / UNCERTAIN,124,25
+1,3,1,EBSCOhost / INCLUDE,52,4
+1,3,1,EBSCOhost / UNCERTAIN,9,0
+1,3,1,EBSCOhost | Web of Science / INCLUDE,102,5
+1,3,1,EBSCOhost | Web of Science / UNCERTAIN,20,1
+1,3,1,ProQuest / INCLUDE,36,4
+1,3,1,ProQuest / UNCERTAIN,26,1
+1,3,1,ProQuest | EBSCOhost / INCLUDE,19,0
+1,3,1,ProQuest | EBSCOhost / UNCERTAIN,14,1
+1,3,1,ProQuest | EBSCOhost | Web of Science / INCLUDE,76,2
+1,3,1,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,23,0
+1,3,1,ProQuest | Web of Science / INCLUDE,100,6
+1,3,1,ProQuest | Web of Science / UNCERTAIN,37,3
+1,3,1,Web of Science / INCLUDE,232,11
+1,3,1,Web of Science / UNCERTAIN,65,5
+1,3,2,EBSCOhost / INCLUDE,64,5
+1,3,2,EBSCOhost / UNCERTAIN,50,2
+1,3,2,EBSCOhost | Web of Science / INCLUDE,94,6
+1,3,2,EBSCOhost | Web of Science / UNCERTAIN,61,2
+1,3,2,ProQuest / INCLUDE,80,6
+1,3,2,ProQuest / UNCERTAIN,40,2
+1,3,2,ProQuest | EBSCOhost / INCLUDE,37,1
+1,3,2,ProQuest | EBSCOhost / UNCERTAIN,30,0
+1,3,2,ProQuest | EBSCOhost | Web of Science / INCLUDE,138,3
+1,3,2,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,54,1
+1,3,2,ProQuest | Web of Science / INCLUDE,152,6
+1,3,2,ProQuest | Web of Science / UNCERTAIN,68,1
+1,3,2,Web of Science / INCLUDE,385,20
+1,3,2,Web of Science / UNCERTAIN,124,3
+1,4,1,EBSCOhost / INCLUDE,52,6
+1,4,1,EBSCOhost / UNCERTAIN,9,1
+1,4,1,EBSCOhost | Web of Science / INCLUDE,102,21
+1,4,1,EBSCOhost | Web of Science / UNCERTAIN,20,3
+1,4,1,ProQuest / INCLUDE,36,6
+1,4,1,ProQuest / UNCERTAIN,26,2
+1,4,1,ProQuest | EBSCOhost / INCLUDE,19,3
+1,4,1,ProQuest | EBSCOhost / UNCERTAIN,14,1
+1,4,1,ProQuest | EBSCOhost | Web of Science / INCLUDE,76,10
+1,4,1,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,23,3
+1,4,1,ProQuest | Web of Science / INCLUDE,100,13
+1,4,1,ProQuest | Web of Science / UNCERTAIN,37,4
+1,4,1,Web of Science / INCLUDE,232,40
+1,4,1,Web of Science / UNCERTAIN,65,9
+1,4,2,EBSCOhost / INCLUDE,64,5
+1,4,2,EBSCOhost / UNCERTAIN,50,1
+1,4,2,EBSCOhost | Web of Science / INCLUDE,94,10
+1,4,2,EBSCOhost | Web of Science / UNCERTAIN,61,6
+1,4,2,ProQuest / INCLUDE,80,9
+1,4,2,ProQuest / UNCERTAIN,40,2
+1,4,2,ProQuest | EBSCOhost / INCLUDE,37,3
+1,4,2,ProQuest | EBSCOhost / UNCERTAIN,30,0
+1,4,2,ProQuest | EBSCOhost | Web of Science / INCLUDE,138,11
+1,4,2,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,54,3
+1,4,2,ProQuest | Web of Science / INCLUDE,152,15
+1,4,2,ProQuest | Web of Science / UNCERTAIN,68,5
+1,4,2,Web of Science / INCLUDE,385,43
+1,4,2,Web of Science / UNCERTAIN,124,7
+1,5,1,EBSCOhost / INCLUDE,52,2
+1,5,1,EBSCOhost / UNCERTAIN,9,1
+1,5,1,EBSCOhost | Web of Science / INCLUDE,102,8
+1,5,1,EBSCOhost | Web of Science / UNCERTAIN,20,3
+1,5,1,ProQuest / INCLUDE,36,7
+1,5,1,ProQuest / UNCERTAIN,26,1
+1,5,1,ProQuest | EBSCOhost / INCLUDE,19,1
+1,5,1,ProQuest | EBSCOhost / UNCERTAIN,14,0
+1,5,1,ProQuest | EBSCOhost | Web of Science / INCLUDE,76,6
+1,5,1,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,23,1
+1,5,1,ProQuest | Web of Science / INCLUDE,100,11
+1,5,1,ProQuest | Web of Science / UNCERTAIN,37,4
+1,5,1,Web of Science / INCLUDE,232,26
+1,5,1,Web of Science / UNCERTAIN,65,8
+1,5,2,EBSCOhost / INCLUDE,64,8
+1,5,2,EBSCOhost / UNCERTAIN,50,3
+1,5,2,EBSCOhost | Web of Science / INCLUDE,94,11
+1,5,2,EBSCOhost | Web of Science / UNCERTAIN,61,4
+1,5,2,ProQuest / INCLUDE,80,10
+1,5,2,ProQuest / UNCERTAIN,40,5
+1,5,2,ProQuest | EBSCOhost / INCLUDE,37,6
+1,5,2,ProQuest | EBSCOhost / UNCERTAIN,30,6
+1,5,2,ProQuest | EBSCOhost | Web of Science / INCLUDE,138,11
+1,5,2,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,54,3
+1,5,2,ProQuest | Web of Science / INCLUDE,152,22
+1,5,2,ProQuest | Web of Science / UNCERTAIN,68,8
+1,5,2,Web of Science / INCLUDE,385,58
+1,5,2,Web of Science / UNCERTAIN,124,13
+1,6,1,EBSCOhost / INCLUDE,52,2
+1,6,1,EBSCOhost / UNCERTAIN,9,0
+1,6,1,EBSCOhost | Web of Science / INCLUDE,102,9
+1,6,1,EBSCOhost | Web of Science / UNCERTAIN,20,1
+1,6,1,ProQuest / INCLUDE,36,2
+1,6,1,ProQuest / UNCERTAIN,26,1
+1,6,1,ProQuest | EBSCOhost / INCLUDE,19,1
+1,6,1,ProQuest | EBSCOhost / UNCERTAIN,14,0
+1,6,1,ProQuest | EBSCOhost | Web of Science / INCLUDE,76,7
+1,6,1,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,23,1
+1,6,1,ProQuest | Web of Science / INCLUDE,100,14
+1,6,1,ProQuest | Web of Science / UNCERTAIN,37,3
+1,6,1,Web of Science / INCLUDE,232,14
+1,6,1,Web of Science / UNCERTAIN,65,2
+1,6,2,EBSCOhost / INCLUDE,64,7
+1,6,2,EBSCOhost / UNCERTAIN,50,9
+1,6,2,EBSCOhost | Web of Science / INCLUDE,94,6
+1,6,2,EBSCOhost | Web of Science / UNCERTAIN,61,4
+1,6,2,ProQuest / INCLUDE,80,11
+1,6,2,ProQuest / UNCERTAIN,40,7
+1,6,2,ProQuest | EBSCOhost / INCLUDE,37,4
+1,6,2,ProQuest | EBSCOhost / UNCERTAIN,30,2
+1,6,2,ProQuest | EBSCOhost | Web of Science / INCLUDE,138,18
+1,6,2,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,54,4
+1,6,2,ProQuest | Web of Science / INCLUDE,152,25
+1,6,2,ProQuest | Web of Science / UNCERTAIN,68,1
+1,6,2,Web of Science / INCLUDE,385,35
+1,6,2,Web of Science / UNCERTAIN,124,9
+1,7,1,EBSCOhost / INCLUDE,52,15
+1,7,1,EBSCOhost / UNCERTAIN,9,4
+1,7,1,EBSCOhost | Web of Science / INCLUDE,102,37
+1,7,1,EBSCOhost | Web of Science / UNCERTAIN,20,6
+1,7,1,ProQuest / INCLUDE,36,17
+1,7,1,ProQuest / UNCERTAIN,26,9
+1,7,1,ProQuest | EBSCOhost / INCLUDE,19,5
+1,7,1,ProQuest | EBSCOhost / UNCERTAIN,14,3
+1,7,1,ProQuest | EBSCOhost | Web of Science / INCLUDE,76,23
+1,7,1,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,23,8
+1,7,1,ProQuest | Web of Science / INCLUDE,100,45
+1,7,1,ProQuest | Web of Science / UNCERTAIN,37,20
+1,7,1,Web of Science / INCLUDE,232,94
+1,7,1,Web of Science / UNCERTAIN,65,23
+1,7,2,EBSCOhost / INCLUDE,64,31
+1,7,2,EBSCOhost / UNCERTAIN,50,24
+1,7,2,EBSCOhost | Web of Science / INCLUDE,94,39
+1,7,2,EBSCOhost | Web of Science / UNCERTAIN,61,29
+1,7,2,ProQuest / INCLUDE,80,33
+1,7,2,ProQuest / UNCERTAIN,40,15
+1,7,2,ProQuest | EBSCOhost / INCLUDE,37,16
+1,7,2,ProQuest | EBSCOhost / UNCERTAIN,30,13
+1,7,2,ProQuest | EBSCOhost | Web of Science / INCLUDE,138,54
+1,7,2,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,54,28
+1,7,2,ProQuest | Web of Science / INCLUDE,152,69
+1,7,2,ProQuest | Web of Science / UNCERTAIN,68,37
+1,7,2,Web of Science / INCLUDE,385,172
+1,7,2,Web of Science / UNCERTAIN,124,52
+1,8,1,EBSCOhost / INCLUDE,52,0
+1,8,1,EBSCOhost / UNCERTAIN,9,0
+1,8,1,EBSCOhost | Web of Science / INCLUDE,102,4
+1,8,1,EBSCOhost | Web of Science / UNCERTAIN,20,0
+1,8,1,ProQuest / INCLUDE,36,3
+1,8,1,ProQuest / UNCERTAIN,26,0
+1,8,1,ProQuest | EBSCOhost / INCLUDE,19,0
+1,8,1,ProQuest | EBSCOhost / UNCERTAIN,14,0
+1,8,1,ProQuest | EBSCOhost | Web of Science / INCLUDE,76,2
+1,8,1,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,23,0
+1,8,1,ProQuest | Web of Science / INCLUDE,100,4
+1,8,1,ProQuest | Web of Science / UNCERTAIN,37,0
+1,8,1,Web of Science / INCLUDE,232,12
+1,8,1,Web of Science / UNCERTAIN,65,0
+1,8,2,EBSCOhost / INCLUDE,64,2
+1,8,2,EBSCOhost / UNCERTAIN,50,2
+1,8,2,EBSCOhost | Web of Science / INCLUDE,94,3
+1,8,2,EBSCOhost | Web of Science / UNCERTAIN,61,0
+1,8,2,ProQuest / INCLUDE,80,3
+1,8,2,ProQuest / UNCERTAIN,40,0
+1,8,2,ProQuest | EBSCOhost / INCLUDE,37,0
+1,8,2,ProQuest | EBSCOhost / UNCERTAIN,30,0
+1,8,2,ProQuest | EBSCOhost | Web of Science / INCLUDE,138,5
+1,8,2,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,54,1
+1,8,2,ProQuest | Web of Science / INCLUDE,152,10
+1,8,2,ProQuest | Web of Science / UNCERTAIN,68,2
+1,8,2,Web of Science / INCLUDE,385,10
+1,8,2,Web of Science / UNCERTAIN,124,3
+1,9,1,EBSCOhost / INCLUDE,52,1
+1,9,1,EBSCOhost / UNCERTAIN,9,0
+1,9,1,EBSCOhost | Web of Science / INCLUDE,102,1
+1,9,1,EBSCOhost | Web of Science / UNCERTAIN,20,0
+1,9,1,ProQuest / INCLUDE,36,0
+1,9,1,ProQuest / UNCERTAIN,26,1
+1,9,1,ProQuest | EBSCOhost / INCLUDE,19,0
+1,9,1,ProQuest | EBSCOhost / UNCERTAIN,14,0
+1,9,1,ProQuest | EBSCOhost | Web of Science / INCLUDE,76,3
+1,9,1,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,23,0
+1,9,1,ProQuest | Web of Science / INCLUDE,100,4
+1,9,1,ProQuest | Web of Science / UNCERTAIN,37,0
+1,9,1,Web of Science / INCLUDE,232,6
+1,9,1,Web of Science / UNCERTAIN,65,3
+1,9,2,EBSCOhost / INCLUDE,64,1
+1,9,2,EBSCOhost / UNCERTAIN,50,0
+1,9,2,EBSCOhost | Web of Science / INCLUDE,94,2
+1,9,2,EBSCOhost | Web of Science / UNCERTAIN,61,1
+1,9,2,ProQuest / INCLUDE,80,3
+1,9,2,ProQuest / UNCERTAIN,40,1
+1,9,2,ProQuest | EBSCOhost / INCLUDE,37,1
+1,9,2,ProQuest | EBSCOhost / UNCERTAIN,30,0
+1,9,2,ProQuest | EBSCOhost | Web of Science / INCLUDE,138,1
+1,9,2,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,54,1
+1,9,2,ProQuest | Web of Science / INCLUDE,152,4
+1,9,2,ProQuest | Web of Science / UNCERTAIN,68,2
+1,9,2,Web of Science / INCLUDE,385,8
+1,9,2,Web of Science / UNCERTAIN,124,1
+1,10,1,EBSCOhost / INCLUDE,52,3
+1,10,1,EBSCOhost / UNCERTAIN,9,2
+1,10,1,EBSCOhost | Web of Science / INCLUDE,102,12
+1,10,1,EBSCOhost | Web of Science / UNCERTAIN,20,3
+1,10,1,ProQuest / INCLUDE,36,6
+1,10,1,ProQuest / UNCERTAIN,26,6
+1,10,1,ProQuest | EBSCOhost / INCLUDE,19,4
+1,10,1,ProQuest | EBSCOhost / UNCERTAIN,14,1
+1,10,1,ProQuest | EBSCOhost | Web of Science / INCLUDE,76,12
+1,10,1,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,23,5
+1,10,1,ProQuest | Web of Science / INCLUDE,100,10
+1,10,1,ProQuest | Web of Science / UNCERTAIN,37,7
+1,10,1,Web of Science / INCLUDE,232,32
+1,10,1,Web of Science / UNCERTAIN,65,7
+1,10,2,EBSCOhost / INCLUDE,64,5
+1,10,2,EBSCOhost / UNCERTAIN,50,10
+1,10,2,EBSCOhost | Web of Science / INCLUDE,94,11
+1,10,2,EBSCOhost | Web of Science / UNCERTAIN,61,10
+1,10,2,ProQuest / INCLUDE,80,12
+1,10,2,ProQuest / UNCERTAIN,40,7
+1,10,2,ProQuest | EBSCOhost / INCLUDE,37,7
+1,10,2,ProQuest | EBSCOhost / UNCERTAIN,30,6
+1,10,2,ProQuest | EBSCOhost | Web of Science / INCLUDE,138,20
+1,10,2,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,54,8
+1,10,2,ProQuest | Web of Science / INCLUDE,152,12
+1,10,2,ProQuest | Web of Science / UNCERTAIN,68,8
+1,10,2,Web of Science / INCLUDE,385,50
+1,10,2,Web of Science / UNCERTAIN,124,14
+1,11,1,EBSCOhost / INCLUDE,52,4
+1,11,1,EBSCOhost / UNCERTAIN,9,0
+1,11,1,EBSCOhost | Web of Science / INCLUDE,102,3
+1,11,1,EBSCOhost | Web of Science / UNCERTAIN,20,3
+1,11,1,ProQuest / INCLUDE,36,1
+1,11,1,ProQuest / UNCERTAIN,26,3
+1,11,1,ProQuest | EBSCOhost / INCLUDE,19,1
+1,11,1,ProQuest | EBSCOhost / UNCERTAIN,14,1
+1,11,1,ProQuest | EBSCOhost | Web of Science / INCLUDE,76,4
+1,11,1,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,23,1
+1,11,1,ProQuest | Web of Science / INCLUDE,100,6
+1,11,1,ProQuest | Web of Science / UNCERTAIN,37,2
+1,11,1,Web of Science / INCLUDE,232,7
+1,11,1,Web of Science / UNCERTAIN,65,5
+1,11,2,EBSCOhost / INCLUDE,64,0
+1,11,2,EBSCOhost / UNCERTAIN,50,4
+1,11,2,EBSCOhost | Web of Science / INCLUDE,94,7
+1,11,2,EBSCOhost | Web of Science / UNCERTAIN,61,5
+1,11,2,ProQuest / INCLUDE,80,2
+1,11,2,ProQuest / UNCERTAIN,40,1
+1,11,2,ProQuest | EBSCOhost / INCLUDE,37,0
+1,11,2,ProQuest | EBSCOhost / UNCERTAIN,30,1
+1,11,2,ProQuest | EBSCOhost | Web of Science / INCLUDE,138,3
+1,11,2,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,54,0
+1,11,2,ProQuest | Web of Science / INCLUDE,152,10
+1,11,2,ProQuest | Web of Science / UNCERTAIN,68,5
+1,11,2,Web of Science / INCLUDE,385,24
+1,11,2,Web of Science / UNCERTAIN,124,12
+1,12,1,EBSCOhost / INCLUDE,52,0
+1,12,1,EBSCOhost / UNCERTAIN,9,0
+1,12,1,EBSCOhost | Web of Science / INCLUDE,102,0
+1,12,1,EBSCOhost | Web of Science / UNCERTAIN,20,0
+1,12,1,ProQuest / INCLUDE,36,0
+1,12,1,ProQuest / UNCERTAIN,26,0
+1,12,1,ProQuest | EBSCOhost / INCLUDE,19,0
+1,12,1,ProQuest | EBSCOhost / UNCERTAIN,14,0
+1,12,1,ProQuest | EBSCOhost | Web of Science / INCLUDE,76,1
+1,12,1,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,23,0
+1,12,1,ProQuest | Web of Science / INCLUDE,100,1
+1,12,1,ProQuest | Web of Science / UNCERTAIN,37,0
+1,12,1,Web of Science / INCLUDE,232,1
+1,12,1,Web of Science / UNCERTAIN,65,2
+1,12,2,EBSCOhost / INCLUDE,64,0
+1,12,2,EBSCOhost / UNCERTAIN,50,0
+1,12,2,EBSCOhost | Web of Science / INCLUDE,94,0
+1,12,2,EBSCOhost | Web of Science / UNCERTAIN,61,0
+1,12,2,ProQuest / INCLUDE,80,1
+1,12,2,ProQuest / UNCERTAIN,40,0
+1,12,2,ProQuest | EBSCOhost / INCLUDE,37,1
+1,12,2,ProQuest | EBSCOhost / UNCERTAIN,30,1
+1,12,2,ProQuest | EBSCOhost | Web of Science / INCLUDE,138,1
+1,12,2,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,54,1
+1,12,2,ProQuest | Web of Science / INCLUDE,152,6
+1,12,2,ProQuest | Web of Science / UNCERTAIN,68,0
+1,12,2,Web of Science / INCLUDE,385,2
+1,12,2,Web of Science / UNCERTAIN,124,1
+1,13,1,EBSCOhost / INCLUDE,52,4
+1,13,1,EBSCOhost / UNCERTAIN,9,1
+1,13,1,EBSCOhost | Web of Science / INCLUDE,102,12
+1,13,1,EBSCOhost | Web of Science / UNCERTAIN,20,3
+1,13,1,ProQuest / INCLUDE,36,6
+1,13,1,ProQuest / UNCERTAIN,26,0
+1,13,1,ProQuest | EBSCOhost / INCLUDE,19,2
+1,13,1,ProQuest | EBSCOhost / UNCERTAIN,14,0
+1,13,1,ProQuest | EBSCOhost | Web of Science / INCLUDE,76,8
+1,13,1,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,23,1
+1,13,1,ProQuest | Web of Science / INCLUDE,100,11
+1,13,1,ProQuest | Web of Science / UNCERTAIN,37,4
+1,13,1,Web of Science / INCLUDE,232,24
+1,13,1,Web of Science / UNCERTAIN,65,3
+1,13,2,EBSCOhost / INCLUDE,64,12
+1,13,2,EBSCOhost / UNCERTAIN,50,5
+1,13,2,EBSCOhost | Web of Science / INCLUDE,94,11
+1,13,2,EBSCOhost | Web of Science / UNCERTAIN,61,1
+1,13,2,ProQuest / INCLUDE,80,6
+1,13,2,ProQuest / UNCERTAIN,40,1
+1,13,2,ProQuest | EBSCOhost / INCLUDE,37,2
+1,13,2,ProQuest | EBSCOhost / UNCERTAIN,30,2
+1,13,2,ProQuest | EBSCOhost | Web of Science / INCLUDE,138,10
+1,13,2,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,54,1
+1,13,2,ProQuest | Web of Science / INCLUDE,152,23
+1,13,2,ProQuest | Web of Science / UNCERTAIN,68,4
+1,13,2,Web of Science / INCLUDE,385,38
+1,13,2,Web of Science / UNCERTAIN,124,2
+1,14,1,EBSCOhost / INCLUDE,52,3
+1,14,1,EBSCOhost / UNCERTAIN,9,0
+1,14,1,EBSCOhost | Web of Science / INCLUDE,102,1
+1,14,1,EBSCOhost | Web of Science / UNCERTAIN,20,0
+1,14,1,ProQuest / INCLUDE,36,0
+1,14,1,ProQuest / UNCERTAIN,26,1
+1,14,1,ProQuest | EBSCOhost / INCLUDE,19,0
+1,14,1,ProQuest | EBSCOhost / UNCERTAIN,14,0
+1,14,1,ProQuest | EBSCOhost | Web of Science / INCLUDE,76,0
+1,14,1,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,23,1
+1,14,1,ProQuest | Web of Science / INCLUDE,100,0
+1,14,1,ProQuest | Web of Science / UNCERTAIN,37,1
+1,14,1,Web of Science / INCLUDE,232,6
+1,14,1,Web of Science / UNCERTAIN,65,0
+1,14,2,EBSCOhost / INCLUDE,64,2
+1,14,2,EBSCOhost / UNCERTAIN,50,0
+1,14,2,EBSCOhost | Web of Science / INCLUDE,94,1
+1,14,2,EBSCOhost | Web of Science / UNCERTAIN,61,3
+1,14,2,ProQuest / INCLUDE,80,2
+1,14,2,ProQuest / UNCERTAIN,40,0
+1,14,2,ProQuest | EBSCOhost / INCLUDE,37,1
+1,14,2,ProQuest | EBSCOhost / UNCERTAIN,30,0
+1,14,2,ProQuest | EBSCOhost | Web of Science / INCLUDE,138,1
+1,14,2,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,54,1
+1,14,2,ProQuest | Web of Science / INCLUDE,152,3
+1,14,2,ProQuest | Web of Science / UNCERTAIN,68,5
+1,14,2,Web of Science / INCLUDE,385,8
+1,14,2,Web of Science / UNCERTAIN,124,5
+1,15,1,EBSCOhost / INCLUDE,52,1
+1,15,1,EBSCOhost / UNCERTAIN,9,0
+1,15,1,EBSCOhost | Web of Science / INCLUDE,102,0
+1,15,1,EBSCOhost | Web of Science / UNCERTAIN,20,0
+1,15,1,ProQuest / INCLUDE,36,0
+1,15,1,ProQuest / UNCERTAIN,26,1
+1,15,1,ProQuest | EBSCOhost / INCLUDE,19,0
+1,15,1,ProQuest | EBSCOhost / UNCERTAIN,14,0
+1,15,1,ProQuest | EBSCOhost | Web of Science / INCLUDE,76,0
+1,15,1,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,23,0
+1,15,1,ProQuest | Web of Science / INCLUDE,100,0
+1,15,1,ProQuest | Web of Science / UNCERTAIN,37,0
+1,15,1,Web of Science / INCLUDE,232,2
+1,15,1,Web of Science / UNCERTAIN,65,0
+1,15,2,EBSCOhost / INCLUDE,64,0
+1,15,2,EBSCOhost / UNCERTAIN,50,0
+1,15,2,EBSCOhost | Web of Science / INCLUDE,94,0
+1,15,2,EBSCOhost | Web of Science / UNCERTAIN,61,1
+1,15,2,ProQuest / INCLUDE,80,0
+1,15,2,ProQuest / UNCERTAIN,40,0
+1,15,2,ProQuest | EBSCOhost / INCLUDE,37,0
+1,15,2,ProQuest | EBSCOhost / UNCERTAIN,30,0
+1,15,2,ProQuest | EBSCOhost | Web of Science / INCLUDE,138,0
+1,15,2,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,54,0
+1,15,2,ProQuest | Web of Science / INCLUDE,152,2
+1,15,2,ProQuest | Web of Science / UNCERTAIN,68,3
+1,15,2,Web of Science / INCLUDE,385,6
+1,15,2,Web of Science / UNCERTAIN,124,2
+1,16,1,EBSCOhost / INCLUDE,52,23
+1,16,1,EBSCOhost / UNCERTAIN,9,0
+1,16,1,EBSCOhost | Web of Science / INCLUDE,102,42
+1,16,1,EBSCOhost | Web of Science / UNCERTAIN,20,4
+1,16,1,ProQuest / INCLUDE,36,16
+1,16,1,ProQuest / UNCERTAIN,26,3
+1,16,1,ProQuest | EBSCOhost / INCLUDE,19,2
+1,16,1,ProQuest | EBSCOhost / UNCERTAIN,14,3
+1,16,1,ProQuest | EBSCOhost | Web of Science / INCLUDE,76,27
+1,16,1,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,23,3
+1,16,1,ProQuest | Web of Science / INCLUDE,100,39
+1,16,1,ProQuest | Web of Science / UNCERTAIN,37,7
+1,16,1,Web of Science / INCLUDE,232,99
+1,16,1,Web of Science / UNCERTAIN,65,8
+1,16,2,EBSCOhost / INCLUDE,64,31
+1,16,2,EBSCOhost / UNCERTAIN,50,9
+1,16,2,EBSCOhost | Web of Science / INCLUDE,94,35
+1,16,2,EBSCOhost | Web of Science / UNCERTAIN,61,6
+1,16,2,ProQuest / INCLUDE,80,35
+1,16,2,ProQuest / UNCERTAIN,40,5
+1,16,2,ProQuest | EBSCOhost / INCLUDE,37,11
+1,16,2,ProQuest | EBSCOhost / UNCERTAIN,30,6
+1,16,2,ProQuest | EBSCOhost | Web of Science / INCLUDE,138,56
+1,16,2,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,54,7
+1,16,2,ProQuest | Web of Science / INCLUDE,152,52
+1,16,2,ProQuest | Web of Science / UNCERTAIN,68,10
+1,16,2,Web of Science / INCLUDE,385,159
+1,16,2,Web of Science / UNCERTAIN,124,18
+1,17,1,EBSCOhost / INCLUDE,23,4
+1,17,1,EBSCOhost | Web of Science / INCLUDE,42,12
+1,17,1,EBSCOhost | Web of Science / UNCERTAIN,4,1
+1,17,1,ProQuest / INCLUDE,16,5
+1,17,1,ProQuest / UNCERTAIN,3,1
+1,17,1,ProQuest | EBSCOhost / INCLUDE,2,1
+1,17,1,ProQuest | EBSCOhost / UNCERTAIN,3,2
+1,17,1,ProQuest | EBSCOhost | Web of Science / INCLUDE,27,6
+1,17,1,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,3,1
+1,17,1,ProQuest | Web of Science / INCLUDE,39,9
+1,17,1,ProQuest | Web of Science / UNCERTAIN,7,2
+1,17,1,Web of Science / INCLUDE,99,23
+1,17,1,Web of Science / UNCERTAIN,8,3
+1,17,2,EBSCOhost / INCLUDE,31,6
+1,17,2,EBSCOhost / UNCERTAIN,9,1
+1,17,2,EBSCOhost | Web of Science / INCLUDE,35,9
+1,17,2,EBSCOhost | Web of Science / UNCERTAIN,6,1
+1,17,2,ProQuest / INCLUDE,35,6
+1,17,2,ProQuest / UNCERTAIN,5,1
+1,17,2,ProQuest | EBSCOhost / INCLUDE,11,5
+1,17,2,ProQuest | EBSCOhost / UNCERTAIN,6,0
+1,17,2,ProQuest | EBSCOhost | Web of Science / INCLUDE,56,18
+1,17,2,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,7,4
+1,17,2,ProQuest | Web of Science / INCLUDE,52,9
+1,17,2,ProQuest | Web of Science / UNCERTAIN,10,4
+1,17,2,Web of Science / INCLUDE,159,31
+1,17,2,Web of Science / UNCERTAIN,18,4
+1,18,1,EBSCOhost | Web of Science / INCLUDE,86,83
+1,18,1,EBSCOhost | Web of Science / UNCERTAIN,19,18
+1,18,1,ProQuest | EBSCOhost | Web of Science / INCLUDE,69,67
+1,18,1,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,20,19
+1,18,1,ProQuest | Web of Science / INCLUDE,91,86
+1,18,1,ProQuest | Web of Science / UNCERTAIN,32,29
+1,18,1,Web of Science / INCLUDE,204,199
+1,18,1,Web of Science / UNCERTAIN,57,55
+1,18,2,EBSCOhost | Web of Science / INCLUDE,81,77
+1,18,2,EBSCOhost | Web of Science / UNCERTAIN,55,52
+1,18,2,ProQuest | EBSCOhost | Web of Science / INCLUDE,123,118
+1,18,2,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,46,44
+1,18,2,ProQuest | Web of Science / INCLUDE,132,126
+1,18,2,ProQuest | Web of Science / UNCERTAIN,61,58
+1,18,2,Web of Science / INCLUDE,331,315
+1,18,2,Web of Science / UNCERTAIN,113,107
+1,19,1,EBSCOhost | Web of Science / INCLUDE,86,38
+1,19,1,EBSCOhost | Web of Science / UNCERTAIN,19,5
+1,19,1,ProQuest | EBSCOhost | Web of Science / INCLUDE,69,37
+1,19,1,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,20,11
+1,19,1,ProQuest | Web of Science / INCLUDE,91,52
+1,19,1,ProQuest | Web of Science / UNCERTAIN,32,17
+1,19,1,Web of Science / INCLUDE,204,88
+1,19,1,Web of Science / UNCERTAIN,57,17
+1,19,2,EBSCOhost | Web of Science / INCLUDE,81,28
+1,19,2,EBSCOhost | Web of Science / UNCERTAIN,55,25
+1,19,2,ProQuest | EBSCOhost | Web of Science / INCLUDE,123,61
+1,19,2,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,46,23
+1,19,2,ProQuest | Web of Science / INCLUDE,132,79
+1,19,2,ProQuest | Web of Science / UNCERTAIN,61,33
+1,19,2,Web of Science / INCLUDE,331,132
+1,19,2,Web of Science / UNCERTAIN,113,49
+1,20,1,EBSCOhost | Web of Science / INCLUDE,86,5
+1,20,1,EBSCOhost | Web of Science / UNCERTAIN,19,1
+1,20,1,ProQuest | EBSCOhost | Web of Science / INCLUDE,69,1
+1,20,1,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,20,2
+1,20,1,ProQuest | Web of Science / INCLUDE,91,2
+1,20,1,ProQuest | Web of Science / UNCERTAIN,32,1
+1,20,1,Web of Science / INCLUDE,204,15
+1,20,1,Web of Science / UNCERTAIN,57,2
+1,20,2,EBSCOhost | Web of Science / INCLUDE,81,5
+1,20,2,EBSCOhost | Web of Science / UNCERTAIN,55,2
+1,20,2,ProQuest | EBSCOhost | Web of Science / INCLUDE,123,5
+1,20,2,ProQuest | EBSCOhost | Web of Science / UNCERTAIN,46,2
+1,20,2,ProQuest | Web of Science / INCLUDE,132,6
+1,20,2,ProQuest | Web of Science / UNCERTAIN,61,6
+1,20,2,Web of Science / INCLUDE,331,20
+1,20,2,Web of Science / UNCERTAIN,113,11

@@ -1,4 +1,8 @@
-# Public pipeline source copies
+# Analysis code and results
+
+The [seven-question MATLAB analysis](seven-question-analysis/README.md) includes source, aggregate inputs and reference tables for the December 1 manuscript. The [evidence companion](evidence-companion/README.md) documents device dates, clinical cases, funding records, and the source of each analysis file. The [evidence-bundle methods pilot](evidence-bundle-pilot/README.md) is a separate Optimization Toolbox example using three retrospective cases. The [manuscript](../writing/manuscript.md) reports the research findings.
+
+## Historical screening code
 
 screening_qa/ contains 51 unchanged Python files from the preserved draft. provenance/public-code-copies.json records their original paths and checksums.
 

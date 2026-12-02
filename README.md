@@ -10,7 +10,7 @@ The intended contribution is a traceable map connecting technologies, medical ta
 
 This question is locked. The work synthesizes published evidence and technology histories; it recruits no patients and delivers no care.
 
-**Status | First assessments sealed through Wave 81.** Both original passes and provisional adjudication cover 18,976 publication groups. All 7,873 queued IDs have a first full-text assessment, including 5,177 substantive reads. Full-text access remains incomplete for 2,696 reports, and human verification is pending. [Full-text methods and checkpoint](docs/full-text-review.md) · [26 November screening closure](docs/active-screening.md#26-november-local-screening-closure) · [November 13 evidence release](docs/checkpoint.md)
+**December 1 coauthor review draft.** The seven-question evidence map covers 18,976 provisional publication groups, 7,873 assigned reports and 5,177 substantive full-text reads. Publication volume grew in every complete year studied. Identifiable headset use became more concentrated. The eligible clinical reports document repeat use at specific sites, with insufficient comparable outcomes to estimate acceleration. We welcome independent human review of the search, device coding and clinical histories. [Read the manuscript](writing/manuscript.md) · [Reproduce the MATLAB analysis](analysis/seven-question-analysis/README.md) · [Next steps for collaborators](docs/coauthor-next-steps.md)
 
 ## Start here
 
@@ -22,7 +22,8 @@ This is the research repository for **Medical XR: from capabilities to sustainab
 
 | I want to… | Start with |
 | --- | --- |
-| Understand the question and method | [Methods and dictionary](methods/README.md), [search-history gaps](methods/search-provenance.md) and [current screening status](docs/active-screening.md) |
+| Read the results or use the data | [IMRAD manuscript](writing/manuscript.md), [MATLAB code, inputs and results](analysis/seven-question-analysis/README.md) and [review checkpoint](docs/full-text-review.md) |
+| Understand the question and method | [Methods and dictionary](methods/README.md), [search-history gaps](methods/search-provenance.md) and [screening history](docs/active-screening.md) |
 | Explore or reuse data | [Data walkthrough](docs/data-walkthrough.md), [43 CSV tables](data/open/README.md), [full evidence archive](data/README.md#complete-evidence-archive) and [licenses](LICENSE.md) |
 | Inspect an existing AI trace | [Worked example](examples/README.md); after local setup, run `python scripts/show_example.py` |
 | Offer help or propose a change | [Join the project](docs/join-the-project.md), [contribution steps](CONTRIBUTING.md) and [new issue](https://github.com/Open-Source-Research-Initiative/medical-xr-from-capabilities-to-sustainable-use/issues/new/choose) |
@@ -33,7 +34,7 @@ Human lead: **Cole / @ajhcs**. OSRI areas: Healthcare, Engineering, Informatics 
 
 The corpus groups reports provisionally; it is not 18,976 independent studies. It includes broad medical tasks, technical and implementation observations, and separate context streams. INCLUDE means advance for later full-text assessment.
 
-The follow-up search queries, dates and filters were not recovered from the saved exports. Missing sources, dates, report families and sustainability follow-up remain unresolved. Shared model errors are possible. Publication volume and agent agreement do not answer the research question.
+The November 11 search log preserves queries and counts before the export filters changed. The exact final search settings and their links to the delivered files remain unresolved. Sources differ in full-text access, and linked reports can share patients or sites. Human scientific verification is pending. [Search provenance](methods/search-provenance.md) · [Headset and clinical limitations](writing/manuscript.md#discussion)
 
 The complete original workspace is available as a [versioned evidence release](data/README.md#complete-evidence-archive), with a [complete file manifest](provenance/legacy-file-manifest.csv) and [publication/rights record](provenance/open-data-publication.json). Original Git history remains preserved through the [hash-linked history map](provenance/history-map.json); two historical draft commits remain unchanged outside public Git history. The public tree contains 51 unchanged historical Python copies. The archive includes source records cleared by Cole on 15 November 2026; unrelated private context and original controlled Git bundles are outside this release.
 

@@ -1,0 +1,8 @@
+source,named_early,named_late,pairs_early,pairs_late,meta_early,meta_late
+EBSCOhost,21,42,22,43,9,24
+EBSCOhost+ProQuest,9,27,9,27,3,12
+EBSCOhost+ProQuest+Web of Science,49,81,51,82,18,40
+EBSCOhost+Web of Science,50,79,51,79,19,41
+ProQuest,20,54,20,54,11,26
+ProQuest+Web of Science,44,101,46,104,14,49
+Web of Science,121,261,126,267,45,142
