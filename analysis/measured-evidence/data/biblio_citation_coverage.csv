@@ -1,0 +1,5 @@
+scope,subset,publications,citation_observed_n,citation_unavailable_n,observed_zero_n,observed_citation_sum,observed_cpp,cohort_with_any_kw,cohort_total
+2021-2025,all publications,10277,8650,1627,1252,124785,14.426011560693642,8328,10277
+2021-2025,exact RIS keyword: simulation,544,544,0,47,9065,16.66360294117647,8328,10277
+all_export_years,all publications,12999,10999,2000,2626,140241,12.750340940085461,10615,12999
+all_export_years,exact RIS keyword: simulation,695,695,0,126,10277,14.78705035971223,10615,12999

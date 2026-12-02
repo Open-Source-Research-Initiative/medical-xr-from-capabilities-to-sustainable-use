@@ -13,4 +13,6 @@ The [manuscript](../writing/manuscript.md) is ready for coauthor review. The [MA
 
 The two first priorities can proceed in parallel. The original review receipts remain versioned. Corrections and new human judgments should be deposited separately with the material reviewed, the source locator, reviewer identity, date and prior exposure to the automated classification. [Source-first review](human-verification.md) · [Contribution procedure](../CONTRIBUTING.md)
 
+The [December 2 measurement tables](../analysis/measured-evidence/README.md) give clinical reviewers publication IDs, arms, time points, units and source locations for checking patient, training and workflow results. For sustained use, verify follow-up completeness and distinguish repeated measurements of participants from evidence of continued service operation. Bibliometric reviewers can now trace the original published values, inspect the follow-up denominators and identify the fields that require a new export.
+
 Invite colleagues to make a substantive contribution and take part in revision and final approval. Authorship depends on what each person contributes and accepts responsibility for. Individual invitations do not establish a byline. [ICMJE authorship recommendations](https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html)

@@ -1,0 +1,181 @@
+medical_id,arm,timepoint,n_analyzed,n_unit,comparator,comparator_value,comparator_n
+MED-P0000141-PROBLEM-SOLVING,VR experiential learning curriculum,posttest,22,nursing students,E-book case simulation,3.84,22
+MED-P0000253-PSS10,intraoperative VR plus routine care,postoperative assessment,72,patients,Routine perioperative care,25.9,73
+MED-P0000253-STAI-STATE,intraoperative VR plus routine care,postoperative assessment,72,patients,Routine perioperative care,52.9,73
+MED-P0000437-ML-SWAY,virtual hand-position perturbation during standing table tennis,during vs immediately before illusions,15,healthy young adults,\N,\N,\N
+MED-P0000813-FUN,interactive Quest 2 lecture,post-lecture survey,28,medical students,Recorded slideshow lecture,4.0,27
+MED-P0001005-CONTROL-EASE,physiotherapists using shoulder exercise program,after one approximately 45-minute test,11,physiotherapists,\N,\N,\N
+MED-P0001285-NAUSEA,home rehabilitation with VR nature content,across ten weekly rehabilitation sessions,6,women with chronic musculoskeletal pain,\N,\N,\N
+MED-P0001513-ANXIETY,360-degree nature video plus standard care,30 minutes after ESWL,35,patients,Standard care,4.66,35
+MED-P0001513-PAIN,360-degree nature video plus standard care,30 minutes after ESWL,35,patients,Standard care,3.69,35
+MED-P0002373-ANXIETY,Quest 2 interactive game,rated after venipuncture,25,children,Same interactive game on a Lenovo tablet,2.64,25
+MED-P0002373-WORST-PAIN,Quest 2 interactive game,rated after venipuncture,25,children,Same interactive game on a Lenovo tablet,2.2,25
+MED-P0003453-ISOLATION-RECALL,simulated rural veteran home visit,after completing the simulation,30,training participants,\N,\N,\N
+MED-P0004061-PAIN-INTENSITY,3D nature environment with audio and guided relaxation,thermal stimulation during the 20-minute session,21,healthy volunteers,2D headset control without audio or instructions (same participants),55.7,21
+MED-P0004061-PAIN-UNPLEASANT,3D nature environment with audio and guided relaxation,thermal stimulation during the 20-minute session,21,healthy volunteers,2D headset control without audio or instructions (same participants),50.9,21
+MED-P0004497-PHQ9,Quest 2 activities with telehealth behavioral activation,session 1 to session 4 over three weeks,10,participants with paired observations,Traditional behavioral activation,3.73,11
+MED-P0004901-CAFE-HR,360-degree café video,average during the café scenario,7,student participants,Pre-café baseline (same participants),87.6,7
+MED-P0005417-ENGAGEMENT,Meta Horizon Workroom clinical pharmacology team session,post-session questionnaire,7,fourth-year medical student respondents,\N,\N,\N
+MED-P0006781-SATISFACTION,isolated ICU nursing simulation,post-session learner survey,25,fourth-year nursing students,\N,\N,\N
+MED-P0007969-FLEXION-LOWER-ERROR,Quest 2 rehabilitation exercise with controllers on a two-handled stick,"level 1, first flexion round",8,repetitions below the lower limit,\N,\N,\N
+MED-P0009161-FAST-SCORE,unsupervised out-of-hospital immersive FAST training,post-training simulator assessment,27,medical students,Historical screen-based simulation cohort of junior doctors,13.7,27
+MED-P0013033-FIRST-DONNING,virtual farm social communication exercises,initial headset fitting,12,children with autism aged 4–15,\N,\N,\N
+MED-P0014413-TIME,provider-led support (condition 3),one prescribed 20-minute session,11,healthy adults,Unguided use (condition 1),13.8,10
+MED-P0014597-CLINICIAN-COMM,Planet Pulse with clinician contact,after one laboratory session,13,children and adolescents aged 9–20,\N,\N,\N
+MED-P0015177-FLEXEXT-ICC,Quest 2 cervical motion assessment,repeated flexion–extension measurements in the assessment protocol,30,asymptomatic participants in the Quest 2 setup,"HTC Vive Pro Eye, without subtracting trunk compensation",0.86,34
+MED-P0015677-PGIC-PAIN,clinician-led CLeVR PainEd intervention,end-of-program assessment,27,participants with persistent pain providing ratings,\N,\N,\N
+MED-P0015841-ASSOC-MATCH,"VR semantic feature analysis, communication-disorder subgroup",VR phase following traditional phase,13,adults with communication disorders,Traditional semantic feature analysis (same participants),91.54,13
+MED-Q2A-ACTIVITY-ATTEND,VR coaching,During the 4-week program,60,scheduled participant-meetings,Videoconference coaching,96.0,48
+MED-Q2A-ACTIVITY-SICKNESS,All participants during headset run-in,After prerandomization VR exposure,9,participants,\N,\N,\N
+MED-Q2A-ADHD-MOVEMENT,"VR assessment sample, both clinical and control children",Concurrent movement assessment and parent rating,\N,children with available paired measures,\N,\N,\N
+MED-Q2A-BURN-MOOD,Dream Flight during dressing,Conclusion of the single dressing change,9,patients,"Same patients before starting VR (reported mean, 95% CI ±1.725 points)",4.89,9
+MED-Q2A-CANCER-CYCLE-SSQ,VR cycling workshop,After versus before the VR exercise,8,participants,\N,\N,\N
+MED-Q2A-CANCER-CYCLE-SUS,VR cycling workshop,After trying seated VR exercise,8,participants,\N,\N,\N
+MED-Q2A-CAREVR-COMPLETION,CareVR combined training,Through one-month follow-up,12,enrolled participants,\N,\N,\N
+MED-Q2A-DEMENTIA-AFFECT,Immersive reminiscence session,During the personally meaningful video,20,participants,"Same individuals, monitor session (mean, SD 0.67)",4.23,20
+MED-Q2A-DEMENTIA-BEHAVIOR,Immersive reminiscence session,During the personally meaningful video,20,participants,"Same individuals, monitor session (mean, SD 0.58)",4.05,20
+MED-Q2A-FOODCHOICE-SICKNESS,Children aged 5–8,After seated VR food-choice activity,240,complete questionnaire responses,"Children aged 9–12, same activity and response scale (mean, SD 0.33)",1.12,171
+MED-Q2A-HYGIENE-ASSISTANTS,Health care assistants,Last supported VR attempt immediately after training,94,participants,Same assistants washing physically before training (25/94),26.6,94
+MED-Q2A-HYGIENE-CARERS,Informal caregivers,Last supported VR attempt immediately after training,121,participants,Same caregivers washing physically before training (12/121),9.9,121
+MED-Q2A-MS-DYNAMIC-VERTICAL,Multiple sclerosis with dizziness,"During dynamic vertical alignment, 10°/s, small visual-field coverage",31,participants,Healthy matched controls under identical visual stimulation (median; range 0.3–7.4),2.1,32
+MED-Q2A-MS-STATIC-VERTICAL,Multiple sclerosis with dizziness,During the static vertical alignment test,31,participants,"Healthy matched controls, same static test (median; range 0–2.4)",0.9,32
+MED-Q2A-NAVIGATION-AUC,Final registry sample,"Concurrent assessments, single visit",111,participants,\N,\N,\N
+MED-Q2A-NAVIGATION-SICKNESS,VR navigation eligibility and testing,During the 3D navigation task,140,initial volunteers,\N,\N,\N
+MED-Q2A-PAINED-FEASIBILITY,Veteran workshop,Post-workshop,7,participants,\N,\N,\N
+MED-Q2A-PAINED-KNOWLEDGE,Veteran workshop,Post-workshop,7,participants,"Same participants before the workshop (median, range 0–11)",3.0,7
+MED-Q2A-PAINED-SSQ,Veteran workshop,Post-workshop,7,participants,\N,\N,\N
+MED-Q2A-PARAMEDIC-UPTAKE,Unfacilitated on-shift Quest 2 training,During the 10-day access period,60,scheduled providers,\N,\N,\N
+MED-Q2A-PARKINSON-TUG,Single rehabilitation cohort,Within 14 days after therapy,\N,participants,"Same cohort before therapy (median, quartiles 8.8–12.7)",9.2,\N
+MED-Q2A-PARKINSON-WALK,Single rehabilitation cohort,Within 14 days after therapy,\N,participants,"Same cohort before therapy (median, quartiles 8.5–9.8)",9.0,\N
+MED-Q2A-PEDIATRIC-ANXIETY,"VR–VR sequence, first session",Immediately after first distraction session,10,participants,"Video–VR sequence, after first video session (mean; SD 6.92)",20.75,8
+MED-Q2A-PEDIATRIC-PAIN,"VR–VR sequence, first session",Immediately after first distraction session,10,participants,"Video–VR sequence, after first video session (mean; SD 0.52)",0.38,8
+MED-Q2A-PLANNING-INTERACTION,Neural reconstruction,During the planning task,21,participants,Same participants with simplified whitebox room (mean; SE 2.85),42.8,21
+MED-Q2A-PLANNING-UTILITY,Neural reconstruction,After planning in the virtual room,21,participants,Same participants with simplified whitebox room (mean; SE 0.330),4.08,21
+MED-Q2A-PREVENTION-COMPLETE,Combined feasibility pilot sample,End of the single session,30,participants,\N,\N,\N
+MED-Q2A-PREVENTION-CUE,Combined feasibility pilot sample,Post-simulation assessment,30,participants,\N,\N,\N
+MED-Q2A-PSYCHOED-STAI,Healthcare workers using the introductory MIND-VR path,After the MIND-VR session,20,participants,Same healthcare workers before the session (mean; SD 8.3),36.5,20
+MED-Q2A-RELAXATION-STATE,Personalized VR plus progressive muscle relaxation,Immediately after the therapist-led T1 session,36,participants,"Guided imagery plus progressive muscle relaxation, same timepoint (mean, SD 4.28)",40.0,36
+MED-Q2A-SURGICAL-CONFIDENCE,Active headset users,After emergency simulation seminar,\N,student respondents,"Screen observers, same seminar (mean; SD 0.90)",3.22,\N
+MED-Q2A-SURGICAL-IMMERSION,Active headset users,After emergency simulation seminar,\N,student respondents,"Screen observers, same seminar (mean; SD 0.70)",3.28,\N
+MED-R2D-P0000171-ANXIETY,Music plus immersive nature video,2 hours after surgery,30,patients,Routine intraoperative care,18.9,30
+MED-R2D-P0000171-COMFORT,Music plus immersive nature video,2 hours after surgery,30,patients,Routine intraoperative care,2.26,30
+MED-R2D-P0000523-ADAPT,VR home-care training,Postsimulation,75,health care professionals,\N,\N,\N
+MED-R2D-P0000523-WORTH,VR home-care training,Postsimulation,75,health care professionals,\N,\N,\N
+MED-R2D-P0000923-COMMISSION,Children with ADHD on SmartAction-VR,During the assessment,40,children,Neurotypical children on SmartAction-VR,4.0,36
+MED-R2D-P0000923-ERRORS,Children with ADHD on SmartAction-VR,During the assessment,40,children,Neurotypical children on SmartAction-VR,6.0,36
+MED-R2D-P0001011-DISCOMF,VR neuroanatomy classes,End-of-study survey,28,student respondents,\N,\N,\N
+MED-R2D-P0001011-SAT,VR neuroanatomy classes,End-of-study survey,28,student respondents,\N,\N,\N
+MED-R2D-P0001419-ANXIETY,VR forest relaxation,Immediately after session,21,patients,Guided imagery,3.16,18
+MED-R2D-P0001419-FMS,VR forest relaxation,Immediately after session,21,patients,\N,\N,\N
+MED-R2D-P0001419-RELAX,VR forest relaxation,Immediately after session,21,patients,Guided imagery,8.82,18
+MED-R2D-P0001583-ANXIETY,Standardized VR cardiac model,After preoperative education,31,patients,Standardized paper education,5.12,34
+MED-R2D-P0001583-KNOW,Standardized VR cardiac model,After preoperative education,31,patients,Standardized paper education,80.36,34
+MED-R2D-P0001627-PHQ-S1,Study 1 home VR mindfulness course,Pre- to post-intervention (8-week questionnaire),22,participants with both measurements,\N,\N,\N
+MED-R2D-P0001627-PHQ-S2,Study 2 home VR mindfulness course,Pre- to post-intervention (8-week questionnaire),26,participants with both measurements,\N,\N,\N
+MED-R2D-P0001651-NEG,VR cognitive defusion first,Immediately after first exercise,9,participants,Same VR-first participants at baseline,7.78,9
+MED-R2D-P0001651-THOUGHT,VR cognitive defusion first,Immediately after first exercise,9,participants,Same VR-first participants at baseline,8.56,9
+MED-R2D-P0001867-INT-LEAF,VR information plus interactive experience,Immediate post-intervention survey,82,participants,Information leaflet,4.23,78
+MED-R2D-P0001867-INT-VR,VR information plus interactive experience,Immediate post-intervention survey,82,participants,VR information alone,4.38,79
+MED-R2D-P0003107-CONF,VR home-visit safety seminar,2 months after seminar,11,trainees,Same VR trainees before seminar,3.1,11
+MED-R2D-P0003107-FEAR,VR home-visit safety seminar,2 months after seminar,11,trainees,Same VR trainees before seminar,2.1,11
+MED-R2D-P0004055-TIME-ART,"Spinal cord injury, artistic stimuli",During the single painting session,13,participants,"Healthy participants, artistic stimuli",17.0,13
+MED-R2D-P0004055-TIME-NONART,"Spinal cord injury, non-artistic stimuli",During the single painting session,13,participants,"Healthy participants, non-artistic stimuli",15.6,13
+MED-R2D-P0007179-PSS,Combined VR home training,Baseline to posttraining questionnaire after the 1-week program,15,health care workers,Passive control,0.785,14
+MED-R2D-P0007179-SUS,Combined VR home training,Posttraining questionnaire requested within 1 week after training,\N,health care workers,\N,\N,\N
+MED-R2D-P0007179-TRAIT,Combined VR home training,Baseline to posttraining questionnaire after the 1-week program,15,health care workers,Passive control,3.38,14
+MED-R2D-P0007419-OPIOID,Postoperative VR plus care,Over postoperative hospitalization,10,patients,Care without postoperative VR,49.9,10
+MED-R2D-P0007419-PAIN,Postoperative VR plus care,During postoperative inpatient physical therapy,10,patients,Care without postoperative VR,0.61,10
+MED-R2D-P0011159-PERF,Headset VR simulation,Completion of the simulated case,15,nursing students,Laptop-based simulation of the same patient,58.84,14
+MED-R2D-P0011159-SUS,Headset VR simulation,Postsimulation survey,15,nursing students,Laptop-based simulation of the same patient,66.43,14
+MED-R2D-P0011515-CLASS,VR severity-classification training,Post-program,17,nursing students,Face-to-face case-based training,4.82,17
+MED-R2D-P0011515-TRIAGE,VR severity-classification training,Post-program,17,nursing students,Face-to-face case-based training,3.88,17
+MED-R2D-P0011835-KNOW,VR COVID-19 nursing simulation,Post-training assessment,32,nursing students,Zoom lecture,7.36,33
+MED-R2D-P0011835-SAT,VR COVID-19 nursing simulation,Post-training assessment,32,nursing students,Zoom lecture,8.24,33
+MED-R2D-P0012279-KNOW,Clinician-guided VR cardiovascular education,Immediately after education,7,knowledge assessment items,Equivalent seven items before education,56.7,7
+MED-R2D-P0012279-STOP,Clinician-guided VR cardiovascular education,During session,179,participants who started VR,\N,\N,\N
+MED-R2D-P0014191-SSQ,TEVI-DCA rehabilitation program,Post-intervention assessment,\N,participants,\N,\N,\N
+MED-R2D-P0014191-SUS,TEVI-DCA rehabilitation program,End of 16-week program,\N,participants,\N,\N,\N
+MED-R2D-P0017707-DROWS,Live VR family visit,Immediately after the approximately 30-minute outing,1,patient,Same patient before live outing,6.0,1
+MED-R2D-P0017707-PAIN,Live VR family visit,Immediately after the approximately 30-minute outing,1,patient,Same patient before live outing,0.0,1
+MED-R2D-P0018119-ESAS-2D,First VR nature video,2 days after first video,20,patients,Same follow-up respondents before first video,21.4,20
+MED-R2D-P0018119-ESAS-POST,First VR nature video,Immediately after viewing,30,patients,Same patients before first video,24.2,30
+MED2-P0000446-SPATIAL-FACTUAL,"Sixth-year medical students, Spatial guided Quest 2 anatomy session",Immediately after instruction,40,students,"Fourth-year medical students, instructor-led conventional Zoom session",-11.9,73
+MED2-P0000446-TOTAL,"Sixth-year medical students, Spatial guided Quest 2 anatomy session",Immediately after instruction,40,students,"Fourth-year medical students, instructor-led conventional Zoom session",43.6,73
+MED2-P0000522-EXAM,"Paramedic students, Quest 2 patient-assessment simulations",Postintervention computerized exam,86,students,Instructor-led traditional patient simulation,70.0,88
+MED2-P0001594-WHODAS-4WK,"Post-ischemic-stroke rehabilitation, conventional therapy plus supervised Quest 2 exercises",Four weeks after completing treatment,25,complete-case participants,Conventional rehabilitation alone,24.0,25
+MED2-P0001594-WHODAS-POST,"Post-ischemic-stroke rehabilitation, conventional therapy plus supervised Quest 2 exercises",Immediately after the 4–5-week intervention,25,complete-case participants,Conventional rehabilitation alone,25.1,25
+MED2-P0001750-DISCRIM,"Parkinson's disease assessment cohort, all fall-history categories",Single 60-second standing assessment following familiarization,26,participants with Parkinson's disease,\N,\N,\N
+MED2-P0001750-REACTION,Parkinson's disease participants with a fall in the prior three months,Single 60-second standing assessment following familiarization,10,participants with Parkinson's disease,"Parkinson's disease participants with no fall in the prior three months, same VR task",0.48,16
+MED2-P0001810-MANIKIN,Advanced life support VR serious-game training followed by common manikin practice,Posttraining assessment,14,anesthesiology students,Interactive lecture followed by the same manikin practice,71.53,15
+MED2-P0001810-MANIKIN-CRM,Advanced life support VR serious-game training followed by common manikin practice,Posttraining assessment,14,anesthesiology students,Interactive lecture followed by the same manikin practice,11.33,15
+MED2-P0001810-MANIKIN-TECH,Advanced life support VR serious-game training followed by common manikin practice,Posttraining assessment,14,anesthesiology students,Interactive lecture followed by the same manikin practice,60.2,15
+MED2-P0001878-MILK,"Mothers of preterm infants, VR relaxation during days 4–6",Days 4–6 of the six-day pumping schedule,30,mothers,Same mothers during initial no-VR period,38.61,30
+MED2-P0001878-STAI,"Mothers of preterm infants, VR relaxation during days 4–6","Day 6, after milk expression",30,mothers,"Same mothers, day 1 before the first milk expression",48.53,30
+MED2-P0001930-PAIN-RESPONSE,"Group B cancer patients with pain, Quest 2 Oceania relaxation",Immediately after a single nine-minute VR session,41,patients with paired assessments,\N,\N,\N
+MED2-P0002058-DISGUST,"Participants with anorexia nervosa, all three Quest 2 virtual kitchen scenarios",After a single exposure,70,participants with anorexia nervosa,\N,\N,\N
+MED2-P0002058-DISGUST-EDEQ,"Participants with anorexia nervosa, all three Quest 2 virtual kitchen scenarios",After a single exposure,70,participants with anorexia nervosa,\N,\N,\N
+MED2-P0003206-ATTEND,Four-week haemodialysis period with OutbackVR offered,End of each four-week period,34,crossover trial completers,"Same patients during routine care, with a one-week washout between periods",\N,34
+MED2-P0003206-UTILIZATION,"OutbackVR intervention, satellite haemodialysis unit",End of each four-week period,11,patients with headset usage data,"In-hospital haemodialysis unit, patients with headset usage data",2.0,9
+MED2-P0006610-GAIT-L,"Parkinson's disease participants, VR replica of the laboratory during overground walking",During single-session gait assessment,14,participants with Parkinson's disease,"Same participants, normal overground gait",0.79,14
+MED2-P0006610-GAIT-R,"Parkinson's disease participants, VR replica of the laboratory during overground walking",During single-session gait assessment,14,participants with Parkinson's disease,"Same participants, normal overground gait",0.79,14
+MED2-P0006714-RAW-TLX,"Healthy psychology students, face-name and object-location memory tasks",Immediately after the single VR session,33,students,\N,\N,\N
+MED2-P0006714-SSQ,"Healthy psychology students, face-name and object-location memory tasks",Immediately after the single VR session,33,students,\N,\N,\N
+MED2-P0006714-SUS,"Healthy psychology students, face-name and object-location memory tasks",Immediately after the single VR session,33,students,\N,\N,\N
+MED2-P0007026-MHC-EWB,"Chronic respiratory disease, pulmonary rehabilitation plus immersive relaxation and guided savoring","T1, after the two-week intervention",23,patients,Pulmonary rehabilitation plus relaxing music through headphones,4.18,22
+MED2-P0007026-MHC-PWB,"Chronic respiratory disease, pulmonary rehabilitation plus immersive relaxation and guided savoring","T1, after the two-week intervention",23,patients,Pulmonary rehabilitation plus relaxing music through headphones,4.31,22
+MED2-P0007050-COMPLETION,"Therapist-selected neurological rehabilitation patients, Lokomat with Quest 2",During a single robot-assisted gait session,15,patients,\N,\N,\N
+MED2-P0007050-DURATION,"Therapist-selected neurological rehabilitation patients, Lokomat with Quest 2",During a single robot-assisted gait session,15,patients,\N,\N,\N
+MED2-P0009654-FPS,Orthopaedic surgeons using OrthopedVR on Quest 2,During clinical assessment and surgical planning,\N,frame-rate measurements (count unreported),\N,\N,\N
+MED2-P0009654-TIME,Orthopaedic surgeons using OrthopedVR on Quest 2,During clinical assessment and surgical planning,4,surgeons,Desktop CT using a DICOM viewer,263.0,4
+MED2-P0013066-PPE,"Nursing students, 13-minute observational 360-degree PPE video on Quest 2",Immediately after instruction,42,nursing students,Conventional video instruction,12.67,42
+MED2-P0013266-PAIN,Patients receiving upper-extremity VR exercises plus conventional outpatient rehabilitation,After the fifteenth VR training session,5,rehabilitation completers,Same patients at baseline,2.6,5
+MED2-P0013266-QUICKDASH,Patients receiving upper-extremity VR exercises plus conventional outpatient rehabilitation,After the fifteenth VR training session,5,rehabilitation completers,Same patients at baseline,49.55,5
+MED2-P0013266-SEQ,Patients receiving upper-extremity VR exercises plus conventional outpatient rehabilitation,After the fifteenth VR training session,5,rehabilitation completers,"Same five completers, after first VR training session",44.4,5
+MED2-P0013570-SLEEP,"Nursing students with poor subjective sleep, VR meditation","Day 7, following five 30-minute evening sessions",20,nursing students,Usual daily activities without meditation,45.45,20
+MED2-P0013570-WASO,"Nursing students with poor subjective sleep, VR meditation","Day 7, following five 30-minute evening sessions",20,nursing students,Usual daily activities without meditation,59.9,20
+MED2-P0013590-MAS-ELBOW,"Post-stroke hemiparesis, TRAVEE VR plus conventional rehabilitation","T1, after the ten-day treatment program",14,analyzed patients,Same patients before treatment (T0),1.5,14
+MED2-P0013590-MAS-PRON,"Post-stroke hemiparesis, TRAVEE VR plus conventional rehabilitation","T1, after the ten-day treatment program",14,analyzed patients,Same patients before treatment (T0),1.0,14
+MED2-P0013590-SHOULDER-PAIN,"Post-stroke hemiparesis, TRAVEE VR plus conventional rehabilitation","T1, after the ten-day treatment program",14,analyzed patients,Same patients before treatment (T0),2.28,14
+MED2-P0013834-QOL,Venous leg ulcer patients using Oculus Meta Quest 2 during wound debridement,Change from baseline to the seven-day follow-up,30,patients,Wound care without the headset,-4.0,30
+MED2-P0013834-QOL-HEALTH,Venous leg ulcer patients using Oculus Meta Quest 2 during wound debridement,Change from baseline to the seven-day follow-up,30,patients,Wound care without the headset,-2.0,30
+MED2-P0017810-STAI-STATE,"First-year medical students, seated Quest 2 body-donor orientation video","Prior to the first dissection, after the VR preparation",22,medical students,"Control students before the first dissection, baseline survey",38.29,21
+MED2-P0017810-STAI-TRAIT,"First-year medical students, seated Quest 2 body-donor orientation video","Prior to the first dissection, after the VR preparation",22,medical students,"Control students before the first dissection, baseline survey",43.76,21
+MED2-P0017946-MENSTRUAL-PAIN,"Young women, Quest 2 endocrine-disruptor education intervention",24 weeks after intervention,15,women in the intention-to-treat analysis,Small-group lecture and Q&A on the same topic,4.8,15
+MED2-P0017946-PMS,"Young women, Quest 2 endocrine-disruptor education intervention",24 weeks after intervention,15,women in the intention-to-treat analysis,Small-group lecture and Q&A on the same topic,5.4,15
+MED2-P0017962-CDS,"People with spinal cord injury, immersive 360-degree video on Oculus Quest 2",After the two-week intervention,23,intervention participants,Sham 2D animated films through the same head-mounted device,1.53,\N
+MED2-P0017962-VAS-PAIN,"People with spinal cord injury, immersive 360-degree video on Oculus Quest 2",After the two-week intervention,23,intervention participants,Sham 2D animated films through the same head-mounted device,11.0,\N
+MED2-P0018490-OMISSIONS,"Post-stroke participants, immersive REAsmash distractor-inhibition assessment",During the main experimental assessment,15,post-stroke participants,Same post-stroke participants on the nonimmersive REAtouch touchscreen,71.0,15
+P0000054-r2-sat,Mixed-reality mandibular fracture classification,After four assigned cases,20,students,Conventional 2D CT imaging,12.0,20
+P0000054-r2-total,Mixed-reality mandibular fracture classification,After four assigned cases,20,students,Conventional 2D CT imaging,34.0,20
+P0000054-r2-use,Mixed-reality mandibular fracture classification,After four assigned cases,20,students,Conventional 2D CT imaging,10.0,20
+P0000185-r2-help,Augmented-reality ventilator setup instructions,During one simulated ventilator setup,15,participants per arm,Printed manual,14.0,15
+P0000185-r2-score,Augmented-reality ventilator setup instructions,During one simulated ventilator setup,15,participants per arm,Printed manual,88.57,15
+P0000185-r2-sus,Augmented-reality ventilator setup instructions,After the simulated ventilator setup,15,AR participants who completed the SUS,\N,\N,\N
+P0000196-r2-abd,VR-assisted shoulder exercise plus standard rehabilitation,24 weeks after surgery relative to preoperative measurement,4,patients,Standard postoperative rehabilitation,1.8,6
+P0000196-r2-flex,VR-assisted shoulder exercise plus standard rehabilitation,24 weeks after surgery relative to preoperative measurement,4,patients,Standard postoperative rehabilitation,1.2,6
+P0000196-r2-prime,VR-assisted shoulder exercise plus standard rehabilitation,24 weeks after surgery relative to preoperative measurement,4,patients,Standard postoperative rehabilitation,1.0,6
+P0000250-r2-exposure,Ward rounds after HoloLens 2 deployment,Before and after implementation on COVID-19 wards,\N,"aggregate observations across three clinical areas, per-period sample sizes unreported",Ward rounds before deployment,3.32,\N
+P0000250-r2-ppe,Ward rounds after HoloLens 2 deployment,Before and after implementation on COVID-19 wards,\N,"aggregate observations across three clinical areas, per-period sample sizes unreported",Ward rounds before deployment,178.0,\N
+P0000315-r2vp-over,Overstated flexion with avatar arms elongated 20%,"During the single experimental session, at the onset of a noticeable increase in lumbar pain",50,patients (repeated measures),No VR,100.0,50
+P0000315-r2vp-under,Understated flexion with avatar arms shortened 20%,"During the single experimental session, at the onset of a noticeable increase in lumbar pain",50,patients (repeated measures),No VR,100.0,50
+P0000419-r2-proficiency,Mixed-reality surgical skills tutorial,Change from pretraining to immediate posttraining assessment,18,medical students per randomized arm,Video-based surgical skills tutorial,6.89,18
+P0000419-r2-suture,Mixed-reality surgical skills tutorial,Change from pretraining to immediate posttraining assessment,18,medical students per randomized arm,Video-based surgical skills tutorial,1.94,18
+P0000444-r2vp-general,Post-exposure therapy,Post-treatment after five virtual reality exposure sessions versus baseline,10,adolescents (paired observations),Same participants before therapy,12.5,10
+P0000444-r2vp-social,Post-exposure therapy,Post-treatment after five virtual reality exposure sessions versus baseline,10,adolescents (paired observations),Same participants before therapy,17.7,10
+P0000730-r2vp-coverage,Orange-colored virtual antiseptic,At the end of one simulated surgical skin preparation,74,participants,Clear virtual antiseptic,73.9,67
+P0000991-r2-completion,Mixed-reality-enhanced standard care with remote support,During assigned simulated crisis scenarios,22,scenarios per condition from the same 22 physicians,Standard care,14.0,22
+P0000991-r2-time,Mixed-reality-enhanced standard care with remote support,During assigned simulated crisis scenarios,\N,"scenario durations, endpoint-specific analyzed denominators unreported",Standard care,8.57,\N
+P0001108-r2vp-score,VR anatomy review and hands-on ultrasonography,At completion of a six-hour practical ultrasound workshop,47,medical students,Digital atlas review and hands-on ultrasonography,10.0,54
+P0001342-r2vp-bbs,Post-training,After 10 supervised 30-minute sessions versus pretraining,12,patients (paired observations),Pretraining in same participants,49.5,12
+P0001342-r2vp-tug,Post-training,After 10 supervised 30-minute sessions versus pretraining,12,patients (paired observations),Pretraining in same participants,12.63,12
+P0001342-r2vp-updrs,Post-training,After 10 supervised 30-minute sessions versus pretraining,12,patients (paired observations),Pretraining in same participants,38.5,12
+P0001407-r2-knowledge,Patient-specific mixed-reality sinus surgery education first,"Immediately after the first education method, before crossover",8,patients assessed after their first assigned education method,Conventional 2D education on a PC first,9.0,12
+P0001407-r2-preference,All patients after experiencing both education methods,End of session after both education methods,20,patients answering the direct comparison question,\N,\N,\N
+P0001465-r2-mental,5G mixed-reality telesupervision,During or immediately after a phantom abdominal ultrasound task,20,novice doctors per randomized group,Direct in-person supervision,60.6,20
+P0001465-r2-quality,5G mixed-reality telesupervision,During or immediately after a phantom abdominal ultrasound task,20,novice doctors per randomized group,Direct in-person supervision,67.5,20
+P0001617-r2-complete,Personalized immersive video during hemodialysis,End of scheduled 20-minute session,148,patients,\N,\N,\N
+P0001617-r2-hr,Personalized immersive video during hemodialysis,Minute 15 of one 20-minute VR session,\N,patients,Same participants before VR,72.4,\N
+P0001617-r2-sys,Personalized immersive video during hemodialysis,Minute 15 of one 20-minute VR session,\N,patients,Same participants before VR,134.9,\N
+P0001617-r2-well,Personalized immersive video during hemodialysis,Immediately after VR exposure,\N,patients,Same participants before VR,7.7,\N
+P0001747-r2vp-hads,Standard rehabilitation plus VR therapy,Week 3 minus baseline following eight rehabilitation sessions,28,patients,Standard rehabilitation plus Schultz autogenic training,0.65,49
+P0001747-r2vp-hadsd,Standard rehabilitation plus VR therapy,Week 3 minus baseline following eight rehabilitation sessions,28,patients,Standard rehabilitation plus Schultz autogenic training,0.18,49

@@ -14,6 +14,8 @@ This question is locked. The work synthesizes published evidence and technology 
 
 ## Start here
 
+**December 2 measured evidence.** The [updated manuscript](writing/manuscript.md) and [queryable data supplement](analysis/measured-evidence/README.md) add patient, training and workflow measurements to the existing device register. Explore 215 medical measurements from 115 publications, 208 external observations from 42 sources and 41 cross-study comparisons. The same supplement gives Yeung’s published results alongside the follow-up Web of Science indicators.
+
 **New to the project?** Follow the [five-minute guide](docs/quickstart.md) for browser reading, local setup and your first contribution.
 
 **Contributing?** We welcome clinical and XR engineering review, evidence synthesis, device-history work and prospective coauthors. [Call for collaborators](https://github.com/Open-Source-Research-Initiative/medical-xr-from-capabilities-to-sustainable-use/issues/66) · [Exact-source and human review work](https://github.com/Open-Source-Research-Initiative/medical-xr-from-capabilities-to-sustainable-use/issues/65)

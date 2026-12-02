@@ -1,0 +1,17 @@
+path,sha256,role
+Meta Analysis Exports/savedrecs (1).ris,5edecec3d55aab4d4b42ba42c3e8faae876df554b7bb3659e34b2658c824c439,Original Web of Science RIS export
+Meta Analysis Exports/savedrecs (10).ris,7fcb4242fafe55e397ad07ae19ba1bb996f3b5213653a84edd38088533afafe7,Original Web of Science RIS export
+Meta Analysis Exports/savedrecs (11).ris,b229b25d0511e5d6508c96f3a15a41451a760f10b0c2ba9687f15f8c467ae62a,Original Web of Science RIS export
+Meta Analysis Exports/savedrecs (12).ris,a5fbebe05cabe4203e3e6a6ee2b9271d63fc5930bf0a625be84c8d88633bc201,Original Web of Science RIS export
+Meta Analysis Exports/savedrecs (13).ris,68a3cb879d1384a8ee6ff96f5f093e3949007e7efc77a08923006379ffa3fc6f,Original Web of Science RIS export
+Meta Analysis Exports/savedrecs (2).ris,ad793f0307e3d3395bce18736251058aeeb3195a099cf9a76e963aef2fd01ae9,Original Web of Science RIS export
+Meta Analysis Exports/savedrecs (3).ris,ddf04e5d4676f3a73e73aa645ae716a83ce7284bdc9c1723ee7d4d9a87700579,Original Web of Science RIS export
+Meta Analysis Exports/savedrecs (4).ris,bdafb0699ebf3dc083e5f02338ac936bd3a703b80ca54f105c3f2afad8330d01,Original Web of Science RIS export
+Meta Analysis Exports/savedrecs (5).ris,8df3f4310335d0facce9e0be905be4f1ead3f0ad65594dfe6435883f9c1d83b6,Original Web of Science RIS export
+Meta Analysis Exports/savedrecs (6).ris,5fde3f78366aad460334c32e127e020d38de4bd851f44ccf3a20a805897ee192,Original Web of Science RIS export
+Meta Analysis Exports/savedrecs (7).ris,a0113a8534492d0d97be8ad15318aae54dcb10ff4f2c23a33ab85a9acd17214b,Original Web of Science RIS export
+Meta Analysis Exports/savedrecs (8).ris,91f3c7921647336c8b512555e60738c30de1aacbcacdb27aa2b1aae32cfb8636,Original Web of Science RIS export
+Meta Analysis Exports/savedrecs (9).ris,53ba15e8fbb3c9ff2f6abdc45365b4ce5e2aaca486803883f9b4a10605e6bb7b,Original Web of Science RIS export
+Meta Analysis Exports/savedrecs.ris,2ac837da739ac01fd17576809b56c40fcfa7f63c152196843feaebc6d0078f54,Original Web of Science RIS export
+outputs/seven-question-analysis/volume/extract_volume.py,4ab6f0197ce5f215729572a2e71177282733996f6fa1d4abdccb02880389e876,Existing RIS parser and citation definition
+outputs/seven-question-analysis/volume/wos_publications.csv,dc1eff9fd8a431055e956614cc2891337d4c1dfbbf737606d077fff4b229b828,Per-publication replay comparison

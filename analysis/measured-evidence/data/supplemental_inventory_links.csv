@@ -1,0 +1,10 @@
+source_id,publication_id,match_basis
+BENCH-BECKER-2025,P0017762,DOI and normalized title
+BENCH-BERTOLASI-2025,P0015395,DOI and normalized title
+BENCH-BHANSALI-2024,P0015553,DOI and normalized title
+BENCH-CAMPOS-2026,P0003543,DOI and normalized title
+BENCH-GRASSINI-2021,P0014278,DOI and normalized title
+BENCH-LOPEZ-XARBAU-2026,P0003801,DOI and normalized title
+BENCH-PEREIRA-2023,P0014537,DOI and normalized title
+BENCH-RIEDER-2021,P0017348,DOI and normalized title
+FIELD-SBB-2026,P0015724,DOI and normalized title

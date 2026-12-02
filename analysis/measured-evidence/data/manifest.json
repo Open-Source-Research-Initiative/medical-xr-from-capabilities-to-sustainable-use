@@ -1,0 +1,761 @@
+{
+  "benchmark_searches": {
+    "columns": {
+      "packet": "TEXT",
+      "sha256": "TEXT",
+      "search_details_json": "TEXT"
+    },
+    "rows": 8,
+    "sha256": "ac10c9ce84c7a9a23561003bbd3fa29fa325c0130a844f1da6b823549c048a03"
+  },
+  "biblio_abstract_trends": {
+    "columns": {
+      "word": "TEXT",
+      "median_year": "INTEGER",
+      "publications": "INTEGER",
+      "occurrences": "INTEGER",
+      "display_rank": "INTEGER"
+    },
+    "rows": 11025,
+    "sha256": "46b5611c8ee574da0f1c64aa60e2518cfd794bff31b0f39f912d781df0a29aae"
+  },
+  "biblio_abstract_words": {
+    "columns": {
+      "word": "TEXT",
+      "source_year": "INTEGER",
+      "publications": "INTEGER",
+      "occurrences": "INTEGER"
+    },
+    "rows": 96850,
+    "sha256": "629b92567abd8242a341f29f75a831d3b6398bf901285b7a36c3abfd45dd30c8"
+  },
+  "biblio_affiliation_collaboration": {
+    "columns": {
+      "publication_id": "TEXT",
+      "countries_or_territories_recorded": "INTEGER",
+      "affiliation_scope": "TEXT"
+    },
+    "rows": 8587,
+    "sha256": "7b347df715231e34f682d8dee8fd81d88030612d01b4135a7f3316451e6e9f1f"
+  },
+  "biblio_anchor_hits": {
+    "columns": {
+      "publication_id": "TEXT",
+      "term": "TEXT"
+    },
+    "rows": 4604,
+    "sha256": "1b19288b15f900fbc65f6741ac9eda00930928e9833ad28407292f83aa0a7608"
+  },
+  "biblio_anchor_results": {
+    "columns": {
+      "term": "TEXT",
+      "historical_role": "TEXT",
+      "pattern": "TEXT",
+      "historic_n": "INTEGER",
+      "historic_cpp": "REAL",
+      "modern_n": "INTEGER",
+      "citation_n": "INTEGER",
+      "citation_total": "INTEGER",
+      "observed_cpp": "REAL",
+      "meets_threshold": "INTEGER"
+    },
+    "rows": 20,
+    "sha256": "99a00524c703f1b5e5c147f6ab5d70f6e6df5d85a8456dc4bac7c4ec46ccba34"
+  },
+  "biblio_annual_profile": {
+    "columns": {
+      "source_year": "INTEGER",
+      "year_status": "TEXT",
+      "publications": "INTEGER",
+      "citation_observed_n": "INTEGER",
+      "citation_unavailable_n": "INTEGER",
+      "observed_zero_n": "INTEGER",
+      "observed_citation_sum": "INTEGER",
+      "observed_cpp": "REAL"
+    },
+    "rows": 8,
+    "sha256": "e6dffed8481032dced41d98d96455636f596bf4e07c54093ebcd5811f0288c12"
+  },
+  "biblio_bradford_cpp_test": {
+    "columns": {
+      "scope": "TEXT",
+      "core_groups": "INTEGER",
+      "noncore_groups": "INTEGER",
+      "core_n_observed": "INTEGER",
+      "noncore_n_observed": "INTEGER",
+      "core_cpp": "REAL",
+      "noncore_cpp": "REAL",
+      "core_minus_noncore": "REAL",
+      "welch_t": "REAL",
+      "welch_df": "REAL",
+      "p_two_sided": "REAL",
+      "method": "TEXT"
+    },
+    "rows": 1,
+    "sha256": "9b395c3a37ff35dc8d70214f8a803f5c5f784d594cf13819aace471e1fa07631"
+  },
+  "biblio_bradford_publications": {
+    "columns": {
+      "publication_id": "TEXT",
+      "source_title_key": "TEXT",
+      "bradford_group": "TEXT"
+    },
+    "rows": 10277,
+    "sha256": "3fdbe45bbef49a6bab371518df715ea9ba2cca47784918fca8b667e474a265d1"
+  },
+  "biblio_citation_coverage": {
+    "columns": {
+      "scope": "TEXT",
+      "subset": "TEXT",
+      "publications": "INTEGER",
+      "citation_observed_n": "INTEGER",
+      "citation_unavailable_n": "INTEGER",
+      "observed_zero_n": "INTEGER",
+      "observed_citation_sum": "INTEGER",
+      "observed_cpp": "REAL",
+      "cohort_with_any_kw": "INTEGER",
+      "cohort_total": "INTEGER"
+    },
+    "rows": 4,
+    "sha256": "ebf22a7ee1edbea6bbce3da37aab4eee4de15b67f25275dbb643d6d8e76639fb"
+  },
+  "biblio_country_collaboration": {
+    "columns": {
+      "entity_key": "TEXT",
+      "affiliation_groups": "INTEGER",
+      "single_observed_groups": "INTEGER",
+      "multiple_observed_groups": "INTEGER",
+      "multiple_percent": "REAL"
+    },
+    "rows": 128,
+    "sha256": "4814b286d069340671687fd1a28b365836492a5dff58e1a940dc5095c6d3ed00"
+  },
+  "biblio_document_types": {
+    "columns": {
+      "scope": "TEXT",
+      "ris_type": "TEXT",
+      "publications": "INTEGER",
+      "citation_observed_n": "INTEGER",
+      "citation_unavailable_n": "INTEGER",
+      "observed_zero_n": "INTEGER",
+      "observed_citation_sum": "INTEGER",
+      "observed_cpp": "REAL",
+      "denominator": "INTEGER",
+      "percent_of_cohort": "REAL"
+    },
+    "rows": 8,
+    "sha256": "12265dc3dd6bed14f207d436a05ca9aadce7c13abdf0496a37451ca5c97dfd5c"
+  },
+  "biblio_entity_coverage": {
+    "columns": {
+      "kind": "TEXT",
+      "cohort_groups": "INTEGER",
+      "groups_with_entity": "INTEGER",
+      "with_entity_and_citations": "INTEGER"
+    },
+    "rows": 4,
+    "sha256": "a542d77c9455ea9b7d7a3e69844b78338a2b16172e83cabfb5d5222db16d5a49"
+  },
+  "biblio_entity_evidence": {
+    "columns": {
+      "record_id": "TEXT",
+      "kind": "TEXT",
+      "tag": "TEXT",
+      "ordinal": "INTEGER",
+      "entity_key": "TEXT",
+      "display_label": "TEXT"
+    },
+    "rows": 165837,
+    "sha256": "2ec0ed38fccf19c61a9a7980de24eab6d3b7f7855041220a2259d651ca33251d"
+  },
+  "biblio_entity_inputs": {
+    "columns": {
+      "path": "TEXT",
+      "sha256": "TEXT",
+      "role": "TEXT"
+    },
+    "rows": 16,
+    "sha256": "12f55e7161c5fa9dd204868ea0c218a95878dabdd9de3e79494806916ae3c1fd"
+  },
+  "biblio_entity_members": {
+    "columns": {
+      "publication_id": "TEXT",
+      "kind": "TEXT",
+      "entity_key": "TEXT"
+    },
+    "rows": 129231,
+    "sha256": "dd0ccdb137a9a08148716012e0c3dae62b7a475f50282b3a784999b90d8daa84"
+  },
+  "biblio_entity_rankings": {
+    "columns": {
+      "productivity_rank": "INTEGER",
+      "kind": "TEXT",
+      "entity_key": "TEXT",
+      "display_label": "TEXT",
+      "publications": "INTEGER",
+      "cohort_publications": "INTEGER",
+      "publication_share_percent": "REAL",
+      "cited_field_n": "INTEGER",
+      "missing_or_conflicting_citations": "INTEGER",
+      "observed_citations": "INTEGER",
+      "cpp_observed": "REAL",
+      "h_observed": "INTEGER",
+      "first_source_year": "INTEGER",
+      "m_observed_window": "REAL"
+    },
+    "rows": 48611,
+    "sha256": "d4b6111b8345d0c90614be585c2c1a89962c609021973df57ddc9520b75acf50"
+  },
+  "biblio_historical_keyword_ranks": {
+    "columns": {
+      "historical_ranking": "TEXT",
+      "keyword": "TEXT",
+      "historic_n": "INTEGER",
+      "historic_cpp": "REAL"
+    },
+    "rows": 20,
+    "sha256": "e0877c61857e28dbfdb4e370a76009bb66521bf894b81c6f4ed0a2f4504fc52d"
+  },
+  "biblio_keyword_edges": {
+    "columns": {
+      "keyword_1": "TEXT",
+      "keyword_2": "TEXT",
+      "joint_publications": "INTEGER"
+    },
+    "rows": 61272,
+    "sha256": "f418d2e69c697a7bda529851940453767970888cc500df27746c80ff81f2e993"
+  },
+  "biblio_keyword_ranks": {
+    "columns": {
+      "keyword": "TEXT",
+      "publications": "INTEGER",
+      "citation_n": "INTEGER",
+      "citation_total": "INTEGER",
+      "observed_cpp": "REAL",
+      "search_label": "INTEGER",
+      "frequency_order": "INTEGER",
+      "cpp_order": "INTEGER"
+    },
+    "rows": 938,
+    "sha256": "db4607d56157b3fe2c08df21ff2243ae56b7c6a43f636e982b0576392a688654"
+  },
+  "biblio_keyword_stats": {
+    "columns": {
+      "keyword": "TEXT",
+      "publications": "INTEGER",
+      "citation_n": "INTEGER",
+      "citation_total": "INTEGER",
+      "observed_cpp": "REAL",
+      "search_label": "INTEGER"
+    },
+    "rows": 21513,
+    "sha256": "a9a6cf4c3d5793b47367feb003ecca814b0d71ddfca9e730b5425406381e1fcb"
+  },
+  "biblio_languages": {
+    "columns": {
+      "scope": "TEXT",
+      "ris_language": "TEXT",
+      "publications": "INTEGER",
+      "citation_observed_n": "INTEGER",
+      "citation_unavailable_n": "INTEGER",
+      "observed_zero_n": "INTEGER",
+      "observed_citation_sum": "INTEGER",
+      "observed_cpp": "REAL",
+      "denominator": "INTEGER",
+      "percent_of_cohort": "REAL"
+    },
+    "rows": 35,
+    "sha256": "2ac4ce9f1be4eda5b56ffc385bbd9cd2243cffb5cdcac8286adfd54e0e4015f4"
+  },
+  "biblio_method_crosswalk": {
+    "columns": {
+      "indicator": "TEXT",
+      "original_locator": "TEXT",
+      "followup_method": "TEXT",
+      "followup_tables": "TEXT"
+    },
+    "rows": 9,
+    "sha256": "57ee2bb26be7decadf8eb1e7e212932dd69a62e711c7e134cdabeb3a1968ac9f"
+  },
+  "biblio_profile_fields": {
+    "columns": {
+      "indicator": "TEXT",
+      "status": "TEXT",
+      "basis": "TEXT"
+    },
+    "rows": 8,
+    "sha256": "4c067613fe115c9932d03882d189cd3536e2160dfb2465ffeeba483c0af474cb"
+  },
+  "biblio_profile_members": {
+    "columns": {
+      "publication_id": "TEXT",
+      "display_record_id": "TEXT",
+      "title": "TEXT",
+      "doi": "TEXT",
+      "source_title": "TEXT",
+      "ris_type": "TEXT",
+      "ris_language": "TEXT",
+      "ris_keyword_present": "INTEGER",
+      "simulation_keyword": "INTEGER"
+    },
+    "rows": 12999,
+    "sha256": "d57a101f8e6ad5ba0d104ca4bc5374f8b36712ffcf1d31cf60db74019c11061b"
+  },
+  "biblio_ris_keywords": {
+    "columns": {
+      "publication_id": "TEXT",
+      "keyword": "TEXT"
+    },
+    "rows": 79389,
+    "sha256": "ae74f31e8ab356517b409e00d9bdf723cfa56198d233df54003bd6865dc87b6d"
+  },
+  "biblio_term_coverage": {
+    "columns": {
+      "analysis": "TEXT",
+      "groups": "INTEGER",
+      "with_input": "INTEGER",
+      "with_citations": "INTEGER",
+      "threshold": "INTEGER",
+      "unit": "TEXT",
+      "limits": "TEXT"
+    },
+    "rows": 3,
+    "sha256": "0ca59861673ee657440d17bf7a3dcaad920911216c8c83a131498fc64ccddd22"
+  },
+  "biblio_term_methods": {
+    "columns": {
+      "method": "TEXT",
+      "description": "TEXT",
+      "source_url": "TEXT"
+    },
+    "rows": 5,
+    "sha256": "26c53188fb6a7da139f525ec92ad60e2c5b85735ebda9ac88e53b50af2cb8339"
+  },
+  "biblio_top_cited": {
+    "columns": {
+      "scope": "TEXT",
+      "subset": "TEXT",
+      "citation_rank": "INTEGER",
+      "publication_id": "TEXT",
+      "display_record_id": "TEXT",
+      "title": "TEXT",
+      "doi": "TEXT",
+      "source_title": "TEXT",
+      "source_year": "INTEGER",
+      "export_citations": "INTEGER",
+      "subset_n": "INTEGER",
+      "citation_observed_n": "INTEGER",
+      "citation_unavailable_n": "INTEGER",
+      "cohort_with_any_kw": "INTEGER",
+      "cohort_total": "INTEGER"
+    },
+    "rows": 40,
+    "sha256": "d5f13ab8580aa83be3af8483f0c9bc1e3a3486337b34937e90611326e7d0c187"
+  },
+  "biblio_vos_edges": {
+    "columns": {
+      "term_a": "INTEGER",
+      "term_b": "INTEGER",
+      "joint_publications": "INTEGER"
+    },
+    "rows": 470070,
+    "sha256": "b20de7730c4e4706bd0a7f07da9c78f3f934a5585fab419b3ca95ff09cd2b6ba"
+  },
+  "biblio_vos_provenance": {
+    "columns": {
+      "filename": "TEXT",
+      "sha256": "TEXT"
+    },
+    "rows": 5,
+    "sha256": "2a9a3971428320a35289d18f9d96a106ca7d178820bf145d51e5121d59b04cae"
+  },
+  "biblio_vos_terms": {
+    "columns": {
+      "term_id": "INTEGER",
+      "term": "TEXT",
+      "x": "REAL",
+      "y": "REAL",
+      "cluster": "INTEGER",
+      "links": "INTEGER",
+      "total_link_strength": "INTEGER",
+      "publications": "INTEGER",
+      "citation_n": "INTEGER",
+      "citation_total": "INTEGER",
+      "observed_cpp": "REAL"
+    },
+    "rows": 1064,
+    "sha256": "519fddea4a7547ea8f2565d865e38c891cf6cd26514667c6665822af42b4fb7d"
+  },
+  "biblio_wos_cohort": {
+    "columns": {
+      "publication_id": "TEXT",
+      "source_year": "INTEGER",
+      "export_citations": "INTEGER",
+      "citation_status": "TEXT",
+      "primary_window": "INTEGER",
+      "record_count": "INTEGER"
+    },
+    "rows": 12999,
+    "sha256": "afadcd52e9242c5b2f6f452b9f2b024fda95ddef6ccdca8da842e117c2a58b11"
+  },
+  "biblio_wos_record_membership": {
+    "columns": {
+      "record_id": "TEXT",
+      "publication_id": "TEXT",
+      "source_year": "INTEGER",
+      "export_citations": "INTEGER"
+    },
+    "rows": 13050,
+    "sha256": "21fb1a31436b63e8573efd821fb4a028e687a2c6fb16a2b8a55f4645d99d5e85"
+  },
+  "biblio_yeung_documentation": {
+    "columns": {
+      "section": "TEXT",
+      "payload_json": "TEXT"
+    },
+    "rows": 6,
+    "sha256": "be10f23b658dbe6b2d6209b3f796958eeb9fbde3529044969bfe9b3fa2204a7f"
+  },
+  "biblio_yeung_original": {
+    "columns": {
+      "observation_id": "INTEGER",
+      "analysis": "TEXT",
+      "entity": "TEXT",
+      "indicator": "TEXT",
+      "value": "REAL",
+      "unit": "TEXT",
+      "denominator": "INTEGER",
+      "scope": "TEXT",
+      "method": "TEXT",
+      "source_locator": "TEXT",
+      "source_url": "TEXT"
+    },
+    "rows": 373,
+    "sha256": "b5462efade35d86c15cdaf5324aadad993be698bcf95180d2ff94392beb5faed"
+  },
+  "bibliographic_results": {
+    "columns": {
+      "series": "TEXT",
+      "analysis": "TEXT",
+      "entity": "TEXT",
+      "indicator": "TEXT",
+      "value": "REAL",
+      "unit": "TEXT",
+      "denominator": "INTEGER",
+      "scope": "TEXT",
+      "method": "TEXT",
+      "source_locator": "TEXT",
+      "source_url": "TEXT"
+    },
+    "rows": 896,
+    "sha256": "a36d5f291c2804562a9bc94402c8091e47af99c986924531ddb55062f18905c6"
+  },
+  "commercial_evidence": {
+    "columns": {
+      "observation_id": "INTEGER",
+      "source_id": "TEXT",
+      "title": "TEXT",
+      "year": "INTEGER",
+      "source_type": "TEXT",
+      "url": "TEXT",
+      "device": "TEXT",
+      "metric": "TEXT",
+      "value": "REAL",
+      "unit": "TEXT",
+      "condition": "TEXT",
+      "locator": "TEXT",
+      "caveat": "TEXT",
+      "matched_model": "TEXT",
+      "authors": "TEXT",
+      "organization": "TEXT",
+      "doi": "TEXT",
+      "design": "TEXT",
+      "disclosure": "TEXT",
+      "human_verification": "TEXT",
+      "model_link_scope": "TEXT"
+    },
+    "rows": 208,
+    "sha256": "772246bec28b3662f952276a9da71145fd5ee75a5b3d7388c254c0688a6242ac"
+  },
+  "commercial_family_context": {
+    "columns": {
+      "medical_family_label": "TEXT",
+      "source_id": "TEXT",
+      "device": "TEXT",
+      "metric": "TEXT",
+      "value": "REAL",
+      "unit": "TEXT",
+      "condition": "TEXT",
+      "locator": "TEXT",
+      "url": "TEXT",
+      "scope": "TEXT",
+      "caveat": "TEXT",
+      "title": "TEXT",
+      "observation_id": "INTEGER"
+    },
+    "rows": 164,
+    "sha256": "eb1b423a233f19212b56b1bfb295014ecb260cd1f40479bae8d8290e05412d43"
+  },
+  "company_annual_financials": {
+    "columns": {
+      "company": "TEXT",
+      "segment": "TEXT",
+      "fiscal_year": "INTEGER",
+      "revenue_usd_m": "INTEGER",
+      "operating_income_loss_usd_m": "INTEGER",
+      "source_url": "TEXT",
+      "source_locator": "TEXT"
+    },
+    "rows": 6,
+    "sha256": "b3995000313220b3520aac7e671bff84816a389ba512301bad74eb0004f12c20"
+  },
+  "company_interim_financials": {
+    "columns": {
+      "company": "TEXT",
+      "segment": "TEXT",
+      "period_start": "TEXT",
+      "period_end": "TEXT",
+      "revenue_usd_m": "INTEGER",
+      "operating_income_loss_usd_m": "INTEGER",
+      "source_url": "TEXT"
+    },
+    "rows": 2,
+    "sha256": "3c9352962262a166ceafa77a8733a7ab291d2546b8a7db426b3f0cea2ab5ba7e"
+  },
+  "endpoint_comparisons": {
+    "columns": {
+      "comparison_id": "TEXT",
+      "medical_id": "TEXT",
+      "observation_id": "INTEGER",
+      "comparison_kind": "TEXT",
+      "interpretation": "TEXT"
+    },
+    "rows": 41,
+    "sha256": "5a5be98752856c98f021b7090f795c31b6d97f9dcbbe91d7ac2d2556fb343a39"
+  },
+  "medical_configuration_examples": {
+    "columns": {
+      "publication_id": "TEXT",
+      "model": "TEXT",
+      "device": "TEXT",
+      "locator": "TEXT",
+      "url": "TEXT"
+    },
+    "rows": 2,
+    "sha256": "7e62c2716b3d7e3abe2274256ea6c9f2e72afc7a1b62d1be53461939347a4abd"
+  },
+  "medical_extraction_packets": {
+    "columns": {
+      "medical_id": "TEXT",
+      "publication_id": "TEXT",
+      "packet": "TEXT"
+    },
+    "rows": 215,
+    "sha256": "3163e55805b92099a61a109e09ddfb6a002a0a294dd23200eb3fa18f0889ae32"
+  },
+  "medical_headset_use": {
+    "columns": {
+      "publication_id": "TEXT",
+      "record_year": "INTEGER",
+      "model": "TEXT",
+      "family": "TEXT",
+      "vendor": "TEXT",
+      "specific_model": "INTEGER"
+    },
+    "rows": 1576,
+    "sha256": "064a49cac1d72cfd0e807e93d1d9bf67753a457a163d9253a93d3b5fe57e4407"
+  },
+  "medical_measurements": {
+    "columns": {
+      "publication_id": "TEXT",
+      "medical_id": "TEXT",
+      "model": "TEXT",
+      "medical_title": "TEXT",
+      "domain": "TEXT",
+      "medical_metric": "TEXT",
+      "medical_value": "REAL",
+      "medical_unit": "TEXT",
+      "medical_statistic": "TEXT",
+      "medical_context": "TEXT",
+      "medical_locator": "TEXT",
+      "medical_url": "TEXT",
+      "medical_limitation": "TEXT",
+      "human_verification": "TEXT"
+    },
+    "rows": 215,
+    "sha256": "d57cfb6a0115ea412ed8db5855bedb4d2fc578c3487963ede78096ea92910a19"
+  },
+  "medical_outcome_bibliography": {
+    "columns": {
+      "publication_id": "TEXT",
+      "medical_id": "TEXT",
+      "model": "TEXT",
+      "medical_title": "TEXT",
+      "domain": "TEXT",
+      "medical_metric": "TEXT",
+      "medical_value": "REAL",
+      "medical_unit": "TEXT",
+      "medical_statistic": "TEXT",
+      "medical_context": "TEXT",
+      "medical_locator": "TEXT",
+      "medical_url": "TEXT",
+      "medical_limitation": "TEXT",
+      "human_verification": "TEXT",
+      "wos_year": "INTEGER",
+      "wos_primary_window": "INTEGER",
+      "wos_export_citations": "INTEGER",
+      "wos_citation_status": "TEXT"
+    },
+    "rows": 215,
+    "sha256": "3fb6cdd81e42543643fabbca2da17c20a8a533e2035aab45469289f9209052d1"
+  },
+  "model_evidence_coverage": {
+    "columns": {
+      "model": "TEXT",
+      "medical_publications": "INTEGER",
+      "external_sources": "INTEGER",
+      "external_observations": "INTEGER"
+    },
+    "rows": 50,
+    "sha256": "2e94ba432a8ada4a0df7cf4f9d6b5b164ca6217ffd251b01ba766fc649873f8b"
+  },
+  "outcome_arm_details": {
+    "columns": {
+      "medical_id": "TEXT",
+      "arm": "TEXT",
+      "timepoint": "TEXT",
+      "n_analyzed": "INTEGER",
+      "n_unit": "TEXT",
+      "comparator": "TEXT",
+      "comparator_value": "REAL",
+      "comparator_n": "INTEGER"
+    },
+    "rows": 180,
+    "sha256": "4c46983eacbdb2cf8af710aaf9e0de1ff09d06ea9e9eec7c38908ec8bdf36e4e"
+  },
+  "outcome_source_coverage": {
+    "columns": {
+      "medical_id": "TEXT",
+      "publication_id": "TEXT",
+      "reading_access": "TEXT",
+      "indexed_body": "INTEGER"
+    },
+    "rows": 215,
+    "sha256": "a9c1b0cf68851627165ef96c90b4b6b07eba91fb72f43ef44398a4ca45539fa6"
+  },
+  "paired_measurements": {
+    "columns": {
+      "comparison_id": "TEXT",
+      "model": "TEXT",
+      "comparison_kind": "TEXT",
+      "interpretation": "TEXT",
+      "source_id": "TEXT",
+      "external_title": "TEXT",
+      "external_metric": "TEXT",
+      "external_value": "REAL",
+      "external_unit": "TEXT",
+      "external_condition": "TEXT",
+      "external_locator": "TEXT",
+      "external_url": "TEXT",
+      "external_caveat": "TEXT",
+      "publication_id": "TEXT",
+      "medical_title": "TEXT",
+      "medical_metric": "TEXT",
+      "medical_value": "REAL",
+      "medical_unit": "TEXT",
+      "medical_statistic": "TEXT",
+      "medical_context": "TEXT",
+      "medical_locator": "TEXT",
+      "medical_url": "TEXT",
+      "medical_limitation": "TEXT",
+      "medical_id": "TEXT",
+      "observation_id": "INTEGER",
+      "human_verification": "TEXT",
+      "external_source_type": "TEXT"
+    },
+    "rows": 41,
+    "sha256": "066fe6b3697b176c45b34114585693b94abe1f623dce797db795aea0361277a6"
+  },
+  "priority_headset_progress": {
+    "columns": {
+      "model": "TEXT",
+      "medical_publications": "INTEGER",
+      "external_sources": "INTEGER",
+      "external_observations": "INTEGER",
+      "new_sources": "INTEGER",
+      "new_values": "INTEGER",
+      "selected_medical_reports": "INTEGER",
+      "selected_medical_values": "INTEGER",
+      "family_context_sources": "INTEGER"
+    },
+    "rows": 12,
+    "sha256": "b3f920a704613ec3172369447ebcb1d1fcb8fa33818706ed7cb4147158a72aa0"
+  },
+  "quest2_outcome_progress": {
+    "columns": {
+      "publication_id": "TEXT",
+      "title": "TEXT",
+      "doi": "TEXT",
+      "stage": "TEXT",
+      "extracted_values": "INTEGER",
+      "deferral_reason": "TEXT",
+      "indexed_body": "INTEGER"
+    },
+    "rows": 353,
+    "sha256": "7cb2ab245484d336eedbaed2c397cd7e3f0d11b5e4f53def771ab4889b34daa5"
+  },
+  "source_packet_provenance": {
+    "columns": {
+      "packet": "TEXT",
+      "sha256": "TEXT",
+      "selection": "TEXT"
+    },
+    "rows": 13,
+    "sha256": "829c38b90f227dbd8b873ef39e1b76ed0553aa6fd24dc7c5d127651e39a55a8c"
+  },
+  "supplemental_device_links": {
+    "columns": {
+      "device": "TEXT",
+      "matched_model": "TEXT",
+      "scope": "TEXT"
+    },
+    "rows": 32,
+    "sha256": "a189e077e2e5f35cf8bf29f0720768fb84136d175cd49ff193ba1111f034f0b2"
+  },
+  "supplemental_family_links": {
+    "columns": {
+      "medical_family_label": "TEXT",
+      "device": "TEXT",
+      "scope": "TEXT"
+    },
+    "rows": 20,
+    "sha256": "d34dbbc97d6c3d8d8b875ffabab2dcde881dc2091161a3c98af84faa351ad1b6"
+  },
+  "supplemental_inventory_links": {
+    "columns": {
+      "source_id": "TEXT",
+      "publication_id": "TEXT",
+      "match_basis": "TEXT"
+    },
+    "rows": 9,
+    "sha256": "2b95ced45ae781316932d59572f1ce28c7cd4d40070def5551c8828bb4c6bf1d"
+  },
+  "supplemental_sources": {
+    "columns": {
+      "source_id": "TEXT",
+      "title": "TEXT",
+      "year": "INTEGER",
+      "authors": "TEXT",
+      "organization": "TEXT",
+      "source_type": "TEXT",
+      "doi": "TEXT",
+      "url": "TEXT",
+      "design": "TEXT",
+      "disclosure": "TEXT",
+      "locator": "TEXT",
+      "human_verification": "TEXT"
+    },
+    "rows": 42,
+    "sha256": "f5b70522eb5fa30485878f7bc8f421550ae62aba0d80bdfa94af295041cb4d6b"
+  }
+}

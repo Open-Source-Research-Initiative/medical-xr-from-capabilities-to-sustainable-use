@@ -1,0 +1,216 @@
+medical_id,publication_id,reading_access,indexed_body
+MED-P0000141-PROBLEM-SOLVING,P0000141,Linked primary article and indexed local copy,1
+MED-P0000253-PSS10,P0000253,Linked primary article and indexed local copy,1
+MED-P0000253-STAI-STATE,P0000253,Linked primary article and indexed local copy,1
+MED-P0000437-ML-SWAY,P0000437,Linked primary article and indexed local copy,1
+MED-P0000528-SWAB-IMMEDIATE,P0000528,Linked primary article and indexed local copy,1
+MED-P0000528-SWAB-MONTH1,P0000528,Linked primary article and indexed local copy,1
+MED-P0000548-ANX-POST,P0000548,Linked primary article and indexed local copy,1
+MED-P0000548-ANX-PRE,P0000548,Linked primary article and indexed local copy,1
+MED-P0000548-COMPLETION,P0000548,Linked primary article and indexed local copy,1
+MED-P0000548-PAIN-POST,P0000548,Linked primary article and indexed local copy,1
+MED-P0000548-PAIN-PRE,P0000548,Linked primary article and indexed local copy,1
+MED-P0000813-FUN,P0000813,Linked primary article; no body in local index,0
+MED-P0000837-CHEOPS,P0000837,Linked primary article and indexed local copy,1
+MED-P0001005-CONTROL-EASE,P0001005,Linked primary article and indexed local copy,1
+MED-P0001153-CONTROL-GAZE,P0001153,Linked primary article and indexed local copy,1
+MED-P0001153-MCI-GAZE,P0001153,Linked primary article and indexed local copy,1
+MED-P0001285-NAUSEA,P0001285,Linked primary article and indexed local copy,1
+MED-P0001513-ANXIETY,P0001513,Linked primary article and indexed local copy,1
+MED-P0001513-PAIN,P0001513,Linked primary article and indexed local copy,1
+MED-P0002000-COMPLEX,P0002000,Linked primary article and indexed local copy,1
+MED-P0002000-EASY,P0002000,Linked primary article and indexed local copy,1
+MED-P0002373-ANXIETY,P0002373,Linked primary article; no body in local index,0
+MED-P0002373-WORST-PAIN,P0002373,Linked primary article; no body in local index,0
+MED-P0002730-FIDUCIAL,P0002730,Linked primary article and indexed local copy,1
+MED-P0003453-ISOLATION-RECALL,P0003453,Linked primary article and indexed local copy,1
+MED-P0003799-JSE-POST,P0003799,Linked primary article and indexed local copy,1
+MED-P0003799-JSE-PRE,P0003799,Linked primary article and indexed local copy,1
+MED-P0004061-PAIN-INTENSITY,P0004061,Linked primary article; no body in local index,0
+MED-P0004061-PAIN-UNPLEASANT,P0004061,Linked primary article; no body in local index,0
+MED-P0004497-PHQ9,P0004497,Linked primary article; no body in local index,0
+MED-P0004901-CAFE-HR,P0004901,Linked primary article and indexed local copy,1
+MED-P0005417-ENGAGEMENT,P0005417,Linked primary article and indexed local copy,1
+MED-P0006781-SATISFACTION,P0006781,Linked primary article and indexed local copy,1
+MED-P0007969-FLEXION-LOWER-ERROR,P0007969,Linked primary article and indexed local copy,1
+MED-P0009161-FAST-SCORE,P0009161,Linked primary article; no body in local index,0
+MED-P0013033-FIRST-DONNING,P0013033,Linked primary article and indexed local copy,1
+MED-P0013044-AVP,P0013044,Linked primary article and indexed local copy,1
+MED-P0013044-HL2,P0013044,Linked primary article and indexed local copy,1
+MED-P0013044-ML2,P0013044,Linked primary article and indexed local copy,1
+MED-P0013438-SUS,P0013438,Linked primary article and indexed local copy,1
+MED-P0013438-TLX,P0013438,Linked primary article and indexed local copy,1
+MED-P0013836-DIZZINESS,P0013836,Linked primary article and indexed local copy,1
+MED-P0013836-NAUSEA,P0013836,Linked primary article and indexed local copy,1
+MED-P0014413-TIME,P0014413,Linked primary article and indexed local copy,1
+MED-P0014597-CLINICIAN-COMM,P0014597,Linked primary article and indexed local copy,1
+MED-P0014758-TIP,P0014758,Linked primary article and indexed local copy,1
+MED-P0014758-WITHIN5,P0014758,Linked primary article and indexed local copy,1
+MED-P0015177-FLEXEXT-ICC,P0015177,Linked primary article; no body in local index,0
+MED-P0015677-PGIC-PAIN,P0015677,Linked primary article and indexed local copy,1
+MED-P0015841-ASSOC-MATCH,P0015841,Linked primary article and indexed local copy,1
+MED-Q2-ADOLESCENT-SUS,P0018267,Linked primary article and indexed local copy,1
+MED-Q2-NURSING-SUS,P0000836,Linked primary article and indexed local copy,1
+MED-Q2-ONCOLOGY-ANXIETY-POST,P0001242,Linked primary article and indexed local copy,1
+MED-Q2-ONCOLOGY-ANXIETY-PRE,P0001242,Linked primary article and indexed local copy,1
+MED-Q2-ONCOLOGY-SUS,P0001242,Linked primary article and indexed local copy,1
+MED-Q2-PHARMACY-FLOW,P0000146,Linked primary article and indexed local copy,1
+MED-Q2-PHARMACY-SEQUENCE,P0000146,Linked primary article and indexed local copy,1
+MED-Q2-REACH-CONTROL-INVISIBLE,P0002916,Linked primary article and indexed local copy,1
+MED-Q2-REACH-CONTROL-VISIBLE,P0002916,Linked primary article and indexed local copy,1
+MED-Q2-REACH-STROKE-INVISIBLE,P0002916,Linked primary article and indexed local copy,1
+MED-Q2-REACH-STROKE-VISIBLE,P0002916,Linked primary article and indexed local copy,1
+MED-Q2A-ACTIVITY-ATTEND,P0000452,Linked primary article and indexed local copy,1
+MED-Q2A-ACTIVITY-SICKNESS,P0000452,Linked primary article and indexed local copy,1
+MED-Q2A-ADHD-MOVEMENT,P0001300,Linked primary article and indexed local copy,1
+MED-Q2A-BURN-MOOD,P0012880,Linked primary article and indexed local copy,1
+MED-Q2A-CANCER-CYCLE-SSQ,P0002048,Linked primary article and indexed local copy,1
+MED-Q2A-CANCER-CYCLE-SUS,P0002048,Linked primary article and indexed local copy,1
+MED-Q2A-CAREVR-COMPLETION,P0000740,Linked primary article and indexed local copy,1
+MED-Q2A-DEMENTIA-AFFECT,P0008028,Linked primary article and indexed local copy,1
+MED-Q2A-DEMENTIA-BEHAVIOR,P0008028,Linked primary article and indexed local copy,1
+MED-Q2A-FOODCHOICE-SICKNESS,P0018504,Linked primary article and indexed local copy,1
+MED-Q2A-HYGIENE-ASSISTANTS,P0015580,Linked primary article and indexed local copy,1
+MED-Q2A-HYGIENE-CARERS,P0015580,Linked primary article and indexed local copy,1
+MED-Q2A-MS-DYNAMIC-VERTICAL,P0005536,Linked primary article and indexed local copy,1
+MED-Q2A-MS-STATIC-VERTICAL,P0005536,Linked primary article and indexed local copy,1
+MED-Q2A-NAVIGATION-AUC,P0001224,Linked primary article and indexed local copy,1
+MED-Q2A-NAVIGATION-SICKNESS,P0001224,Linked primary article and indexed local copy,1
+MED-Q2A-PAINED-FEASIBILITY,P0001332,Linked primary article and indexed local copy,1
+MED-Q2A-PAINED-KNOWLEDGE,P0001332,Linked primary article and indexed local copy,1
+MED-Q2A-PAINED-SSQ,P0001332,Linked primary article and indexed local copy,1
+MED-Q2A-PARAMEDIC-UPTAKE,P0000524,Linked primary article; no body in local index,0
+MED-Q2A-PARKINSON-TUG,P0001936,Linked primary article and indexed local copy,1
+MED-Q2A-PARKINSON-WALK,P0001936,Linked primary article and indexed local copy,1
+MED-Q2A-PEDIATRIC-ANXIETY,P0000100,Linked primary article and indexed local copy,1
+MED-Q2A-PEDIATRIC-PAIN,P0000100,Linked primary article and indexed local copy,1
+MED-Q2A-PLANNING-INTERACTION,P0003356,Linked primary article and indexed local copy,1
+MED-Q2A-PLANNING-UTILITY,P0003356,Linked primary article and indexed local copy,1
+MED-Q2A-PREVENTION-COMPLETE,P0018456,Linked primary article and indexed local copy,1
+MED-Q2A-PREVENTION-CUE,P0018456,Linked primary article and indexed local copy,1
+MED-Q2A-PSYCHOED-STAI,P0009460,Linked primary article and indexed local copy,1
+MED-Q2A-RELAXATION-STATE,P0001336,Linked primary article and indexed local copy,1
+MED-Q2A-SURGICAL-CONFIDENCE,P0001652,Linked primary article and indexed local copy,1
+MED-Q2A-SURGICAL-IMMERSION,P0001652,Linked primary article and indexed local copy,1
+MED-R2D-P0000171-ANXIETY,P0000171,Linked primary article and indexed local copy,1
+MED-R2D-P0000171-COMFORT,P0000171,Linked primary article and indexed local copy,1
+MED-R2D-P0000523-ADAPT,P0000523,Linked primary article and indexed local copy,1
+MED-R2D-P0000523-WORTH,P0000523,Linked primary article and indexed local copy,1
+MED-R2D-P0000923-COMMISSION,P0000923,Linked primary article and indexed local copy,1
+MED-R2D-P0000923-ERRORS,P0000923,Linked primary article and indexed local copy,1
+MED-R2D-P0001011-DISCOMF,P0001011,Linked primary article and indexed local copy,1
+MED-R2D-P0001011-SAT,P0001011,Linked primary article and indexed local copy,1
+MED-R2D-P0001419-ANXIETY,P0001419,Linked primary article and indexed local copy,1
+MED-R2D-P0001419-FMS,P0001419,Linked primary article and indexed local copy,1
+MED-R2D-P0001419-RELAX,P0001419,Linked primary article and indexed local copy,1
+MED-R2D-P0001583-ANXIETY,P0001583,Linked primary article and indexed local copy,1
+MED-R2D-P0001583-KNOW,P0001583,Linked primary article and indexed local copy,1
+MED-R2D-P0001627-PHQ-S1,P0001627,Linked primary article and indexed local copy,1
+MED-R2D-P0001627-PHQ-S2,P0001627,Linked primary article and indexed local copy,1
+MED-R2D-P0001651-NEG,P0001651,Linked primary article and indexed local copy,1
+MED-R2D-P0001651-THOUGHT,P0001651,Linked primary article and indexed local copy,1
+MED-R2D-P0001867-INT-LEAF,P0001867,Linked primary article and indexed local copy,1
+MED-R2D-P0001867-INT-VR,P0001867,Linked primary article and indexed local copy,1
+MED-R2D-P0003107-CONF,P0003107,Linked primary article and indexed local copy,1
+MED-R2D-P0003107-FEAR,P0003107,Linked primary article and indexed local copy,1
+MED-R2D-P0004055-TIME-ART,P0004055,Linked primary article and indexed local copy,1
+MED-R2D-P0004055-TIME-NONART,P0004055,Linked primary article and indexed local copy,1
+MED-R2D-P0007179-PSS,P0007179,Linked primary article and indexed local copy,1
+MED-R2D-P0007179-SUS,P0007179,Linked primary article and indexed local copy,1
+MED-R2D-P0007179-TRAIT,P0007179,Linked primary article and indexed local copy,1
+MED-R2D-P0007419-OPIOID,P0007419,Linked primary article and indexed local copy,1
+MED-R2D-P0007419-PAIN,P0007419,Linked primary article and indexed local copy,1
+MED-R2D-P0011159-PERF,P0011159,Linked primary article and indexed local copy,1
+MED-R2D-P0011159-SUS,P0011159,Linked primary article and indexed local copy,1
+MED-R2D-P0011515-CLASS,P0011515,Linked primary article and indexed local copy,1
+MED-R2D-P0011515-TRIAGE,P0011515,Linked primary article and indexed local copy,1
+MED-R2D-P0011835-KNOW,P0011835,Linked primary article and indexed local copy,1
+MED-R2D-P0011835-SAT,P0011835,Linked primary article and indexed local copy,1
+MED-R2D-P0012279-KNOW,P0012279,Linked primary article and indexed local copy,1
+MED-R2D-P0012279-STOP,P0012279,Linked primary article and indexed local copy,1
+MED-R2D-P0014191-SSQ,P0014191,Linked primary article and indexed local copy,1
+MED-R2D-P0014191-SUS,P0014191,Linked primary article and indexed local copy,1
+MED-R2D-P0017707-DROWS,P0017707,Linked primary article and indexed local copy,1
+MED-R2D-P0017707-PAIN,P0017707,Linked primary article and indexed local copy,1
+MED-R2D-P0018119-ESAS-2D,P0018119,Linked primary article and indexed local copy,1
+MED-R2D-P0018119-ESAS-POST,P0018119,Linked primary article and indexed local copy,1
+MED2-P0000446-SPATIAL-FACTUAL,P0000446,Linked primary article and indexed local copy,1
+MED2-P0000446-TOTAL,P0000446,Linked primary article and indexed local copy,1
+MED2-P0000522-EXAM,P0000522,Linked primary article and indexed local copy,1
+MED2-P0001594-WHODAS-4WK,P0001594,Linked primary article; no body in local index,0
+MED2-P0001594-WHODAS-POST,P0001594,Linked primary article; no body in local index,0
+MED2-P0001750-DISCRIM,P0001750,Linked primary article and indexed local copy,1
+MED2-P0001750-REACTION,P0001750,Linked primary article and indexed local copy,1
+MED2-P0001810-MANIKIN,P0001810,Linked primary article and indexed local copy,1
+MED2-P0001810-MANIKIN-CRM,P0001810,Linked primary article and indexed local copy,1
+MED2-P0001810-MANIKIN-TECH,P0001810,Linked primary article and indexed local copy,1
+MED2-P0001878-MILK,P0001878,Linked primary article and indexed local copy,1
+MED2-P0001878-STAI,P0001878,Linked primary article and indexed local copy,1
+MED2-P0001930-PAIN-RESPONSE,P0001930,Linked primary article and indexed local copy,1
+MED2-P0002058-DISGUST,P0002058,Linked primary article and indexed local copy,1
+MED2-P0002058-DISGUST-EDEQ,P0002058,Linked primary article and indexed local copy,1
+MED2-P0003206-ATTEND,P0003206,Linked primary article; no body in local index,0
+MED2-P0003206-UTILIZATION,P0003206,Linked primary article; no body in local index,0
+MED2-P0006610-GAIT-L,P0006610,Linked primary article and indexed local copy,1
+MED2-P0006610-GAIT-R,P0006610,Linked primary article and indexed local copy,1
+MED2-P0006714-RAW-TLX,P0006714,Linked primary article and indexed local copy,1
+MED2-P0006714-SSQ,P0006714,Linked primary article and indexed local copy,1
+MED2-P0006714-SUS,P0006714,Linked primary article and indexed local copy,1
+MED2-P0007026-MHC-EWB,P0007026,Linked primary article and indexed local copy,1
+MED2-P0007026-MHC-PWB,P0007026,Linked primary article and indexed local copy,1
+MED2-P0007050-COMPLETION,P0007050,Linked primary article and indexed local copy,1
+MED2-P0007050-DURATION,P0007050,Linked primary article and indexed local copy,1
+MED2-P0009654-FPS,P0009654,Linked primary article; no body in local index,0
+MED2-P0009654-TIME,P0009654,Linked primary article; no body in local index,0
+MED2-P0013066-PPE,P0013066,Linked primary article and indexed local copy,1
+MED2-P0013266-PAIN,P0013266,Linked primary article and indexed local copy,1
+MED2-P0013266-QUICKDASH,P0013266,Linked primary article and indexed local copy,1
+MED2-P0013266-SEQ,P0013266,Linked primary article and indexed local copy,1
+MED2-P0013570-SLEEP,P0013570,Linked primary article and indexed local copy,1
+MED2-P0013570-WASO,P0013570,Linked primary article and indexed local copy,1
+MED2-P0013590-MAS-ELBOW,P0013590,Linked primary article and indexed local copy,1
+MED2-P0013590-MAS-PRON,P0013590,Linked primary article and indexed local copy,1
+MED2-P0013590-SHOULDER-PAIN,P0013590,Linked primary article and indexed local copy,1
+MED2-P0013834-QOL,P0013834,Linked primary article and indexed local copy,1
+MED2-P0013834-QOL-HEALTH,P0013834,Linked primary article and indexed local copy,1
+MED2-P0017810-STAI-STATE,P0017810,Linked primary article and indexed local copy,1
+MED2-P0017810-STAI-TRAIT,P0017810,Linked primary article and indexed local copy,1
+MED2-P0017946-MENSTRUAL-PAIN,P0017946,Linked primary article; no body in local index,0
+MED2-P0017946-PMS,P0017946,Linked primary article; no body in local index,0
+MED2-P0017962-CDS,P0017962,Linked primary article; no body in local index,0
+MED2-P0017962-VAS-PAIN,P0017962,Linked primary article; no body in local index,0
+MED2-P0018490-OMISSIONS,P0018490,Linked primary article and indexed local copy,1
+P0000054-r2-sat,P0000054,Linked primary article and indexed local copy,1
+P0000054-r2-total,P0000054,Linked primary article and indexed local copy,1
+P0000054-r2-use,P0000054,Linked primary article and indexed local copy,1
+P0000185-r2-help,P0000185,Linked primary article and indexed local copy,1
+P0000185-r2-score,P0000185,Linked primary article and indexed local copy,1
+P0000185-r2-sus,P0000185,Linked primary article and indexed local copy,1
+P0000196-r2-abd,P0000196,Linked primary article and indexed local copy,1
+P0000196-r2-flex,P0000196,Linked primary article and indexed local copy,1
+P0000196-r2-prime,P0000196,Linked primary article and indexed local copy,1
+P0000250-r2-exposure,P0000250,Linked primary article and indexed local copy,1
+P0000250-r2-ppe,P0000250,Linked primary article and indexed local copy,1
+P0000315-r2vp-over,P0000315,Linked primary article and indexed local copy,1
+P0000315-r2vp-under,P0000315,Linked primary article and indexed local copy,1
+P0000419-r2-proficiency,P0000419,Linked primary article and indexed local copy,1
+P0000419-r2-suture,P0000419,Linked primary article and indexed local copy,1
+P0000444-r2vp-general,P0000444,Linked primary article and indexed local copy,1
+P0000444-r2vp-social,P0000444,Linked primary article and indexed local copy,1
+P0000730-r2vp-coverage,P0000730,Linked primary article and indexed local copy,1
+P0000991-r2-completion,P0000991,Linked primary article and indexed local copy,1
+P0000991-r2-time,P0000991,Linked primary article and indexed local copy,1
+P0001108-r2vp-score,P0001108,Linked primary article and indexed local copy,1
+P0001342-r2vp-bbs,P0001342,Linked primary article and indexed local copy,1
+P0001342-r2vp-tug,P0001342,Linked primary article and indexed local copy,1
+P0001342-r2vp-updrs,P0001342,Linked primary article and indexed local copy,1
+P0001407-r2-knowledge,P0001407,Linked primary article and indexed local copy,1
+P0001407-r2-preference,P0001407,Linked primary article and indexed local copy,1
+P0001465-r2-mental,P0001465,Linked primary article and indexed local copy,1
+P0001465-r2-quality,P0001465,Linked primary article and indexed local copy,1
+P0001617-r2-complete,P0001617,Linked primary article and indexed local copy,1
+P0001617-r2-hr,P0001617,Linked primary article and indexed local copy,1
+P0001617-r2-sys,P0001617,Linked primary article and indexed local copy,1
+P0001617-r2-well,P0001617,Linked primary article and indexed local copy,1
+P0001747-r2vp-hads,P0001747,Linked primary article and indexed local copy,1
+P0001747-r2vp-hadsd,P0001747,Linked primary article and indexed local copy,1

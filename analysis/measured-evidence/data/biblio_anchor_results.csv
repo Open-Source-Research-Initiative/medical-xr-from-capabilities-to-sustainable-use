@@ -1,0 +1,21 @@
+term,historical_role,pattern,historic_n,historic_cpp,modern_n,citation_n,citation_total,observed_cpp,meets_threshold
+Alzheimer,Table 5 condition,alzheimer(?:['’]s)?,113,15.1,121,106,1299,12.254716981132075,1
+PTSD,Table 5 condition,ptsd|post[- ]?traumatic stress disorder,94,16.8,86,71,1097,15.450704225352112,1
+Parkinson,Table 5 condition,parkinson(?:['’]s)?,258,17.6,276,237,2941,12.40928270042194,1
+anxiety,Table 5 condition,anxiety,316,21.2,1039,929,15169,16.328310010764262,1
+cancer,Table 5 condition,cancers?,117,13.5,276,239,3238,13.548117154811715,1
+cerebral palsy,Table 5 condition,cerebral palsy,73,25.8,47,42,495,11.785714285714286,0
+dementia,Table 5 condition,dementia,113,14.9,240,212,3086,14.556603773584905,1
+depression,Table 5 condition,depression,148,18.3,448,381,6523,17.120734908136484,1
+fear,Table 5 condition,fear,143,24.7,230,200,2413,12.065,1
+laparoscopic skill,Figure 2 surgical phrase,laparoscopic skills?,95,29.9,10,9,89,9.88888888888889,0
+mild cognitive impairment,Table 5 condition,mild cognitive impairment,90,19.7,135,125,2257,18.056,1
+multiple sclerosis,Table 5 condition,multiple sclerosis,54,13.2,78,67,1165,17.388059701492537,1
+obesity,Table 5 condition,obesity,46,11.5,46,37,347,9.378378378378379,0
+pain,Table 5 condition,pain,364,18.0,824,730,10024,13.73150684931507,1
+psychosis,Table 5 condition,psychosis,47,20.7,39,35,789,22.542857142857144,0
+stroke,Table 5 condition,strokes?,319,18.3,360,304,4932,16.223684210526315,1
+surgical simulation,Figure 2 surgical phrase,surgical simulations?,103,26.5,50,37,372,10.054054054054054,0
+surgical skill,Figure 2 surgical phrase,surgical skills?,190,35.9,79,64,1096,17.125,1
+surgical training,Figure 2 surgical phrase,surgical training,195,29.1,187,146,2139,14.650684931506849,1
+traumatic brain injury,Table 5 condition,traumatic brain injur(?:y|ies),67,25.0,33,30,327,10.9,0

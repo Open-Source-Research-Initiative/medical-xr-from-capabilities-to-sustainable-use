@@ -1,0 +1,4605 @@
+publication_id,term
+P0000001,PTSD
+P0000001,pain
+P0000008,surgical skill
+P0000008,surgical training
+P0000022,pain
+P0000024,anxiety
+P0000024,surgical skill
+P0000024,surgical training
+P0000034,surgical training
+P0000039,dementia
+P0000040,surgical simulation
+P0000040,surgical training
+P0000043,pain
+P0000045,stroke
+P0000052,cancer
+P0000056,fear
+P0000058,anxiety
+P0000058,pain
+P0000060,anxiety
+P0000070,pain
+P0000079,surgical training
+P0000082,anxiety
+P0000082,cancer
+P0000082,depression
+P0000082,fear
+P0000082,pain
+P0000082,stroke
+P0000093,stroke
+P0000099,surgical training
+P0000103,anxiety
+P0000103,pain
+P0000106,obesity
+P0000107,surgical training
+P0000111,anxiety
+P0000114,cancer
+P0000114,pain
+P0000118,surgical skill
+P0000118,surgical training
+P0000119,anxiety
+P0000119,depression
+P0000122,surgical training
+P0000125,pain
+P0000128,anxiety
+P0000128,cancer
+P0000128,depression
+P0000129,surgical training
+P0000133,depression
+P0000133,fear
+P0000133,pain
+P0000138,anxiety
+P0000138,pain
+P0000140,anxiety
+P0000140,depression
+P0000161,dementia
+P0000161,depression
+P0000166,anxiety
+P0000168,Parkinson
+P0000168,cerebral palsy
+P0000168,multiple sclerosis
+P0000168,stroke
+P0000180,anxiety
+P0000180,depression
+P0000182,anxiety
+P0000194,cancer
+P0000194,stroke
+P0000196,anxiety
+P0000196,depression
+P0000196,pain
+P0000197,anxiety
+P0000197,depression
+P0000197,pain
+P0000199,anxiety
+P0000199,pain
+P0000200,surgical training
+P0000221,pain
+P0000227,pain
+P0000232,anxiety
+P0000240,dementia
+P0000241,Parkinson
+P0000243,anxiety
+P0000243,fear
+P0000246,anxiety
+P0000247,obesity
+P0000249,anxiety
+P0000249,depression
+P0000256,surgical skill
+P0000256,surgical training
+P0000258,Alzheimer
+P0000258,dementia
+P0000260,anxiety
+P0000263,cancer
+P0000269,anxiety
+P0000269,depression
+P0000271,cancer
+P0000272,pain
+P0000274,Parkinson
+P0000274,stroke
+P0000277,dementia
+P0000279,cerebral palsy
+P0000285,pain
+P0000287,surgical training
+P0000290,pain
+P0000294,pain
+P0000298,stroke
+P0000299,multiple sclerosis
+P0000302,surgical training
+P0000307,Parkinson
+P0000313,pain
+P0000319,anxiety
+P0000319,pain
+P0000325,surgical training
+P0000333,anxiety
+P0000333,depression
+P0000345,anxiety
+P0000345,pain
+P0000349,depression
+P0000352,Parkinson
+P0000352,anxiety
+P0000352,fear
+P0000354,Parkinson
+P0000356,anxiety
+P0000356,pain
+P0000359,psychosis
+P0000360,anxiety
+P0000361,dementia
+P0000371,stroke
+P0000376,anxiety
+P0000376,cancer
+P0000383,surgical training
+P0000384,cancer
+P0000386,pain
+P0000395,anxiety
+P0000395,pain
+P0000398,stroke
+P0000402,Parkinson
+P0000405,laparoscopic skill
+P0000407,anxiety
+P0000410,dementia
+P0000417,pain
+P0000419,surgical skill
+P0000420,stroke
+P0000430,anxiety
+P0000430,cancer
+P0000430,depression
+P0000430,pain
+P0000431,psychosis
+P0000436,anxiety
+P0000436,depression
+P0000436,pain
+P0000439,anxiety
+P0000442,anxiety
+P0000442,pain
+P0000444,anxiety
+P0000444,fear
+P0000447,anxiety
+P0000449,anxiety
+P0000449,depression
+P0000454,anxiety
+P0000457,anxiety
+P0000457,pain
+P0000463,cancer
+P0000468,anxiety
+P0000476,anxiety
+P0000476,pain
+P0000477,fear
+P0000481,stroke
+P0000482,anxiety
+P0000482,fear
+P0000482,pain
+P0000486,anxiety
+P0000486,depression
+P0000490,cancer
+P0000493,anxiety
+P0000493,pain
+P0000495,pain
+P0000497,surgical training
+P0000499,cancer
+P0000504,pain
+P0000505,PTSD
+P0000505,anxiety
+P0000506,pain
+P0000510,fear
+P0000511,Alzheimer
+P0000514,anxiety
+P0000514,depression
+P0000515,pain
+P0000517,pain
+P0000525,stroke
+P0000529,stroke
+P0000532,Alzheimer
+P0000532,dementia
+P0000534,anxiety
+P0000534,depression
+P0000536,stroke
+P0000537,cancer
+P0000545,anxiety
+P0000545,cancer
+P0000545,depression
+P0000546,depression
+P0000548,anxiety
+P0000548,pain
+P0000550,anxiety
+P0000550,pain
+P0000550,stroke
+P0000555,Parkinson
+P0000563,anxiety
+P0000566,cancer
+P0000569,anxiety
+P0000569,cancer
+P0000569,depression
+P0000569,pain
+P0000571,multiple sclerosis
+P0000571,pain
+P0000571,stroke
+P0000571,traumatic brain injury
+P0000572,cancer
+P0000573,PTSD
+P0000578,depression
+P0000580,multiple sclerosis
+P0000588,depression
+P0000590,Alzheimer
+P0000590,depression
+P0000594,surgical training
+P0000599,anxiety
+P0000599,pain
+P0000600,anxiety
+P0000600,depression
+P0000600,pain
+P0000605,anxiety
+P0000605,pain
+P0000606,stroke
+P0000608,anxiety
+P0000608,depression
+P0000614,anxiety
+P0000617,fear
+P0000619,anxiety
+P0000619,pain
+P0000620,stroke
+P0000621,anxiety
+P0000621,fear
+P0000623,pain
+P0000624,anxiety
+P0000624,pain
+P0000625,anxiety
+P0000625,cancer
+P0000625,depression
+P0000625,pain
+P0000630,Alzheimer
+P0000630,mild cognitive impairment
+P0000631,pain
+P0000632,fear
+P0000642,Parkinson
+P0000642,cerebral palsy
+P0000642,stroke
+P0000648,anxiety
+P0000649,anxiety
+P0000649,pain
+P0000663,pain
+P0000665,fear
+P0000665,pain
+P0000669,Alzheimer
+P0000669,dementia
+P0000670,pain
+P0000670,surgical training
+P0000670,traumatic brain injury
+P0000673,Alzheimer
+P0000673,depression
+P0000673,mild cognitive impairment
+P0000674,stroke
+P0000675,Parkinson
+P0000677,dementia
+P0000683,multiple sclerosis
+P0000687,fear
+P0000692,anxiety
+P0000692,fear
+P0000692,pain
+P0000695,anxiety
+P0000695,depression
+P0000704,stroke
+P0000705,Parkinson
+P0000709,Parkinson
+P0000713,Parkinson
+P0000713,pain
+P0000714,anxiety
+P0000716,cancer
+P0000719,anxiety
+P0000719,pain
+P0000721,dementia
+P0000724,dementia
+P0000729,anxiety
+P0000731,cancer
+P0000739,anxiety
+P0000748,anxiety
+P0000748,cancer
+P0000748,pain
+P0000757,stroke
+P0000758,stroke
+P0000759,multiple sclerosis
+P0000763,anxiety
+P0000777,cancer
+P0000780,anxiety
+P0000781,anxiety
+P0000781,pain
+P0000794,pain
+P0000795,anxiety
+P0000795,pain
+P0000800,pain
+P0000803,anxiety
+P0000803,pain
+P0000806,pain
+P0000807,anxiety
+P0000810,anxiety
+P0000810,fear
+P0000829,anxiety
+P0000829,pain
+P0000832,pain
+P0000838,anxiety
+P0000838,depression
+P0000839,psychosis
+P0000840,cancer
+P0000845,Parkinson
+P0000845,fear
+P0000858,obesity
+P0000859,cancer
+P0000859,pain
+P0000860,pain
+P0000865,anxiety
+P0000865,cancer
+P0000865,pain
+P0000871,anxiety
+P0000871,fear
+P0000871,pain
+P0000872,pain
+P0000874,cancer
+P0000874,pain
+P0000883,anxiety
+P0000883,cancer
+P0000883,pain
+P0000893,anxiety
+P0000893,pain
+P0000897,mild cognitive impairment
+P0000903,Parkinson
+P0000924,cerebral palsy
+P0000926,anxiety
+P0000926,cancer
+P0000926,depression
+P0000926,pain
+P0000936,pain
+P0000945,anxiety
+P0000945,pain
+P0000946,pain
+P0000951,pain
+P0000953,anxiety
+P0000953,cancer
+P0000953,depression
+P0000953,fear
+P0000953,pain
+P0000964,anxiety
+P0000966,anxiety
+P0000970,Parkinson
+P0000971,anxiety
+P0000971,pain
+P0000974,anxiety
+P0000974,depression
+P0000977,Parkinson
+P0000980,anxiety
+P0000980,depression
+P0000983,anxiety
+P0000983,dementia
+P0000983,depression
+P0000983,fear
+P0000983,pain
+P0000983,stroke
+P0000985,Parkinson
+P0000986,anxiety
+P0000986,depression
+P0000986,stroke
+P0000998,obesity
+P0001000,pain
+P0001001,pain
+P0001006,anxiety
+P0001006,fear
+P0001006,pain
+P0001007,Parkinson
+P0001015,anxiety
+P0001015,cancer
+P0001015,depression
+P0001015,pain
+P0001019,pain
+P0001021,anxiety
+P0001021,pain
+P0001024,anxiety
+P0001024,pain
+P0001032,anxiety
+P0001034,anxiety
+P0001034,fear
+P0001037,PTSD
+P0001037,anxiety
+P0001040,Parkinson
+P0001043,anxiety
+P0001043,depression
+P0001043,pain
+P0001045,depression
+P0001047,anxiety
+P0001049,surgical skill
+P0001049,surgical training
+P0001051,anxiety
+P0001051,pain
+P0001053,stroke
+P0001055,anxiety
+P0001055,pain
+P0001056,fear
+P0001056,pain
+P0001057,pain
+P0001058,pain
+P0001066,depression
+P0001069,anxiety
+P0001069,cancer
+P0001075,Parkinson
+P0001075,cerebral palsy
+P0001075,stroke
+P0001079,multiple sclerosis
+P0001080,Alzheimer
+P0001080,dementia
+P0001085,PTSD
+P0001085,anxiety
+P0001085,depression
+P0001086,Parkinson
+P0001086,multiple sclerosis
+P0001086,stroke
+P0001088,anxiety
+P0001092,Parkinson
+P0001096,surgical training
+P0001097,laparoscopic skill
+P0001097,surgical skill
+P0001097,surgical training
+P0001106,stroke
+P0001113,pain
+P0001115,pain
+P0001123,stroke
+P0001125,stroke
+P0001128,anxiety
+P0001128,depression
+P0001128,pain
+P0001128,traumatic brain injury
+P0001131,PTSD
+P0001131,anxiety
+P0001131,fear
+P0001131,pain
+P0001133,anxiety
+P0001141,cerebral palsy
+P0001148,pain
+P0001156,pain
+P0001158,anxiety
+P0001158,fear
+P0001159,anxiety
+P0001162,anxiety
+P0001165,anxiety
+P0001165,depression
+P0001165,pain
+P0001166,anxiety
+P0001166,depression
+P0001172,depression
+P0001172,mild cognitive impairment
+P0001177,pain
+P0001181,anxiety
+P0001186,anxiety
+P0001186,pain
+P0001191,Alzheimer
+P0001194,stroke
+P0001202,anxiety
+P0001202,pain
+P0001207,pain
+P0001208,anxiety
+P0001208,cancer
+P0001208,depression
+P0001209,pain
+P0001210,anxiety
+P0001210,fear
+P0001215,depression
+P0001224,Alzheimer
+P0001228,dementia
+P0001228,mild cognitive impairment
+P0001229,fear
+P0001229,pain
+P0001231,Alzheimer
+P0001231,depression
+P0001242,anxiety
+P0001242,cancer
+P0001242,pain
+P0001250,fear
+P0001250,pain
+P0001252,obesity
+P0001256,cerebral palsy
+P0001261,PTSD
+P0001261,depression
+P0001265,anxiety
+P0001267,anxiety
+P0001269,anxiety
+P0001272,pain
+P0001275,pain
+P0001281,anxiety
+P0001281,pain
+P0001283,stroke
+P0001291,mild cognitive impairment
+P0001298,anxiety
+P0001298,depression
+P0001299,depression
+P0001302,Parkinson
+P0001302,pain
+P0001302,stroke
+P0001304,stroke
+P0001313,anxiety
+P0001313,depression
+P0001315,anxiety
+P0001315,depression
+P0001327,anxiety
+P0001327,depression
+P0001329,obesity
+P0001332,pain
+P0001336,anxiety
+P0001336,depression
+P0001337,fear
+P0001337,mild cognitive impairment
+P0001339,surgical training
+P0001341,depression
+P0001342,Parkinson
+P0001346,depression
+P0001346,pain
+P0001354,depression
+P0001361,pain
+P0001370,anxiety
+P0001381,pain
+P0001383,surgical skill
+P0001383,surgical training
+P0001385,anxiety
+P0001385,depression
+P0001386,traumatic brain injury
+P0001389,surgical training
+P0001393,stroke
+P0001395,obesity
+P0001396,Parkinson
+P0001399,anxiety
+P0001399,pain
+P0001400,surgical training
+P0001402,pain
+P0001403,anxiety
+P0001409,depression
+P0001416,anxiety
+P0001416,fear
+P0001418,dementia
+P0001421,anxiety
+P0001422,anxiety
+P0001422,fear
+P0001422,pain
+P0001428,depression
+P0001434,anxiety
+P0001434,pain
+P0001436,anxiety
+P0001436,pain
+P0001438,pain
+P0001440,pain
+P0001441,cancer
+P0001443,stroke
+P0001445,Parkinson
+P0001447,surgical training
+P0001450,dementia
+P0001459,anxiety
+P0001462,anxiety
+P0001462,depression
+P0001464,anxiety
+P0001464,pain
+P0001469,Alzheimer
+P0001469,multiple sclerosis
+P0001471,anxiety
+P0001471,pain
+P0001474,mild cognitive impairment
+P0001482,PTSD
+P0001482,anxiety
+P0001482,depression
+P0001487,anxiety
+P0001487,cancer
+P0001487,depression
+P0001487,pain
+P0001489,cancer
+P0001492,pain
+P0001500,surgical training
+P0001505,fear
+P0001505,pain
+P0001507,surgical training
+P0001509,pain
+P0001510,depression
+P0001517,pain
+P0001525,anxiety
+P0001525,pain
+P0001526,anxiety
+P0001534,anxiety
+P0001534,cancer
+P0001534,depression
+P0001536,anxiety
+P0001536,pain
+P0001537,Parkinson
+P0001538,anxiety
+P0001538,fear
+P0001544,anxiety
+P0001544,pain
+P0001552,anxiety
+P0001557,Parkinson
+P0001557,pain
+P0001557,stroke
+P0001560,PTSD
+P0001560,anxiety
+P0001560,depression
+P0001564,pain
+P0001571,Parkinson
+P0001574,pain
+P0001577,cancer
+P0001582,stroke
+P0001583,anxiety
+P0001588,fear
+P0001589,stroke
+P0001592,anxiety
+P0001592,depression
+P0001593,anxiety
+P0001594,stroke
+P0001595,anxiety
+P0001595,fear
+P0001595,pain
+P0001600,anxiety
+P0001600,depression
+P0001601,laparoscopic skill
+P0001610,fear
+P0001614,anxiety
+P0001614,depression
+P0001618,cancer
+P0001618,pain
+P0001622,Parkinson
+P0001629,mild cognitive impairment
+P0001630,anxiety
+P0001631,stroke
+P0001633,anxiety
+P0001633,fear
+P0001633,psychosis
+P0001636,pain
+P0001637,dementia
+P0001639,anxiety
+P0001642,anxiety
+P0001642,pain
+P0001644,anxiety
+P0001644,pain
+P0001645,anxiety
+P0001645,dementia
+P0001645,depression
+P0001646,anxiety
+P0001646,pain
+P0001651,anxiety
+P0001651,depression
+P0001653,Parkinson
+P0001656,stroke
+P0001669,anxiety
+P0001669,cancer
+P0001669,pain
+P0001673,dementia
+P0001680,dementia
+P0001683,Alzheimer
+P0001683,depression
+P0001684,pain
+P0001685,cancer
+P0001691,anxiety
+P0001691,psychosis
+P0001692,anxiety
+P0001696,anxiety
+P0001696,cancer
+P0001696,pain
+P0001697,anxiety
+P0001698,Alzheimer
+P0001701,anxiety
+P0001701,cancer
+P0001701,depression
+P0001701,fear
+P0001701,pain
+P0001703,depression
+P0001711,Alzheimer
+P0001711,dementia
+P0001711,mild cognitive impairment
+P0001712,anxiety
+P0001712,cancer
+P0001712,depression
+P0001712,fear
+P0001712,pain
+P0001713,anxiety
+P0001717,anxiety
+P0001717,pain
+P0001720,anxiety
+P0001720,pain
+P0001721,dementia
+P0001721,mild cognitive impairment
+P0001723,anxiety
+P0001723,depression
+P0001731,anxiety
+P0001731,pain
+P0001736,mild cognitive impairment
+P0001739,anxiety
+P0001740,stroke
+P0001744,anxiety
+P0001744,pain
+P0001747,anxiety
+P0001747,depression
+P0001748,stroke
+P0001749,dementia
+P0001750,Parkinson
+P0001754,Parkinson
+P0001757,PTSD
+P0001757,depression
+P0001759,fear
+P0001760,multiple sclerosis
+P0001761,obesity
+P0001773,cancer
+P0001776,anxiety
+P0001776,pain
+P0001780,pain
+P0001781,anxiety
+P0001781,pain
+P0001782,Parkinson
+P0001782,multiple sclerosis
+P0001784,pain
+P0001791,stroke
+P0001795,mild cognitive impairment
+P0001806,stroke
+P0001813,anxiety
+P0001813,depression
+P0001813,pain
+P0001814,pain
+P0001816,surgical skill
+P0001818,cancer
+P0001822,pain
+P0001827,stroke
+P0001838,anxiety
+P0001840,anxiety
+P0001840,depression
+P0001848,stroke
+P0001849,cancer
+P0001849,pain
+P0001851,anxiety
+P0001858,anxiety
+P0001866,anxiety
+P0001866,depression
+P0001866,pain
+P0001878,anxiety
+P0001884,surgical training
+P0001886,anxiety
+P0001895,anxiety
+P0001896,pain
+P0001903,anxiety
+P0001903,pain
+P0001909,dementia
+P0001909,mild cognitive impairment
+P0001912,PTSD
+P0001914,anxiety
+P0001915,cancer
+P0001920,anxiety
+P0001928,cancer
+P0001934,cancer
+P0001941,depression
+P0001941,stroke
+P0001943,anxiety
+P0001943,cancer
+P0001943,depression
+P0001954,cancer
+P0001955,Alzheimer
+P0001968,anxiety
+P0001968,depression
+P0001975,dementia
+P0001975,mild cognitive impairment
+P0001978,anxiety
+P0001978,fear
+P0001978,pain
+P0001982,anxiety
+P0001982,pain
+P0001988,pain
+P0001990,cancer
+P0001994,anxiety
+P0001995,pain
+P0001996,stroke
+P0001997,PTSD
+P0001997,fear
+P0001999,fear
+P0001999,pain
+P0002001,anxiety
+P0002001,depression
+P0002002,stroke
+P0002006,multiple sclerosis
+P0002007,dementia
+P0002008,dementia
+P0002011,pain
+P0002024,stroke
+P0002025,traumatic brain injury
+P0002026,obesity
+P0002028,anxiety
+P0002028,fear
+P0002028,pain
+P0002031,stroke
+P0002036,anxiety
+P0002043,anxiety
+P0002043,pain
+P0002052,anxiety
+P0002052,depression
+P0002056,depression
+P0002056,pain
+P0002057,Parkinson
+P0002059,anxiety
+P0002059,depression
+P0002059,stroke
+P0002063,Alzheimer
+P0002063,mild cognitive impairment
+P0002070,pain
+P0002075,anxiety
+P0002080,Alzheimer
+P0002080,Parkinson
+P0002080,multiple sclerosis
+P0002080,stroke
+P0002083,anxiety
+P0002083,psychosis
+P0002087,surgical training
+P0002095,fear
+P0002097,anxiety
+P0002104,fear
+P0002104,pain
+P0002106,pain
+P0002108,anxiety
+P0002109,Parkinson
+P0002114,anxiety
+P0002114,obesity
+P0002115,stroke
+P0002120,pain
+P0002131,Parkinson
+P0002136,Alzheimer
+P0002136,dementia
+P0002136,mild cognitive impairment
+P0002137,anxiety
+P0002137,pain
+P0002138,fear
+P0002139,Parkinson
+P0002139,dementia
+P0002139,mild cognitive impairment
+P0002139,stroke
+P0002142,anxiety
+P0002142,depression
+P0002142,stroke
+P0002143,obesity
+P0002149,anxiety
+P0002149,depression
+P0002156,Parkinson
+P0002156,fear
+P0002156,multiple sclerosis
+P0002156,stroke
+P0002157,anxiety
+P0002157,pain
+P0002158,cancer
+P0002160,cancer
+P0002160,surgical training
+P0002162,anxiety
+P0002163,anxiety
+P0002163,depression
+P0002163,fear
+P0002167,Parkinson
+P0002168,anxiety
+P0002168,pain
+P0002174,anxiety
+P0002174,pain
+P0002178,dementia
+P0002178,depression
+P0002178,mild cognitive impairment
+P0002183,anxiety
+P0002183,depression
+P0002184,pain
+P0002186,pain
+P0002191,Parkinson
+P0002192,dementia
+P0002197,surgical training
+P0002199,pain
+P0002204,stroke
+P0002209,dementia
+P0002210,surgical training
+P0002211,cerebral palsy
+P0002215,anxiety
+P0002215,pain
+P0002234,Parkinson
+P0002235,stroke
+P0002239,cancer
+P0002239,depression
+P0002240,anxiety
+P0002240,depression
+P0002245,pain
+P0002248,surgical training
+P0002257,pain
+P0002258,anxiety
+P0002258,depression
+P0002278,psychosis
+P0002280,cerebral palsy
+P0002281,stroke
+P0002283,anxiety
+P0002288,anxiety
+P0002288,cancer
+P0002288,pain
+P0002290,anxiety
+P0002290,depression
+P0002291,pain
+P0002296,anxiety
+P0002299,anxiety
+P0002299,pain
+P0002300,anxiety
+P0002300,depression
+P0002300,pain
+P0002302,anxiety
+P0002309,anxiety
+P0002309,dementia
+P0002309,depression
+P0002312,cerebral palsy
+P0002321,anxiety
+P0002321,depression
+P0002321,pain
+P0002325,pain
+P0002329,anxiety
+P0002329,depression
+P0002329,pain
+P0002334,anxiety
+P0002345,multiple sclerosis
+P0002345,stroke
+P0002348,anxiety
+P0002348,surgical simulation
+P0002351,Parkinson
+P0002355,pain
+P0002356,Alzheimer
+P0002356,dementia
+P0002356,mild cognitive impairment
+P0002357,anxiety
+P0002357,depression
+P0002370,surgical simulation
+P0002372,cancer
+P0002373,anxiety
+P0002373,pain
+P0002376,dementia
+P0002376,mild cognitive impairment
+P0002377,dementia
+P0002381,anxiety
+P0002381,fear
+P0002383,pain
+P0002390,anxiety
+P0002391,stroke
+P0002406,multiple sclerosis
+P0002412,Parkinson
+P0002412,fear
+P0002417,fear
+P0002435,anxiety
+P0002435,depression
+P0002435,pain
+P0002461,anxiety
+P0002473,surgical skill
+P0002475,pain
+P0002491,pain
+P0002499,pain
+P0002501,anxiety
+P0002512,anxiety
+P0002512,pain
+P0002514,Parkinson
+P0002514,anxiety
+P0002514,depression
+P0002520,anxiety
+P0002532,anxiety
+P0002533,traumatic brain injury
+P0002540,anxiety
+P0002540,depression
+P0002544,anxiety
+P0002544,fear
+P0002546,pain
+P0002547,depression
+P0002547,stroke
+P0002548,Parkinson
+P0002551,Parkinson
+P0002560,stroke
+P0002561,cancer
+P0002561,pain
+P0002566,pain
+P0002574,dementia
+P0002592,Alzheimer
+P0002592,mild cognitive impairment
+P0002593,stroke
+P0002596,cerebral palsy
+P0002607,anxiety
+P0002607,pain
+P0002609,anxiety
+P0002609,depression
+P0002619,Parkinson
+P0002629,cancer
+P0002629,dementia
+P0002640,pain
+P0002645,anxiety
+P0002645,cancer
+P0002645,pain
+P0002648,cancer
+P0002652,Alzheimer
+P0002660,anxiety
+P0002660,cancer
+P0002660,fear
+P0002660,pain
+P0002664,pain
+P0002674,Parkinson
+P0002674,multiple sclerosis
+P0002676,pain
+P0002677,anxiety
+P0002677,cancer
+P0002677,pain
+P0002681,surgical training
+P0002697,pain
+P0002699,pain
+P0002700,anxiety
+P0002700,depression
+P0002702,Alzheimer
+P0002703,laparoscopic skill
+P0002703,surgical simulation
+P0002703,surgical training
+P0002716,Alzheimer
+P0002716,Parkinson
+P0002716,stroke
+P0002722,anxiety
+P0002722,pain
+P0002725,Parkinson
+P0002729,dementia
+P0002733,anxiety
+P0002733,pain
+P0002734,pain
+P0002737,cancer
+P0002740,fear
+P0002746,anxiety
+P0002746,pain
+P0002752,traumatic brain injury
+P0002768,anxiety
+P0002768,depression
+P0002780,pain
+P0002781,pain
+P0002786,anxiety
+P0002786,pain
+P0002788,anxiety
+P0002788,pain
+P0002802,pain
+P0002811,stroke
+P0002817,anxiety
+P0002819,cancer
+P0002836,obesity
+P0002836,pain
+P0002837,Parkinson
+P0002841,anxiety
+P0002841,cancer
+P0002841,depression
+P0002843,pain
+P0002845,anxiety
+P0002845,depression
+P0002845,pain
+P0002849,surgical training
+P0002855,anxiety
+P0002855,fear
+P0002855,pain
+P0002856,anxiety
+P0002857,Alzheimer
+P0002857,mild cognitive impairment
+P0002859,surgical training
+P0002866,anxiety
+P0002866,pain
+P0002869,anxiety
+P0002869,pain
+P0002871,anxiety
+P0002871,pain
+P0002882,anxiety
+P0002887,dementia
+P0002889,stroke
+P0002896,Alzheimer
+P0002896,anxiety
+P0002896,dementia
+P0002898,anxiety
+P0002898,pain
+P0002905,Parkinson
+P0002905,anxiety
+P0002905,depression
+P0002907,pain
+P0002916,stroke
+P0002922,pain
+P0002939,cancer
+P0002941,anxiety
+P0002958,anxiety
+P0002981,anxiety
+P0002988,anxiety
+P0003002,depression
+P0003004,surgical training
+P0003014,depression
+P0003018,Parkinson
+P0003037,surgical training
+P0003046,surgical training
+P0003050,surgical training
+P0003066,anxiety
+P0003075,traumatic brain injury
+P0003079,PTSD
+P0003079,anxiety
+P0003079,depression
+P0003097,surgical simulation
+P0003097,surgical training
+P0003105,depression
+P0003105,fear
+P0003107,anxiety
+P0003108,anxiety
+P0003114,anxiety
+P0003114,depression
+P0003114,mild cognitive impairment
+P0003114,stroke
+P0003118,fear
+P0003118,pain
+P0003119,anxiety
+P0003119,depression
+P0003119,psychosis
+P0003122,anxiety
+P0003122,depression
+P0003129,surgical training
+P0003130,anxiety
+P0003139,pain
+P0003152,surgical skill
+P0003163,Parkinson
+P0003188,Parkinson
+P0003188,stroke
+P0003204,anxiety
+P0003204,depression
+P0003204,pain
+P0003245,Parkinson
+P0003250,dementia
+P0003274,anxiety
+P0003274,depression
+P0003281,Parkinson
+P0003286,surgical simulation
+P0003291,surgical skill
+P0003326,stroke
+P0003330,surgical training
+P0003343,anxiety
+P0003363,anxiety
+P0003363,dementia
+P0003363,pain
+P0003388,anxiety
+P0003399,cancer
+P0003405,cancer
+P0003421,Alzheimer
+P0003421,mild cognitive impairment
+P0003447,anxiety
+P0003447,depression
+P0003449,Parkinson
+P0003473,cancer
+P0003483,anxiety
+P0003483,pain
+P0003485,cancer
+P0003488,PTSD
+P0003488,anxiety
+P0003488,depression
+P0003520,surgical training
+P0003521,dementia
+P0003521,mild cognitive impairment
+P0003528,anxiety
+P0003528,cancer
+P0003528,fear
+P0003528,pain
+P0003536,pain
+P0003539,dementia
+P0003539,mild cognitive impairment
+P0003545,anxiety
+P0003579,anxiety
+P0003584,Alzheimer
+P0003584,mild cognitive impairment
+P0003593,stroke
+P0003605,traumatic brain injury
+P0003628,multiple sclerosis
+P0003632,anxiety
+P0003632,fear
+P0003632,pain
+P0003647,anxiety
+P0003665,Parkinson
+P0003715,fear
+P0003719,pain
+P0003723,stroke
+P0003725,anxiety
+P0003725,pain
+P0003749,anxiety
+P0003749,fear
+P0003749,pain
+P0003769,psychosis
+P0003810,laparoscopic skill
+P0003810,surgical skill
+P0003810,surgical training
+P0003877,anxiety
+P0003892,anxiety
+P0003892,pain
+P0003941,Parkinson
+P0003947,Alzheimer
+P0003947,dementia
+P0003956,anxiety
+P0003956,depression
+P0003959,pain
+P0003992,pain
+P0004012,anxiety
+P0004012,cancer
+P0004012,depression
+P0004012,pain
+P0004015,pain
+P0004053,stroke
+P0004061,pain
+P0004072,anxiety
+P0004072,depression
+P0004073,pain
+P0004096,dementia
+P0004096,mild cognitive impairment
+P0004101,Alzheimer
+P0004101,mild cognitive impairment
+P0004105,anxiety
+P0004105,depression
+P0004120,anxiety
+P0004120,depression
+P0004151,surgical training
+P0004153,anxiety
+P0004211,cancer
+P0004211,dementia
+P0004211,depression
+P0004211,psychosis
+P0004225,pain
+P0004230,Parkinson
+P0004237,stroke
+P0004240,surgical skill
+P0004280,surgical training
+P0004285,cancer
+P0004297,anxiety
+P0004304,dementia
+P0004304,stroke
+P0004306,depression
+P0004306,stroke
+P0004313,cancer
+P0004314,stroke
+P0004320,depression
+P0004331,surgical skill
+P0004331,surgical training
+P0004335,surgical training
+P0004342,Alzheimer
+P0004342,dementia
+P0004342,mild cognitive impairment
+P0004364,depression
+P0004364,psychosis
+P0004367,anxiety
+P0004377,fear
+P0004377,pain
+P0004385,pain
+P0004387,obesity
+P0004403,dementia
+P0004403,mild cognitive impairment
+P0004411,dementia
+P0004424,multiple sclerosis
+P0004425,cancer
+P0004427,fear
+P0004434,obesity
+P0004437,Alzheimer
+P0004437,dementia
+P0004446,anxiety
+P0004446,pain
+P0004455,pain
+P0004465,anxiety
+P0004491,stroke
+P0004496,anxiety
+P0004496,cancer
+P0004496,pain
+P0004510,anxiety
+P0004510,depression
+P0004511,PTSD
+P0004513,stroke
+P0004518,pain
+P0004527,traumatic brain injury
+P0004531,surgical training
+P0004548,pain
+P0004552,surgical training
+P0004559,pain
+P0004567,obesity
+P0004571,PTSD
+P0004583,cancer
+P0004583,pain
+P0004586,stroke
+P0004589,stroke
+P0004596,Alzheimer
+P0004600,cancer
+P0004600,pain
+P0004603,Parkinson
+P0004618,anxiety
+P0004619,PTSD
+P0004619,anxiety
+P0004619,depression
+P0004619,pain
+P0004631,fear
+P0004642,stroke
+P0004654,surgical training
+P0004669,pain
+P0004673,pain
+P0004675,stroke
+P0004693,pain
+P0004697,depression
+P0004697,stroke
+P0004732,depression
+P0004732,stroke
+P0004769,pain
+P0004775,anxiety
+P0004775,depression
+P0004784,pain
+P0004786,surgical skill
+P0004786,surgical training
+P0004787,cancer
+P0004787,pain
+P0004798,pain
+P0004802,cerebral palsy
+P0004813,multiple sclerosis
+P0004824,Parkinson
+P0004824,stroke
+P0004824,traumatic brain injury
+P0004828,stroke
+P0004831,anxiety
+P0004831,pain
+P0004844,pain
+P0004849,PTSD
+P0004849,anxiety
+P0004864,Parkinson
+P0004865,anxiety
+P0004865,cancer
+P0004871,stroke
+P0004880,pain
+P0004893,pain
+P0004894,anxiety
+P0004896,Parkinson
+P0004896,dementia
+P0004901,anxiety
+P0004903,cancer
+P0004903,depression
+P0004922,mild cognitive impairment
+P0004969,fear
+P0004969,pain
+P0004972,anxiety
+P0004982,pain
+P0004983,anxiety
+P0004983,cancer
+P0004983,depression
+P0005021,cancer
+P0005061,anxiety
+P0005095,cancer
+P0005160,surgical training
+P0005182,surgical skill
+P0005182,surgical training
+P0005208,cancer
+P0005291,cancer
+P0005310,anxiety
+P0005310,fear
+P0005310,pain
+P0005315,pain
+P0005331,Parkinson
+P0005331,mild cognitive impairment
+P0005335,pain
+P0005336,cancer
+P0005336,obesity
+P0005346,surgical training
+P0005347,surgical training
+P0005377,anxiety
+P0005377,pain
+P0005377,surgical training
+P0005384,anxiety
+P0005384,depression
+P0005384,stroke
+P0005389,pain
+P0005390,cancer
+P0005394,traumatic brain injury
+P0005406,fear
+P0005415,cancer
+P0005418,pain
+P0005429,anxiety
+P0005429,fear
+P0005460,Parkinson
+P0005460,dementia
+P0005461,anxiety
+P0005461,depression
+P0005462,Alzheimer
+P0005462,dementia
+P0005463,anxiety
+P0005463,depression
+P0005464,anxiety
+P0005478,surgical training
+P0005479,anxiety
+P0005490,cancer
+P0005495,anxiety
+P0005495,cancer
+P0005495,depression
+P0005499,surgical skill
+P0005510,anxiety
+P0005510,depression
+P0005518,Parkinson
+P0005524,surgical training
+P0005528,surgical training
+P0005532,cerebral palsy
+P0005532,pain
+P0005536,multiple sclerosis
+P0005537,pain
+P0005548,surgical simulation
+P0005552,Parkinson
+P0005571,anxiety
+P0005571,pain
+P0005572,Parkinson
+P0005583,anxiety
+P0005598,pain
+P0005601,cancer
+P0005601,surgical training
+P0005605,dementia
+P0005609,anxiety
+P0005611,surgical skill
+P0005615,pain
+P0005619,anxiety
+P0005619,depression
+P0005620,depression
+P0005632,Parkinson
+P0005632,stroke
+P0005641,pain
+P0005654,cancer
+P0005657,pain
+P0005667,stroke
+P0005668,stroke
+P0005685,stroke
+P0005701,psychosis
+P0005711,anxiety
+P0005711,pain
+P0005713,anxiety
+P0005730,pain
+P0005740,cancer
+P0005747,anxiety
+P0005758,PTSD
+P0005758,anxiety
+P0005758,depression
+P0005760,multiple sclerosis
+P0005769,Parkinson
+P0005777,anxiety
+P0005777,pain
+P0005809,obesity
+P0005816,laparoscopic skill
+P0005819,anxiety
+P0005819,fear
+P0005819,pain
+P0005825,cancer
+P0005839,cancer
+P0005851,Parkinson
+P0005854,stroke
+P0005857,cancer
+P0005867,surgical skill
+P0005867,surgical training
+P0005874,pain
+P0005880,anxiety
+P0005901,multiple sclerosis
+P0005935,pain
+P0005946,anxiety
+P0005946,pain
+P0005950,cancer
+P0005950,pain
+P0005952,stroke
+P0005974,multiple sclerosis
+P0006015,stroke
+P0006016,depression
+P0006061,dementia
+P0006061,mild cognitive impairment
+P0006066,pain
+P0006067,anxiety
+P0006100,Alzheimer
+P0006100,anxiety
+P0006111,surgical simulation
+P0006111,surgical training
+P0006142,pain
+P0006154,Parkinson
+P0006154,anxiety
+P0006154,mild cognitive impairment
+P0006161,Alzheimer
+P0006161,dementia
+P0006167,stroke
+P0006175,surgical training
+P0006181,surgical training
+P0006192,cancer
+P0006192,fear
+P0006198,PTSD
+P0006207,pain
+P0006265,stroke
+P0006274,pain
+P0006276,anxiety
+P0006276,pain
+P0006295,PTSD
+P0006308,surgical training
+P0006336,anxiety
+P0006336,depression
+P0006341,surgical skill
+P0006341,surgical training
+P0006343,surgical simulation
+P0006343,surgical skill
+P0006357,stroke
+P0006380,stroke
+P0006392,surgical training
+P0006397,anxiety
+P0006397,fear
+P0006399,pain
+P0006416,Alzheimer
+P0006416,dementia
+P0006416,mild cognitive impairment
+P0006417,Alzheimer
+P0006432,cancer
+P0006432,pain
+P0006440,Parkinson
+P0006440,anxiety
+P0006449,surgical training
+P0006453,pain
+P0006455,stroke
+P0006466,Parkinson
+P0006468,stroke
+P0006470,pain
+P0006484,depression
+P0006487,pain
+P0006495,stroke
+P0006517,cancer
+P0006534,Parkinson
+P0006539,PTSD
+P0006539,anxiety
+P0006539,depression
+P0006541,traumatic brain injury
+P0006573,anxiety
+P0006573,pain
+P0006663,anxiety
+P0006663,depression
+P0006720,anxiety
+P0006739,anxiety
+P0006762,anxiety
+P0006762,pain
+P0006782,surgical training
+P0006795,Alzheimer
+P0006812,PTSD
+P0006812,anxiety
+P0006818,psychosis
+P0006836,anxiety
+P0006853,Parkinson
+P0006862,pain
+P0006868,surgical simulation
+P0006868,surgical skill
+P0006869,anxiety
+P0006880,dementia
+P0006880,mild cognitive impairment
+P0006881,stroke
+P0006903,anxiety
+P0006920,depression
+P0006920,pain
+P0006923,anxiety
+P0006923,pain
+P0006932,cancer
+P0006942,anxiety
+P0006942,dementia
+P0006948,dementia
+P0006952,anxiety
+P0006953,dementia
+P0006954,stroke
+P0006984,anxiety
+P0006984,fear
+P0006984,pain
+P0007005,depression
+P0007009,pain
+P0007019,mild cognitive impairment
+P0007026,anxiety
+P0007026,depression
+P0007039,anxiety
+P0007039,pain
+P0007043,stroke
+P0007046,depression
+P0007055,anxiety
+P0007055,cancer
+P0007055,depression
+P0007055,pain
+P0007060,fear
+P0007082,pain
+P0007096,anxiety
+P0007096,depression
+P0007110,fear
+P0007112,anxiety
+P0007112,depression
+P0007114,surgical training
+P0007120,anxiety
+P0007123,pain
+P0007131,Parkinson
+P0007134,Parkinson
+P0007134,depression
+P0007134,obesity
+P0007134,pain
+P0007159,multiple sclerosis
+P0007169,dementia
+P0007188,PTSD
+P0007188,anxiety
+P0007193,mild cognitive impairment
+P0007193,surgical skill
+P0007193,surgical training
+P0007197,PTSD
+P0007197,anxiety
+P0007197,depression
+P0007197,pain
+P0007197,psychosis
+P0007198,PTSD
+P0007198,anxiety
+P0007198,depression
+P0007198,pain
+P0007216,depression
+P0007218,surgical training
+P0007226,depression
+P0007241,depression
+P0007264,traumatic brain injury
+P0007271,surgical training
+P0007277,Parkinson
+P0007278,anxiety
+P0007278,pain
+P0007280,Alzheimer
+P0007280,anxiety
+P0007280,dementia
+P0007280,depression
+P0007289,Parkinson
+P0007299,multiple sclerosis
+P0007309,anxiety
+P0007309,pain
+P0007317,Parkinson
+P0007317,mild cognitive impairment
+P0007317,stroke
+P0007324,dementia
+P0007341,cancer
+P0007342,stroke
+P0007350,anxiety
+P0007350,cerebral palsy
+P0007350,pain
+P0007357,depression
+P0007358,anxiety
+P0007358,depression
+P0007379,Alzheimer
+P0007379,dementia
+P0007379,mild cognitive impairment
+P0007384,anxiety
+P0007384,cancer
+P0007384,depression
+P0007384,pain
+P0007386,pain
+P0007387,anxiety
+P0007389,dementia
+P0007392,mild cognitive impairment
+P0007397,stroke
+P0007400,anxiety
+P0007406,stroke
+P0007406,traumatic brain injury
+P0007420,anxiety
+P0007434,anxiety
+P0007434,pain
+P0007445,Parkinson
+P0007456,depression
+P0007456,mild cognitive impairment
+P0007462,multiple sclerosis
+P0007477,Parkinson
+P0007482,anxiety
+P0007482,cancer
+P0007482,depression
+P0007484,stroke
+P0007487,traumatic brain injury
+P0007489,surgical training
+P0007490,Alzheimer
+P0007490,dementia
+P0007495,anxiety
+P0007532,mild cognitive impairment
+P0007544,anxiety
+P0007544,cancer
+P0007544,depression
+P0007561,dementia
+P0007567,dementia
+P0007575,surgical training
+P0007589,anxiety
+P0007589,fear
+P0007591,anxiety
+P0007592,stroke
+P0007594,Parkinson
+P0007594,dementia
+P0007596,pain
+P0007608,depression
+P0007608,stroke
+P0007628,anxiety
+P0007636,psychosis
+P0007652,anxiety
+P0007652,pain
+P0007658,pain
+P0007659,cancer
+P0007659,pain
+P0007661,Parkinson
+P0007661,multiple sclerosis
+P0007661,stroke
+P0007663,stroke
+P0007667,cancer
+P0007674,Parkinson
+P0007697,anxiety
+P0007697,depression
+P0007715,surgical simulation
+P0007715,surgical skill
+P0007715,surgical training
+P0007732,traumatic brain injury
+P0007739,cancer
+P0007748,stroke
+P0007758,pain
+P0007776,pain
+P0007776,stroke
+P0007778,stroke
+P0007793,cancer
+P0007811,anxiety
+P0007813,Parkinson
+P0007813,multiple sclerosis
+P0007813,stroke
+P0007846,dementia
+P0007846,mild cognitive impairment
+P0007868,Alzheimer
+P0007868,dementia
+P0007869,Alzheimer
+P0007869,dementia
+P0007873,anxiety
+P0007885,pain
+P0007893,mild cognitive impairment
+P0007897,cancer
+P0007897,pain
+P0007912,cerebral palsy
+P0007919,surgical skill
+P0007930,cancer
+P0007945,pain
+P0007946,obesity
+P0007948,cerebral palsy
+P0007985,depression
+P0007990,PTSD
+P0007990,anxiety
+P0007990,depression
+P0007990,psychosis
+P0007996,anxiety
+P0007996,pain
+P0008001,anxiety
+P0008006,obesity
+P0008011,anxiety
+P0008011,fear
+P0008017,anxiety
+P0008022,Parkinson
+P0008028,dementia
+P0008033,stroke
+P0008041,anxiety
+P0008041,cancer
+P0008041,pain
+P0008043,anxiety
+P0008045,dementia
+P0008050,pain
+P0008054,depression
+P0008056,dementia
+P0008061,pain
+P0008063,anxiety
+P0008064,anxiety
+P0008065,mild cognitive impairment
+P0008068,anxiety
+P0008068,depression
+P0008083,traumatic brain injury
+P0008087,depression
+P0008089,Parkinson
+P0008095,Parkinson
+P0008095,mild cognitive impairment
+P0008102,anxiety
+P0008102,depression
+P0008122,PTSD
+P0008122,Parkinson
+P0008122,dementia
+P0008122,depression
+P0008122,pain
+P0008134,fear
+P0008136,anxiety
+P0008151,cancer
+P0008158,depression
+P0008164,psychosis
+P0008172,PTSD
+P0008172,traumatic brain injury
+P0008194,Parkinson
+P0008197,depression
+P0008200,Parkinson
+P0008201,surgical skill
+P0008203,anxiety
+P0008206,cancer
+P0008206,surgical skill
+P0008206,surgical training
+P0008212,fear
+P0008212,pain
+P0008218,anxiety
+P0008223,anxiety
+P0008223,fear
+P0008244,anxiety
+P0008244,pain
+P0008257,depression
+P0008257,multiple sclerosis
+P0008276,Alzheimer
+P0008276,anxiety
+P0008286,stroke
+P0008289,stroke
+P0008300,stroke
+P0008306,Parkinson
+P0008306,stroke
+P0008307,anxiety
+P0008307,pain
+P0008310,fear
+P0008313,anxiety
+P0008323,anxiety
+P0008326,dementia
+P0008330,anxiety
+P0008330,fear
+P0008333,pain
+P0008335,PTSD
+P0008335,anxiety
+P0008346,Parkinson
+P0008346,dementia
+P0008346,mild cognitive impairment
+P0008353,pain
+P0008355,pain
+P0008358,anxiety
+P0008359,anxiety
+P0008359,depression
+P0008365,anxiety
+P0008365,dementia
+P0008365,depression
+P0008378,cancer
+P0008379,anxiety
+P0008383,Parkinson
+P0008383,multiple sclerosis
+P0008383,stroke
+P0008386,pain
+P0008393,pain
+P0008405,anxiety
+P0008405,cancer
+P0008405,depression
+P0008405,pain
+P0008407,stroke
+P0008408,cancer
+P0008422,pain
+P0008437,surgical training
+P0008441,stroke
+P0008442,cerebral palsy
+P0008443,anxiety
+P0008443,depression
+P0008453,anxiety
+P0008453,depression
+P0008458,surgical training
+P0008465,pain
+P0008466,cerebral palsy
+P0008473,fear
+P0008473,pain
+P0008474,anxiety
+P0008474,pain
+P0008482,anxiety
+P0008490,Alzheimer
+P0008490,dementia
+P0008499,anxiety
+P0008499,depression
+P0008509,Alzheimer
+P0008509,Parkinson
+P0008519,fear
+P0008536,anxiety
+P0008558,traumatic brain injury
+P0008564,cerebral palsy
+P0008565,pain
+P0008567,pain
+P0008568,pain
+P0008591,anxiety
+P0008598,cancer
+P0008600,anxiety
+P0008600,cancer
+P0008602,dementia
+P0008602,mild cognitive impairment
+P0008624,anxiety
+P0008633,Parkinson
+P0008644,laparoscopic skill
+P0008648,Alzheimer
+P0008648,mild cognitive impairment
+P0008649,Parkinson
+P0008649,anxiety
+P0008655,anxiety
+P0008656,dementia
+P0008657,depression
+P0008657,stroke
+P0008658,anxiety
+P0008658,pain
+P0008659,pain
+P0008664,Parkinson
+P0008673,surgical skill
+P0008674,cancer
+P0008680,pain
+P0008709,Parkinson
+P0008718,cancer
+P0008736,dementia
+P0008740,anxiety
+P0008740,pain
+P0008744,anxiety
+P0008744,pain
+P0008745,Parkinson
+P0008745,multiple sclerosis
+P0008745,stroke
+P0008751,psychosis
+P0008767,anxiety
+P0008767,fear
+P0008773,Parkinson
+P0008773,depression
+P0008777,obesity
+P0008781,depression
+P0008781,pain
+P0008786,psychosis
+P0008794,stroke
+P0008798,anxiety
+P0008799,fear
+P0008799,pain
+P0008808,pain
+P0008829,surgical simulation
+P0008840,anxiety
+P0008840,fear
+P0008840,pain
+P0008854,cancer
+P0008854,depression
+P0008854,pain
+P0008861,pain
+P0008868,surgical skill
+P0008878,anxiety
+P0008921,Parkinson
+P0008939,depression
+P0008939,fear
+P0008943,anxiety
+P0008943,pain
+P0008948,cancer
+P0008965,depression
+P0008984,pain
+P0008997,fear
+P0009026,Parkinson
+P0009036,cancer
+P0009036,pain
+P0009051,anxiety
+P0009051,fear
+P0009055,stroke
+P0009056,surgical training
+P0009074,anxiety
+P0009074,pain
+P0009080,Parkinson
+P0009080,anxiety
+P0009088,dementia
+P0009094,Parkinson
+P0009097,surgical skill
+P0009097,surgical training
+P0009103,surgical training
+P0009113,surgical simulation
+P0009115,Parkinson
+P0009141,surgical training
+P0009142,fear
+P0009158,anxiety
+P0009160,pain
+P0009162,Parkinson
+P0009170,stroke
+P0009188,pain
+P0009220,fear
+P0009220,pain
+P0009231,stroke
+P0009232,Parkinson
+P0009252,anxiety
+P0009252,pain
+P0009260,anxiety
+P0009263,PTSD
+P0009263,anxiety
+P0009263,depression
+P0009263,pain
+P0009273,PTSD
+P0009273,depression
+P0009281,surgical training
+P0009299,surgical training
+P0009310,anxiety
+P0009310,depression
+P0009328,Parkinson
+P0009330,pain
+P0009336,dementia
+P0009344,anxiety
+P0009344,pain
+P0009353,anxiety
+P0009353,depression
+P0009356,surgical training
+P0009358,pain
+P0009390,Parkinson
+P0009391,cancer
+P0009398,obesity
+P0009413,dementia
+P0009413,traumatic brain injury
+P0009425,traumatic brain injury
+P0009440,pain
+P0009452,anxiety
+P0009453,pain
+P0009456,PTSD
+P0009456,anxiety
+P0009456,depression
+P0009456,fear
+P0009457,stroke
+P0009458,depression
+P0009460,anxiety
+P0009460,fear
+P0009462,anxiety
+P0009462,pain
+P0009463,PTSD
+P0009465,anxiety
+P0009465,cancer
+P0009474,dementia
+P0009486,anxiety
+P0009489,pain
+P0009490,anxiety
+P0009490,fear
+P0009490,pain
+P0009500,anxiety
+P0009502,Parkinson
+P0009519,anxiety
+P0009520,fear
+P0009533,pain
+P0009539,Alzheimer
+P0009543,pain
+P0009557,anxiety
+P0009561,dementia
+P0009561,depression
+P0009561,psychosis
+P0009567,surgical training
+P0009568,stroke
+P0009570,fear
+P0009575,anxiety
+P0009583,PTSD
+P0009588,Parkinson
+P0009591,Parkinson
+P0009592,Parkinson
+P0009599,stroke
+P0009600,pain
+P0009601,pain
+P0009602,pain
+P0009602,stroke
+P0009631,pain
+P0009638,stroke
+P0009645,pain
+P0009653,pain
+P0009680,Alzheimer
+P0009680,Parkinson
+P0009680,dementia
+P0009680,multiple sclerosis
+P0009681,Parkinson
+P0009686,surgical training
+P0009687,fear
+P0009687,pain
+P0009693,anxiety
+P0009693,fear
+P0009693,pain
+P0009694,anxiety
+P0009694,cancer
+P0009694,depression
+P0009694,fear
+P0009694,pain
+P0009695,Parkinson
+P0009712,Parkinson
+P0009751,Parkinson
+P0009753,depression
+P0009753,pain
+P0009757,anxiety
+P0009757,fear
+P0009757,pain
+P0009762,dementia
+P0009769,cancer
+P0009769,surgical skill
+P0009769,surgical training
+P0009773,surgical simulation
+P0009777,anxiety
+P0009778,depression
+P0009797,PTSD
+P0009797,pain
+P0009798,depression
+P0009809,anxiety
+P0009809,depression
+P0009825,anxiety
+P0009827,pain
+P0009829,anxiety
+P0009836,anxiety
+P0009836,depression
+P0009838,stroke
+P0009855,anxiety
+P0009855,pain
+P0009857,stroke
+P0009859,pain
+P0009862,stroke
+P0009875,anxiety
+P0009875,pain
+P0009879,surgical skill
+P0009882,psychosis
+P0009887,depression
+P0009890,anxiety
+P0009890,fear
+P0009904,anxiety
+P0009904,pain
+P0009907,anxiety
+P0009907,depression
+P0009908,anxiety
+P0009920,anxiety
+P0009920,depression
+P0009921,Alzheimer
+P0009924,anxiety
+P0009924,depression
+P0009924,pain
+P0009928,surgical skill
+P0009928,surgical training
+P0009940,anxiety
+P0009951,PTSD
+P0009951,anxiety
+P0009951,fear
+P0009953,Alzheimer
+P0009954,pain
+P0009955,anxiety
+P0009955,depression
+P0009962,Parkinson
+P0009964,pain
+P0009987,Alzheimer
+P0009996,pain
+P0010028,fear
+P0010043,traumatic brain injury
+P0010057,Parkinson
+P0010065,anxiety
+P0010065,depression
+P0010067,cancer
+P0010075,Parkinson
+P0010075,stroke
+P0010078,Alzheimer
+P0010078,dementia
+P0010078,mild cognitive impairment
+P0010087,surgical skill
+P0010088,stroke
+P0010093,anxiety
+P0010093,cancer
+P0010093,pain
+P0010103,surgical training
+P0010112,Parkinson
+P0010117,anxiety
+P0010119,stroke
+P0010132,anxiety
+P0010132,fear
+P0010145,fear
+P0010157,anxiety
+P0010157,depression
+P0010159,anxiety
+P0010159,pain
+P0010160,pain
+P0010167,obesity
+P0010191,dementia
+P0010191,mild cognitive impairment
+P0010222,anxiety
+P0010234,pain
+P0010236,anxiety
+P0010250,anxiety
+P0010253,stroke
+P0010256,anxiety
+P0010256,pain
+P0010258,cancer
+P0010261,cancer
+P0010270,cancer
+P0010270,surgical skill
+P0010270,surgical training
+P0010282,pain
+P0010292,depression
+P0010316,anxiety
+P0010316,depression
+P0010341,Parkinson
+P0010341,pain
+P0010343,Parkinson
+P0010355,stroke
+P0010358,depression
+P0010371,anxiety
+P0010371,fear
+P0010375,anxiety
+P0010402,Alzheimer
+P0010433,stroke
+P0010453,Parkinson
+P0010453,fear
+P0010465,anxiety
+P0010465,pain
+P0010467,obesity
+P0010474,pain
+P0010476,depression
+P0010509,pain
+P0010534,anxiety
+P0010547,anxiety
+P0010557,surgical skill
+P0010562,Alzheimer
+P0010567,Alzheimer
+P0010567,dementia
+P0010567,mild cognitive impairment
+P0010571,stroke
+P0010575,obesity
+P0010580,Alzheimer
+P0010589,dementia
+P0010599,surgical simulation
+P0010604,Alzheimer
+P0010604,dementia
+P0010619,cancer
+P0010649,Parkinson
+P0010653,cancer
+P0010671,dementia
+P0010671,mild cognitive impairment
+P0010676,pain
+P0010686,anxiety
+P0010691,anxiety
+P0010700,surgical skill
+P0010700,surgical training
+P0010701,anxiety
+P0010703,Alzheimer
+P0010703,dementia
+P0010703,mild cognitive impairment
+P0010718,anxiety
+P0010718,cancer
+P0010718,depression
+P0010732,pain
+P0010761,pain
+P0010767,mild cognitive impairment
+P0010767,stroke
+P0010781,stroke
+P0010794,pain
+P0010809,anxiety
+P0010809,fear
+P0010864,anxiety
+P0010871,anxiety
+P0010875,depression
+P0010944,stroke
+P0010998,surgical training
+P0011003,multiple sclerosis
+P0011012,stroke
+P0011029,surgical simulation
+P0011043,multiple sclerosis
+P0011045,anxiety
+P0011047,dementia
+P0011049,surgical simulation
+P0011054,pain
+P0011062,PTSD
+P0011062,anxiety
+P0011067,stroke
+P0011072,surgical skill
+P0011074,surgical training
+P0011083,Parkinson
+P0011086,anxiety
+P0011097,Alzheimer
+P0011097,dementia
+P0011106,depression
+P0011119,surgical skill
+P0011119,surgical training
+P0011124,surgical skill
+P0011177,surgical simulation
+P0011181,surgical training
+P0011185,anxiety
+P0011186,pain
+P0011189,pain
+P0011202,Parkinson
+P0011208,stroke
+P0011231,pain
+P0011234,PTSD
+P0011235,surgical training
+P0011243,Parkinson
+P0011257,anxiety
+P0011257,stroke
+P0011267,surgical skill
+P0011267,surgical training
+P0011288,surgical training
+P0011294,pain
+P0011295,Parkinson
+P0011299,depression
+P0011299,pain
+P0011304,depression
+P0011304,stroke
+P0011325,anxiety
+P0011337,pain
+P0011340,anxiety
+P0011340,fear
+P0011348,anxiety
+P0011354,dementia
+P0011355,anxiety
+P0011355,pain
+P0011358,Parkinson
+P0011359,stroke
+P0011368,anxiety
+P0011368,depression
+P0011371,pain
+P0011378,surgical simulation
+P0011398,dementia
+P0011400,anxiety
+P0011401,pain
+P0011407,dementia
+P0011416,cancer
+P0011422,pain
+P0011435,Parkinson
+P0011448,anxiety
+P0011448,pain
+P0011451,Parkinson
+P0011456,surgical training
+P0011457,anxiety
+P0011457,cancer
+P0011459,surgical training
+P0011464,pain
+P0011480,stroke
+P0011481,surgical skill
+P0011496,anxiety
+P0011498,Alzheimer
+P0011498,dementia
+P0011512,PTSD
+P0011512,anxiety
+P0011512,depression
+P0011516,cancer
+P0011516,pain
+P0011521,surgical training
+P0011524,surgical training
+P0011528,pain
+P0011528,stroke
+P0011537,surgical training
+P0011543,pain
+P0011543,surgical training
+P0011552,pain
+P0011568,anxiety
+P0011568,pain
+P0011569,cancer
+P0011578,stroke
+P0011582,fear
+P0011593,pain
+P0011594,Parkinson
+P0011595,stroke
+P0011604,obesity
+P0011607,cancer
+P0011615,cancer
+P0011615,pain
+P0011629,Parkinson
+P0011631,Parkinson
+P0011631,multiple sclerosis
+P0011631,pain
+P0011631,stroke
+P0011637,pain
+P0011637,surgical simulation
+P0011646,depression
+P0011647,anxiety
+P0011647,pain
+P0011649,stroke
+P0011652,anxiety
+P0011652,depression
+P0011656,cancer
+P0011665,PTSD
+P0011666,surgical skill
+P0011680,cancer
+P0011686,anxiety
+P0011686,pain
+P0011688,depression
+P0011691,stroke
+P0011694,surgical simulation
+P0011694,surgical training
+P0011698,cancer
+P0011699,stroke
+P0011700,anxiety
+P0011704,pain
+P0011706,surgical training
+P0011708,surgical training
+P0011712,fear
+P0011727,anxiety
+P0011727,fear
+P0011729,anxiety
+P0011750,cancer
+P0011754,pain
+P0011774,pain
+P0011775,surgical training
+P0011778,anxiety
+P0011778,depression
+P0011779,surgical simulation
+P0011782,Alzheimer
+P0011787,pain
+P0011793,anxiety
+P0011799,surgical simulation
+P0011805,anxiety
+P0011805,pain
+P0011818,Alzheimer
+P0011818,mild cognitive impairment
+P0011819,Alzheimer
+P0011819,dementia
+P0011820,stroke
+P0011839,pain
+P0011842,fear
+P0011846,anxiety
+P0011846,depression
+P0011859,pain
+P0011866,stroke
+P0011867,surgical training
+P0011886,anxiety
+P0011886,depression
+P0011887,anxiety
+P0011887,pain
+P0011888,anxiety
+P0011888,depression
+P0011892,Alzheimer
+P0011892,dementia
+P0011893,surgical simulation
+P0011893,surgical skill
+P0011910,Parkinson
+P0011913,pain
+P0011917,cancer
+P0011918,stroke
+P0011925,dementia
+P0011935,anxiety
+P0011935,depression
+P0011944,anxiety
+P0011944,depression
+P0011950,surgical training
+P0011951,pain
+P0011962,stroke
+P0011963,Parkinson
+P0011964,Parkinson
+P0011965,Parkinson
+P0011970,anxiety
+P0011970,fear
+P0011971,anxiety
+P0011971,depression
+P0011971,pain
+P0011972,anxiety
+P0011972,pain
+P0011973,anxiety
+P0011973,pain
+P0011974,depression
+P0011976,dementia
+P0011976,mild cognitive impairment
+P0011977,fear
+P0011977,pain
+P0011984,anxiety
+P0011991,cancer
+P0011992,anxiety
+P0011992,psychosis
+P0012000,pain
+P0012002,anxiety
+P0012012,pain
+P0012015,Parkinson
+P0012019,cancer
+P0012021,Parkinson
+P0012021,cerebral palsy
+P0012021,stroke
+P0012030,pain
+P0012033,PTSD
+P0012033,anxiety
+P0012033,fear
+P0012035,anxiety
+P0012035,depression
+P0012035,pain
+P0012037,surgical skill
+P0012039,pain
+P0012041,anxiety
+P0012041,depression
+P0012041,pain
+P0012044,pain
+P0012046,anxiety
+P0012046,fear
+P0012052,pain
+P0012054,anxiety
+P0012058,surgical training
+P0012067,cancer
+P0012075,pain
+P0012083,surgical training
+P0012084,Parkinson
+P0012089,surgical simulation
+P0012094,pain
+P0012108,anxiety
+P0012108,pain
+P0012109,Alzheimer
+P0012111,anxiety
+P0012120,surgical training
+P0012125,pain
+P0012132,Parkinson
+P0012134,dementia
+P0012139,depression
+P0012141,dementia
+P0012149,fear
+P0012152,depression
+P0012158,anxiety
+P0012158,dementia
+P0012158,mild cognitive impairment
+P0012166,stroke
+P0012167,Alzheimer
+P0012171,dementia
+P0012171,mild cognitive impairment
+P0012175,Alzheimer
+P0012175,Parkinson
+P0012189,pain
+P0012193,anxiety
+P0012193,depression
+P0012197,anxiety
+P0012198,Parkinson
+P0012207,PTSD
+P0012207,anxiety
+P0012207,depression
+P0012214,anxiety
+P0012214,pain
+P0012226,anxiety
+P0012232,Parkinson
+P0012232,stroke
+P0012235,pain
+P0012238,cancer
+P0012238,pain
+P0012241,anxiety
+P0012241,depression
+P0012244,obesity
+P0012247,anxiety
+P0012247,fear
+P0012249,Parkinson
+P0012257,anxiety
+P0012257,depression
+P0012258,anxiety
+P0012260,pain
+P0012266,surgical training
+P0012271,anxiety
+P0012271,fear
+P0012278,anxiety
+P0012278,pain
+P0012280,anxiety
+P0012281,Parkinson
+P0012288,anxiety
+P0012288,cancer
+P0012288,pain
+P0012296,anxiety
+P0012300,fear
+P0012304,pain
+P0012309,pain
+P0012327,stroke
+P0012328,anxiety
+P0012333,PTSD
+P0012333,anxiety
+P0012336,pain
+P0012337,anxiety
+P0012339,anxiety
+P0012341,pain
+P0012345,obesity
+P0012348,anxiety
+P0012348,fear
+P0012348,pain
+P0012349,pain
+P0012352,pain
+P0012362,surgical training
+P0012367,anxiety
+P0012367,depression
+P0012367,pain
+P0012369,surgical simulation
+P0012370,Parkinson
+P0012370,multiple sclerosis
+P0012370,stroke
+P0012374,traumatic brain injury
+P0012384,multiple sclerosis
+P0012397,fear
+P0012402,mild cognitive impairment
+P0012408,fear
+P0012411,surgical training
+P0012417,anxiety
+P0012418,Alzheimer
+P0012418,PTSD
+P0012418,Parkinson
+P0012418,anxiety
+P0012418,cancer
+P0012418,depression
+P0012418,pain
+P0012422,anxiety
+P0012422,depression
+P0012422,pain
+P0012422,psychosis
+P0012428,fear
+P0012429,cancer
+P0012429,dementia
+P0012430,anxiety
+P0012431,anxiety
+P0012435,dementia
+P0012437,Parkinson
+P0012439,anxiety
+P0012441,anxiety
+P0012441,pain
+P0012445,anxiety
+P0012446,dementia
+P0012450,cancer
+P0012450,pain
+P0012459,anxiety
+P0012463,surgical training
+P0012468,fear
+P0012474,anxiety
+P0012474,depression
+P0012476,Parkinson
+P0012479,anxiety
+P0012480,PTSD
+P0012480,depression
+P0012481,fear
+P0012485,stroke
+P0012490,PTSD
+P0012494,pain
+P0012503,anxiety
+P0012503,fear
+P0012512,anxiety
+P0012521,dementia
+P0012525,anxiety
+P0012525,pain
+P0012527,anxiety
+P0012527,fear
+P0012527,pain
+P0012539,surgical simulation
+P0012539,surgical training
+P0012544,cancer
+P0012550,surgical skill
+P0012553,pain
+P0012557,anxiety
+P0012557,cancer
+P0012557,depression
+P0012557,pain
+P0012560,multiple sclerosis
+P0012561,cancer
+P0012576,anxiety
+P0012576,dementia
+P0012576,depression
+P0012576,mild cognitive impairment
+P0012577,stroke
+P0012578,stroke
+P0012579,anxiety
+P0012579,pain
+P0012581,anxiety
+P0012586,fear
+P0012587,anxiety
+P0012587,pain
+P0012588,pain
+P0012591,dementia
+P0012592,stroke
+P0012594,stroke
+P0012597,dementia
+P0012597,mild cognitive impairment
+P0012599,Alzheimer
+P0012599,dementia
+P0012604,dementia
+P0012608,anxiety
+P0012610,anxiety
+P0012610,depression
+P0012615,anxiety
+P0012615,fear
+P0012615,pain
+P0012620,pain
+P0012622,pain
+P0012626,dementia
+P0012627,surgical training
+P0012629,anxiety
+P0012629,pain
+P0012630,Alzheimer
+P0012630,dementia
+P0012633,surgical training
+P0012634,anxiety
+P0012634,depression
+P0012634,pain
+P0012635,pain
+P0012640,cancer
+P0012642,Alzheimer
+P0012642,dementia
+P0012642,depression
+P0012653,pain
+P0012654,psychosis
+P0012655,fear
+P0012661,anxiety
+P0012661,depression
+P0012661,multiple sclerosis
+P0012667,surgical training
+P0012672,anxiety
+P0012681,obesity
+P0012689,pain
+P0012692,depression
+P0012701,anxiety
+P0012701,depression
+P0012703,surgical simulation
+P0012706,Parkinson
+P0012711,cancer
+P0012720,pain
+P0012724,cancer
+P0012724,pain
+P0012734,cancer
+P0012738,pain
+P0012744,anxiety
+P0012748,PTSD
+P0012748,anxiety
+P0012748,depression
+P0012750,cerebral palsy
+P0012768,surgical skill
+P0012769,pain
+P0012770,anxiety
+P0012779,Parkinson
+P0012779,fear
+P0012780,pain
+P0012794,pain
+P0012796,anxiety
+P0012797,anxiety
+P0012801,pain
+P0012815,anxiety
+P0012815,depression
+P0012821,cancer
+P0012825,anxiety
+P0012843,anxiety
+P0012843,depression
+P0012845,anxiety
+P0012845,depression
+P0012849,cancer
+P0012854,Alzheimer
+P0012854,PTSD
+P0012854,stroke
+P0012857,anxiety
+P0012857,fear
+P0012861,anxiety
+P0012861,depression
+P0012869,stroke
+P0012870,anxiety
+P0012870,depression
+P0012872,mild cognitive impairment
+P0012879,anxiety
+P0012879,depression
+P0012880,pain
+P0012881,stroke
+P0012883,mild cognitive impairment
+P0012884,anxiety
+P0012884,pain
+P0012887,anxiety
+P0012887,cancer
+P0012890,anxiety
+P0012896,pain
+P0012897,anxiety
+P0012906,surgical skill
+P0012908,stroke
+P0012910,psychosis
+P0012913,stroke
+P0012915,stroke
+P0012919,cancer
+P0012921,pain
+P0012925,pain
+P0012927,stroke
+P0012936,pain
+P0012938,pain
+P0012939,anxiety
+P0012939,pain
+P0012940,surgical training
+P0012943,surgical training
+P0012945,anxiety
+P0012945,surgical simulation
+P0012952,Parkinson
+P0012955,cancer
+P0012958,cancer
+P0012967,anxiety
+P0012969,surgical simulation
+P0012971,surgical training
+P0012973,anxiety
+P0012973,depression
+P0012976,anxiety
+P0012976,pain
+P0012979,Parkinson
+P0012984,anxiety
+P0012984,obesity
+P0012990,anxiety
+P0013008,pain
+P0013012,cancer
+P0013013,obesity
+P0013019,Parkinson
+P0013025,surgical training
+P0013032,surgical training
+P0013035,anxiety
+P0013036,depression
+P0013042,dementia
+P0013043,PTSD
+P0013043,anxiety
+P0013043,psychosis
+P0013053,dementia
+P0013053,mild cognitive impairment
+P0013054,dementia
+P0013054,mild cognitive impairment
+P0013056,cancer
+P0013071,anxiety
+P0013073,surgical training
+P0013077,anxiety
+P0013077,pain
+P0013077,psychosis
+P0013078,multiple sclerosis
+P0013088,Parkinson
+P0013093,dementia
+P0013097,pain
+P0013101,surgical skill
+P0013101,surgical training
+P0013109,anxiety
+P0013109,fear
+P0013115,anxiety
+P0013116,pain
+P0013126,surgical training
+P0013131,cerebral palsy
+P0013131,multiple sclerosis
+P0013131,stroke
+P0013134,stroke
+P0013138,PTSD
+P0013145,fear
+P0013146,stroke
+P0013152,pain
+P0013153,stroke
+P0013161,stroke
+P0013166,psychosis
+P0013176,anxiety
+P0013176,pain
+P0013177,pain
+P0013181,stroke
+P0013186,Alzheimer
+P0013186,anxiety
+P0013186,cancer
+P0013186,dementia
+P0013186,depression
+P0013186,pain
+P0013187,pain
+P0013188,anxiety
+P0013188,pain
+P0013190,stroke
+P0013194,dementia
+P0013198,Parkinson
+P0013198,mild cognitive impairment
+P0013206,mild cognitive impairment
+P0013210,anxiety
+P0013218,cerebral palsy
+P0013229,cancer
+P0013232,stroke
+P0013233,surgical training
+P0013235,anxiety
+P0013236,anxiety
+P0013249,surgical skill
+P0013253,pain
+P0013260,psychosis
+P0013261,fear
+P0013261,pain
+P0013263,Alzheimer
+P0013263,anxiety
+P0013263,dementia
+P0013264,Parkinson
+P0013268,anxiety
+P0013268,mild cognitive impairment
+P0013268,psychosis
+P0013270,cancer
+P0013272,dementia
+P0013277,stroke
+P0013280,anxiety
+P0013286,anxiety
+P0013286,cancer
+P0013289,stroke
+P0013290,pain
+P0013300,surgical simulation
+P0013300,surgical training
+P0013301,surgical skill
+P0013309,anxiety
+P0013309,cancer
+P0013309,pain
+P0013320,anxiety
+P0013327,Alzheimer
+P0013327,mild cognitive impairment
+P0013330,Parkinson
+P0013332,dementia
+P0013335,stroke
+P0013337,pain
+P0013348,obesity
+P0013362,anxiety
+P0013362,pain
+P0013364,pain
+P0013380,PTSD
+P0013382,fear
+P0013391,anxiety
+P0013397,Parkinson
+P0013403,depression
+P0013405,Parkinson
+P0013406,anxiety
+P0013410,stroke
+P0013413,anxiety
+P0013425,anxiety
+P0013429,stroke
+P0013433,pain
+P0013437,pain
+P0013440,Parkinson
+P0013440,anxiety
+P0013440,multiple sclerosis
+P0013440,stroke
+P0013441,stroke
+P0013445,stroke
+P0013446,surgical training
+P0013449,pain
+P0013450,pain
+P0013460,anxiety
+P0013460,pain
+P0013465,stroke
+P0013468,surgical skill
+P0013471,Parkinson
+P0013473,cancer
+P0013475,anxiety
+P0013475,depression
+P0013478,anxiety
+P0013478,dementia
+P0013480,Parkinson
+P0013483,stroke
+P0013484,anxiety
+P0013486,pain
+P0013491,Parkinson
+P0013491,pain
+P0013491,stroke
+P0013497,Parkinson
+P0013506,pain
+P0013518,pain
+P0013519,anxiety
+P0013519,depression
+P0013520,Parkinson
+P0013520,mild cognitive impairment
+P0013527,cancer
+P0013527,pain
+P0013529,pain
+P0013531,dementia
+P0013531,depression
+P0013535,Parkinson
+P0013536,dementia
+P0013536,mild cognitive impairment
+P0013539,anxiety
+P0013539,depression
+P0013540,fear
+P0013540,pain
+P0013544,stroke
+P0013549,stroke
+P0013555,dementia
+P0013555,mild cognitive impairment
+P0013560,anxiety
+P0013560,depression
+P0013563,stroke
+P0013564,dementia
+P0013564,mild cognitive impairment
+P0013565,stroke
+P0013568,Parkinson
+P0013568,anxiety
+P0013568,depression
+P0013572,surgical training
+P0013576,Parkinson
+P0013579,pain
+P0013590,pain
+P0013590,stroke
+P0013593,cancer
+P0013597,stroke
+P0013611,anxiety
+P0013619,depression
+P0013624,PTSD
+P0013629,Alzheimer
+P0013632,anxiety
+P0013635,pain
+P0013640,Parkinson
+P0013646,anxiety
+P0013646,pain
+P0013657,pain
+P0013664,Parkinson
+P0013670,anxiety
+P0013670,depression
+P0013674,pain
+P0013679,mild cognitive impairment
+P0013681,Parkinson
+P0013681,mild cognitive impairment
+P0013684,anxiety
+P0013686,anxiety
+P0013695,pain
+P0013696,cancer
+P0013700,stroke
+P0013708,pain
+P0013710,PTSD
+P0013710,anxiety
+P0013714,stroke
+P0013717,anxiety
+P0013717,pain
+P0013729,stroke
+P0013730,cancer
+P0013733,anxiety
+P0013738,Parkinson
+P0013738,pain
+P0013738,stroke
+P0013743,surgical simulation
+P0013748,PTSD
+P0013758,anxiety
+P0013760,anxiety
+P0013760,depression
+P0013769,depression
+P0013776,anxiety
+P0013777,depression
+P0013781,Parkinson
+P0013781,fear
+P0013788,stroke
+P0013795,Alzheimer
+P0013795,dementia
+P0013801,obesity
+P0013806,PTSD
+P0013808,pain
+P0013809,dementia
+P0013810,anxiety
+P0013814,pain
+P0013817,dementia
+P0013819,anxiety
+P0013819,fear
+P0013820,PTSD
+P0013822,anxiety
+P0013822,cancer
+P0013824,pain
+P0013824,surgical training
+P0013827,stroke
+P0013828,dementia
+P0013833,PTSD
+P0013833,anxiety
+P0013833,depression
+P0013834,pain
+P0013836,anxiety
+P0013836,depression
+P0013837,stroke
+P0013841,pain
+P0013852,anxiety
+P0013852,depression
+P0013852,stroke
+P0013853,pain
+P0013859,stroke
+P0013864,pain
+P0013868,anxiety
+P0013869,Parkinson
+P0013872,anxiety
+P0013872,fear
+P0013875,dementia
+P0013875,mild cognitive impairment
+P0013877,stroke
+P0013884,pain
+P0013887,pain
+P0013898,depression
+P0013906,PTSD
+P0013906,anxiety
+P0013906,depression
+P0013909,anxiety
+P0013909,fear
+P0013923,fear
+P0013926,anxiety
+P0013926,pain
+P0013930,pain
+P0013932,Parkinson
+P0013932,anxiety
+P0013932,depression
+P0013934,anxiety
+P0013935,anxiety
+P0013944,anxiety
+P0013944,dementia
+P0013944,pain
+P0013946,anxiety
+P0013946,depression
+P0013948,anxiety
+P0013948,fear
+P0013948,pain
+P0013955,anxiety
+P0013955,cancer
+P0013955,depression
+P0013962,anxiety
+P0013963,Parkinson
+P0013969,anxiety
+P0013969,pain
+P0013972,anxiety
+P0013972,depression
+P0013993,anxiety
+P0013997,anxiety
+P0013997,pain
+P0014000,anxiety
+P0014000,pain
+P0014007,pain
+P0014013,stroke
+P0014013,traumatic brain injury
+P0014020,PTSD
+P0014033,anxiety
+P0014033,cerebral palsy
+P0014033,pain
+P0014038,Alzheimer
+P0014039,cancer
+P0014043,anxiety
+P0014043,pain
+P0014044,traumatic brain injury
+P0014046,surgical training
+P0014048,Parkinson
+P0014048,multiple sclerosis
+P0014049,surgical training
+P0014053,surgical simulation
+P0014075,stroke
+P0014081,anxiety
+P0014081,depression
+P0014093,stroke
+P0014098,Parkinson
+P0014098,dementia
+P0014101,pain
+P0014107,stroke
+P0014108,surgical training
+P0014112,stroke
+P0014123,surgical training
+P0014130,anxiety
+P0014133,anxiety
+P0014133,fear
+P0014133,pain
+P0014140,anxiety
+P0014140,pain
+P0014142,Parkinson
+P0014142,dementia
+P0014155,Parkinson
+P0014158,stroke
+P0014159,pain
+P0014160,cancer
+P0014165,anxiety
+P0014165,depression
+P0014166,anxiety
+P0014183,pain
+P0014187,anxiety
+P0014187,pain
+P0014194,pain
+P0014196,anxiety
+P0014196,depression
+P0014197,anxiety
+P0014200,pain
+P0014203,pain
+P0014204,anxiety
+P0014209,stroke
+P0014212,dementia
+P0014212,depression
+P0014215,cancer
+P0014219,anxiety
+P0014221,multiple sclerosis
+P0014226,anxiety
+P0014226,dementia
+P0014226,depression
+P0014227,anxiety
+P0014229,Parkinson
+P0014229,psychosis
+P0014231,anxiety
+P0014231,depression
+P0014235,pain
+P0014236,anxiety
+P0014236,pain
+P0014250,Parkinson
+P0014256,pain
+P0014273,Alzheimer
+P0014280,anxiety
+P0014280,pain
+P0014283,PTSD
+P0014283,anxiety
+P0014285,anxiety
+P0014285,cancer
+P0014285,fear
+P0014285,pain
+P0014286,Parkinson
+P0014288,dementia
+P0014288,mild cognitive impairment
+P0014288,pain
+P0014294,dementia
+P0014296,anxiety
+P0014299,pain
+P0014312,dementia
+P0014312,depression
+P0014312,mild cognitive impairment
+P0014321,anxiety
+P0014321,depression
+P0014322,Parkinson
+P0014325,pain
+P0014335,surgical training
+P0014351,Parkinson
+P0014352,stroke
+P0014354,multiple sclerosis
+P0014358,Parkinson
+P0014360,dementia
+P0014362,cancer
+P0014364,stroke
+P0014368,dementia
+P0014368,depression
+P0014369,pain
+P0014370,stroke
+P0014377,PTSD
+P0014377,anxiety
+P0014393,pain
+P0014395,obesity
+P0014406,Alzheimer
+P0014411,stroke
+P0014416,fear
+P0014429,pain
+P0014434,anxiety
+P0014434,depression
+P0014434,pain
+P0014442,fear
+P0014442,pain
+P0014452,multiple sclerosis
+P0014453,anxiety
+P0014453,pain
+P0014455,cancer
+P0014455,surgical training
+P0014460,stroke
+P0014461,anxiety
+P0014461,depression
+P0014463,anxiety
+P0014472,pain
+P0014473,Parkinson
+P0014483,pain
+P0014504,anxiety
+P0014506,Alzheimer
+P0014506,dementia
+P0014506,traumatic brain injury
+P0014508,surgical skill
+P0014508,surgical training
+P0014513,cerebral palsy
+P0014515,anxiety
+P0014515,depression
+P0014516,stroke
+P0014518,pain
+P0014519,multiple sclerosis
+P0014520,surgical simulation
+P0014521,Parkinson
+P0014524,pain
+P0014525,anxiety
+P0014541,anxiety
+P0014541,pain
+P0014543,anxiety
+P0014543,depression
+P0014543,fear
+P0014544,obesity
+P0014548,dementia
+P0014549,Alzheimer
+P0014549,cancer
+P0014551,Parkinson
+P0014561,stroke
+P0014562,pain
+P0014564,dementia
+P0014567,anxiety
+P0014567,depression
+P0014573,anxiety
+P0014574,stroke
+P0014581,anxiety
+P0014581,fear
+P0014581,pain
+P0014584,dementia
+P0014589,Parkinson
+P0014591,fear
+P0014597,anxiety
+P0014604,pain
+P0014607,pain
+P0014610,pain
+P0014611,stroke
+P0014618,anxiety
+P0014618,cerebral palsy
+P0014618,stroke
+P0014620,stroke
+P0014621,anxiety
+P0014621,depression
+P0014623,Parkinson
+P0014623,anxiety
+P0014623,multiple sclerosis
+P0014624,anxiety
+P0014624,cancer
+P0014629,anxiety
+P0014629,pain
+P0014630,anxiety
+P0014630,depression
+P0014632,anxiety
+P0014632,cancer
+P0014632,pain
+P0014633,surgical skill
+P0014635,anxiety
+P0014638,pain
+P0014648,traumatic brain injury
+P0014662,anxiety
+P0014664,cancer
+P0014682,cerebral palsy
+P0014684,stroke
+P0014686,multiple sclerosis
+P0014688,stroke
+P0014691,anxiety
+P0014691,pain
+P0014693,cerebral palsy
+P0014697,stroke
+P0014699,obesity
+P0014710,pain
+P0014716,stroke
+P0014721,stroke
+P0014730,surgical simulation
+P0014732,depression
+P0014733,anxiety
+P0014733,mild cognitive impairment
+P0014734,anxiety
+P0014738,pain
+P0014745,anxiety
+P0014745,depression
+P0014748,PTSD
+P0014748,anxiety
+P0014748,depression
+P0014748,pain
+P0014757,stroke
+P0014758,pain
+P0014759,pain
+P0014761,pain
+P0014765,mild cognitive impairment
+P0014772,anxiety
+P0014772,pain
+P0014775,depression
+P0014776,Alzheimer
+P0014776,anxiety
+P0014776,dementia
+P0014776,depression
+P0014780,cancer
+P0014788,surgical skill
+P0014790,psychosis
+P0014793,dementia
+P0014795,dementia
+P0014796,pain
+P0014800,anxiety
+P0014801,anxiety
+P0014802,anxiety
+P0014802,fear
+P0014804,anxiety
+P0014809,anxiety
+P0014819,pain
+P0014827,pain
+P0014833,Parkinson
+P0014835,anxiety
+P0014835,fear
+P0014840,stroke
+P0014847,stroke
+P0014851,pain
+P0014865,anxiety
+P0014865,pain
+P0014866,pain
+P0014871,cancer
+P0014872,stroke
+P0014873,anxiety
+P0014880,surgical training
+P0014888,cancer
+P0014892,anxiety
+P0014892,depression
+P0014892,pain
+P0014899,anxiety
+P0014899,pain
+P0014903,pain
+P0014906,depression
+P0014908,anxiety
+P0014909,fear
+P0014909,pain
+P0014911,stroke
+P0014913,Parkinson
+P0014922,stroke
+P0014924,anxiety
+P0014924,fear
+P0014925,dementia
+P0014926,anxiety
+P0014926,pain
+P0014934,cancer
+P0014934,pain
+P0014942,anxiety
+P0014943,pain
+P0014945,anxiety
+P0014945,depression
+P0014945,pain
+P0014946,dementia
+P0014946,mild cognitive impairment
+P0014953,anxiety
+P0014953,depression
+P0014962,anxiety
+P0014962,cancer
+P0014962,depression
+P0014962,pain
+P0014963,anxiety
+P0014963,depression
+P0014966,anxiety
+P0014976,Alzheimer
+P0014976,Parkinson
+P0014976,anxiety
+P0014977,cancer
+P0014980,stroke
+P0014984,anxiety
+P0014984,cancer
+P0014984,depression
+P0014986,anxiety
+P0014986,fear
+P0014988,Alzheimer
+P0014999,fear
+P0014999,pain
+P0015002,dementia
+P0015002,mild cognitive impairment
+P0015005,anxiety
+P0015005,depression
+P0015007,anxiety
+P0015015,anxiety
+P0015015,pain
+P0015022,pain
+P0015022,stroke
+P0015028,Parkinson
+P0015037,pain
+P0015049,fear
+P0015057,anxiety
+P0015059,cerebral palsy
+P0015062,anxiety
+P0015062,depression
+P0015062,fear
+P0015069,anxiety
+P0015070,anxiety
+P0015070,pain
+P0015085,cancer
+P0015085,pain
+P0015087,anxiety
+P0015089,stroke
+P0015093,surgical skill
+P0015097,anxiety
+P0015108,multiple sclerosis
+P0015115,obesity
+P0015123,depression
+P0015124,Alzheimer
+P0015124,dementia
+P0015124,mild cognitive impairment
+P0015127,anxiety
+P0015127,pain
+P0015133,anxiety
+P0015133,pain
+P0015141,pain
+P0015146,Parkinson
+P0015147,surgical skill
+P0015148,anxiety
+P0015148,depression
+P0015149,anxiety
+P0015149,pain
+P0015154,stroke
+P0015157,pain
+P0015172,cerebral palsy
+P0015172,dementia
+P0015177,pain
+P0015184,pain
+P0015191,pain
+P0015192,cancer
+P0015196,surgical training
+P0015198,anxiety
+P0015198,pain
+P0015203,anxiety
+P0015212,anxiety
+P0015219,anxiety
+P0015222,dementia
+P0015222,depression
+P0015222,mild cognitive impairment
+P0015224,fear
+P0015234,anxiety
+P0015234,cancer
+P0015237,pain
+P0015240,Parkinson
+P0015253,Alzheimer
+P0015258,dementia
+P0015258,mild cognitive impairment
+P0015261,depression
+P0015262,stroke
+P0015263,cancer
+P0015265,anxiety
+P0015265,fear
+P0015265,pain
+P0015270,anxiety
+P0015270,cancer
+P0015275,Parkinson
+P0015277,anxiety
+P0015277,fear
+P0015277,pain
+P0015278,anxiety
+P0015278,cancer
+P0015278,depression
+P0015278,pain
+P0015279,anxiety
+P0015279,pain
+P0015292,anxiety
+P0015292,depression
+P0015292,stroke
+P0015294,Parkinson
+P0015295,anxiety
+P0015295,fear
+P0015295,pain
+P0015296,fear
+P0015300,anxiety
+P0015300,pain
+P0015304,anxiety
+P0015306,cerebral palsy
+P0015308,stroke
+P0015313,stroke
+P0015314,pain
+P0015315,stroke
+P0015316,surgical simulation
+P0015316,surgical training
+P0015322,surgical simulation
+P0015322,surgical skill
+P0015323,anxiety
+P0015323,cancer
+P0015323,pain
+P0015325,Parkinson
+P0015327,anxiety
+P0015332,anxiety
+P0015332,depression
+P0015336,fear
+P0015336,pain
+P0015342,stroke
+P0015346,pain
+P0015355,stroke
+P0015365,Alzheimer
+P0015365,dementia
+P0015366,surgical training
+P0015371,anxiety
+P0015371,cancer
+P0015374,Parkinson
+P0015379,stroke
+P0015383,anxiety
+P0015383,pain
+P0015389,PTSD
+P0015389,anxiety
+P0015391,fear
+P0015393,surgical training
+P0015396,pain
+P0015397,anxiety
+P0015397,fear
+P0015397,pain
+P0015404,pain
+P0015408,anxiety
+P0015408,depression
+P0015409,anxiety
+P0015409,depression
+P0015409,fear
+P0015412,stroke
+P0015413,anxiety
+P0015417,stroke
+P0015422,fear
+P0015430,anxiety
+P0015435,stroke
+P0015440,pain
+P0015452,cancer
+P0015455,stroke
+P0015458,anxiety
+P0015477,anxiety
+P0015481,surgical training
+P0015482,Parkinson
+P0015485,dementia
+P0015485,stroke
+P0015486,Alzheimer
+P0015486,dementia
+P0015495,anxiety
+P0015495,fear
+P0015496,anxiety
+P0015498,anxiety
+P0015498,depression
+P0015499,Parkinson
+P0015507,stroke
+P0015508,Alzheimer
+P0015508,depression
+P0015511,anxiety
+P0015511,cancer
+P0015511,pain
+P0015519,anxiety
+P0015531,stroke
+P0015533,anxiety
+P0015533,depression
+P0015534,stroke
+P0015543,stroke
+P0015547,anxiety
+P0015547,pain
+P0015549,PTSD
+P0015554,stroke
+P0015558,anxiety
+P0015566,dementia
+P0015569,anxiety
+P0015574,cancer
+P0015581,dementia
+P0015581,mild cognitive impairment
+P0015584,Parkinson
+P0015585,stroke
+P0015586,fear
+P0015589,anxiety
+P0015593,anxiety
+P0015594,surgical simulation
+P0015605,Parkinson
+P0015605,dementia
+P0015605,mild cognitive impairment
+P0015608,stroke
+P0015618,anxiety
+P0015618,fear
+P0015623,anxiety
+P0015623,depression
+P0015623,fear
+P0015631,stroke
+P0015637,stroke
+P0015640,pain
+P0015644,anxiety
+P0015644,depression
+P0015644,stroke
+P0015645,stroke
+P0015646,anxiety
+P0015650,cancer
+P0015656,stroke
+P0015660,anxiety
+P0015660,depression
+P0015663,multiple sclerosis
+P0015663,pain
+P0015664,fear
+P0015664,pain
+P0015666,fear
+P0015667,pain
+P0015682,surgical skill
+P0015698,mild cognitive impairment
+P0015710,cancer
+P0015711,pain
+P0015715,dementia
+P0015718,cerebral palsy
+P0015723,anxiety
+P0015723,fear
+P0015725,dementia
+P0015726,pain
+P0015727,anxiety
+P0015731,cerebral palsy
+P0015740,surgical training
+P0015744,depression
+P0015745,stroke
+P0015748,anxiety
+P0015750,cancer
+P0015753,Parkinson
+P0015760,pain
+P0015762,multiple sclerosis
+P0015783,cancer
+P0015788,PTSD
+P0015791,surgical skill
+P0015792,pain
+P0015804,stroke
+P0015805,multiple sclerosis
+P0015806,cerebral palsy
+P0015807,anxiety
+P0015807,depression
+P0015807,pain
+P0015814,stroke
+P0015816,Alzheimer
+P0015816,dementia
+P0015816,mild cognitive impairment
+P0015818,anxiety
+P0015829,stroke
+P0015831,dementia
+P0015856,dementia
+P0015857,dementia
+P0015859,cancer
+P0015863,anxiety
+P0015866,anxiety
+P0015868,anxiety
+P0015872,cancer
+P0015878,stroke
+P0015887,anxiety
+P0015894,depression
+P0015899,anxiety
+P0015899,fear
+P0015899,pain
+P0015904,Alzheimer
+P0015904,Parkinson
+P0015906,cancer
+P0015908,stroke
+P0015916,anxiety
+P0015916,cancer
+P0015916,pain
+P0015924,anxiety
+P0015924,depression
+P0015934,anxiety
+P0015936,multiple sclerosis
+P0015943,anxiety
+P0015943,pain
+P0015945,anxiety
+P0015945,fear
+P0015947,depression
+P0015947,stroke
+P0015971,pain
+P0015972,anxiety
+P0015972,depression
+P0015972,pain
+P0015975,anxiety
+P0015979,anxiety
+P0015986,pain
+P0015993,pain
+P0015997,anxiety
+P0015997,fear
+P0015998,Parkinson
+P0016002,pain
+P0016003,anxiety
+P0016003,cancer
+P0016007,anxiety
+P0016007,depression
+P0016007,obesity
+P0016009,anxiety
+P0016012,Parkinson
+P0016012,multiple sclerosis
+P0016012,stroke
+P0016023,PTSD
+P0016023,anxiety
+P0016023,depression
+P0016035,pain
+P0016042,surgical skill
+P0016051,pain
+P0016052,surgical skill
+P0016052,surgical training
+P0016063,anxiety
+P0016064,surgical training
+P0016073,stroke
+P0016082,anxiety
+P0016098,dementia
+P0016099,anxiety
+P0016100,anxiety
+P0016100,cancer
+P0016100,depression
+P0016104,cancer
+P0016113,multiple sclerosis
+P0016114,cerebral palsy
+P0016116,surgical training
+P0016120,traumatic brain injury
+P0016132,surgical training
+P0016143,anxiety
+P0016143,pain
+P0016150,surgical skill
+P0016151,depression
+P0016153,anxiety
+P0016167,anxiety
+P0016167,pain
+P0016174,anxiety
+P0016174,depression
+P0016178,pain
+P0016181,anxiety
+P0016181,pain
+P0016182,mild cognitive impairment
+P0016187,Alzheimer
+P0016189,surgical simulation
+P0016189,surgical training
+P0016202,anxiety
+P0016212,Parkinson
+P0016213,cancer
+P0016214,anxiety
+P0016215,anxiety
+P0016225,pain
+P0016230,anxiety
+P0016230,pain
+P0016238,mild cognitive impairment
+P0016241,depression
+P0016249,dementia
+P0016250,Parkinson
+P0016263,anxiety
+P0016270,pain
+P0016282,anxiety
+P0016282,pain
+P0016283,cerebral palsy
+P0016289,Alzheimer
+P0016289,Parkinson
+P0016290,anxiety
+P0016290,depression
+P0016291,anxiety
+P0016291,pain
+P0016293,Parkinson
+P0016294,anxiety
+P0016296,anxiety
+P0016297,dementia
+P0016300,anxiety
+P0016303,PTSD
+P0016314,anxiety
+P0016318,dementia
+P0016320,stroke
+P0016322,pain
+P0016324,cancer
+P0016334,anxiety
+P0016344,anxiety
+P0016347,stroke
+P0016356,cancer
+P0016366,psychosis
+P0016367,dementia
+P0016367,mild cognitive impairment
+P0016371,obesity
+P0016371,pain
+P0016372,anxiety
+P0016372,depression
+P0016378,anxiety
+P0016378,pain
+P0016379,stroke
+P0016381,dementia
+P0016392,cancer
+P0016395,cancer
+P0016401,Parkinson
+P0016401,depression
+P0016401,stroke
+P0016408,pain
+P0016419,anxiety
+P0016419,pain
+P0016424,anxiety
+P0016424,pain
+P0016425,anxiety
+P0016425,fear
+P0016426,dementia
+P0016430,Parkinson
+P0016430,anxiety
+P0016430,depression
+P0016433,multiple sclerosis
+P0016435,cancer
+P0016435,pain
+P0016437,multiple sclerosis
+P0016450,anxiety
+P0016450,depression
+P0016450,fear
+P0016456,surgical training
+P0016464,Alzheimer
+P0016464,anxiety
+P0016464,dementia
+P0016472,cancer
+P0016472,surgical simulation
+P0016474,laparoscopic skill
+P0016478,stroke
+P0016480,pain
+P0016481,depression
+P0016482,pain
+P0016493,Parkinson
+P0016496,pain
+P0016504,surgical training
+P0016509,surgical training
+P0016513,anxiety
+P0016513,cancer
+P0016524,fear
+P0016526,fear
+P0016526,pain
+P0016530,anxiety
+P0016530,fear
+P0016532,anxiety
+P0016535,surgical skill
+P0016539,anxiety
+P0016548,cancer
+P0016553,anxiety
+P0016553,depression
+P0016554,pain
+P0016558,Parkinson
+P0016558,anxiety
+P0016558,depression
+P0016563,Parkinson
+P0016583,surgical skill
+P0016584,Parkinson
+P0016587,Alzheimer
+P0016587,mild cognitive impairment
+P0016593,dementia
+P0016593,mild cognitive impairment
+P0016594,fear
+P0016605,surgical training
+P0016617,PTSD
+P0016619,anxiety
+P0016619,cancer
+P0016619,pain
+P0016620,fear
+P0016620,psychosis
+P0016621,anxiety
+P0016621,depression
+P0016621,pain
+P0016623,multiple sclerosis
+P0016624,pain
+P0016637,fear
+P0016639,pain
+P0016641,dementia
+P0016643,anxiety
+P0016643,depression
+P0016647,anxiety
+P0016652,PTSD
+P0016652,depression
+P0016657,anxiety
+P0016657,depression
+P0016664,cerebral palsy
+P0016667,anxiety
+P0016667,cancer
+P0016667,pain
+P0016672,anxiety
+P0016672,stroke
+P0016684,anxiety
+P0016684,cancer
+P0016690,anxiety
+P0016693,pain
+P0016694,anxiety
+P0016694,depression
+P0016694,pain
+P0016699,anxiety
+P0016699,stroke
+P0016700,depression
+P0016700,obesity
+P0016703,stroke
+P0016705,cancer
+P0016706,anxiety
+P0016706,dementia
+P0016706,depression
+P0016707,anxiety
+P0016707,pain
+P0016710,cancer
+P0016712,dementia
+P0016715,Alzheimer
+P0016715,mild cognitive impairment
+P0016749,stroke
+P0016752,multiple sclerosis
+P0016774,mild cognitive impairment
+P0016778,anxiety
+P0016780,anxiety
+P0016780,pain
+P0016781,anxiety
+P0016781,depression
+P0016781,pain
+P0016800,surgical training
+P0016805,multiple sclerosis
+P0016808,anxiety
+P0016808,depression
+P0016809,stroke
+P0016811,pain
+P0016811,stroke
+P0016818,anxiety
+P0016824,stroke
+P0016827,anxiety
+P0016835,Parkinson
+P0016846,surgical training
+P0016849,pain
+P0016855,pain
+P0016861,anxiety
+P0016861,depression
+P0016865,pain
+P0016868,cancer
+P0016873,surgical simulation
+P0016874,anxiety
+P0016874,pain
+P0016882,anxiety
+P0016882,depression
+P0016885,depression
+P0016886,cancer
+P0016889,cancer
+P0016889,pain
+P0016893,anxiety
+P0016900,mild cognitive impairment
+P0016901,stroke
+P0016904,Alzheimer
+P0016904,Parkinson
+P0016904,mild cognitive impairment
+P0016905,Parkinson
+P0016905,cerebral palsy
+P0016905,stroke
+P0016906,anxiety
+P0016910,stroke
+P0016914,surgical training
+P0016918,dementia
+P0016918,mild cognitive impairment
+P0016925,pain
+P0016927,anxiety
+P0016927,pain
+P0016929,anxiety
+P0016929,pain
+P0016934,anxiety
+P0016934,depression
+P0016945,stroke
+P0016946,cancer
+P0016946,stroke
+P0016947,stroke
+P0016948,pain
+P0016952,pain
+P0016954,fear
+P0016955,anxiety
+P0016957,pain
+P0016961,multiple sclerosis
+P0016963,pain
+P0016974,obesity
+P0016977,traumatic brain injury
+P0016979,anxiety
+P0016982,fear
+P0016985,Parkinson
+P0016990,anxiety
+P0016995,surgical training
+P0017007,Parkinson
+P0017008,anxiety
+P0017008,depression
+P0017009,Alzheimer
+P0017009,pain
+P0017010,anxiety
+P0017010,pain
+P0017015,dementia
+P0017016,stroke
+P0017021,anxiety
+P0017021,depression
+P0017046,Alzheimer
+P0017046,dementia
+P0017046,mild cognitive impairment
+P0017050,stroke
+P0017052,pain
+P0017055,pain
+P0017056,stroke
+P0017064,anxiety
+P0017064,fear
+P0017065,PTSD
+P0017066,surgical training
+P0017083,PTSD
+P0017083,anxiety
+P0017083,depression
+P0017083,fear
+P0017085,anxiety
+P0017085,dementia
+P0017085,depression
+P0017087,Parkinson
+P0017091,anxiety
+P0017095,pain
+P0017098,PTSD
+P0017098,anxiety
+P0017102,stroke
+P0017106,anxiety
+P0017106,depression
+P0017106,pain
+P0017108,anxiety
+P0017108,depression
+P0017110,mild cognitive impairment
+P0017113,cerebral palsy
+P0017117,surgical simulation
+P0017141,pain
+P0017142,obesity
+P0017143,Alzheimer
+P0017145,stroke
+P0017148,multiple sclerosis
+P0017151,pain
+P0017154,dementia
+P0017154,depression
+P0017162,dementia
+P0017162,mild cognitive impairment
+P0017166,stroke
+P0017168,surgical training
+P0017177,pain
+P0017183,Alzheimer
+P0017190,anxiety
+P0017191,depression
+P0017195,cancer
+P0017195,pain
+P0017196,anxiety
+P0017196,depression
+P0017201,anxiety
+P0017201,dementia
+P0017201,pain
+P0017208,pain
+P0017218,Parkinson
+P0017222,depression
+P0017226,cancer
+P0017239,surgical training
+P0017241,fear
+P0017244,anxiety
+P0017244,depression
+P0017246,anxiety
+P0017246,pain
+P0017247,Alzheimer
+P0017247,mild cognitive impairment
+P0017248,PTSD
+P0017248,anxiety
+P0017248,depression
+P0017249,laparoscopic skill
+P0017250,surgical simulation
+P0017258,cerebral palsy
+P0017258,stroke
+P0017259,Alzheimer
+P0017259,dementia
+P0017259,mild cognitive impairment
+P0017276,anxiety
+P0017282,psychosis
+P0017290,multiple sclerosis
+P0017291,cancer
+P0017291,surgical simulation
+P0017298,pain
+P0017299,anxiety
+P0017304,Parkinson
+P0017306,dementia
+P0017306,depression
+P0017306,fear
+P0017308,Parkinson
+P0017313,fear
+P0017314,Alzheimer
+P0017314,dementia
+P0017315,pain
+P0017326,stroke
+P0017327,surgical training
+P0017328,fear
+P0017336,anxiety
+P0017341,cerebral palsy
+P0017356,Parkinson
+P0017359,anxiety
+P0017359,pain
+P0017361,Parkinson
+P0017366,cancer
+P0017367,anxiety
+P0017369,anxiety
+P0017376,anxiety
+P0017381,pain
+P0017385,anxiety
+P0017385,fear
+P0017386,stroke
+P0017398,cerebral palsy
+P0017403,anxiety
+P0017404,anxiety
+P0017404,pain
+P0017405,Alzheimer
+P0017405,mild cognitive impairment
+P0017408,anxiety
+P0017408,depression
+P0017410,anxiety
+P0017410,cancer
+P0017410,depression
+P0017410,pain
+P0017412,pain
+P0017414,Parkinson
+P0017425,anxiety
+P0017425,depression
+P0017433,fear
+P0017433,pain
+P0017438,dementia
+P0017440,dementia
+P0017442,depression
+P0017461,Parkinson
+P0017468,anxiety
+P0017468,pain
+P0017469,pain
+P0017470,stroke
+P0017476,dementia
+P0017476,mild cognitive impairment
+P0017481,pain
+P0017484,pain
+P0017492,Parkinson
+P0017494,anxiety
+P0017495,surgical training
+P0017496,anxiety
+P0017496,fear
+P0017497,Parkinson
+P0017498,fear
+P0017500,pain
+P0017504,multiple sclerosis
+P0017513,anxiety
+P0017515,surgical skill
+P0017517,Alzheimer
+P0017517,dementia
+P0017517,depression
+P0017517,mild cognitive impairment
+P0017518,stroke
+P0017519,stroke
+P0017525,anxiety
+P0017525,pain
+P0017529,cancer
+P0017539,Parkinson
+P0017542,cancer
+P0017543,cancer
+P0017543,fear
+P0017548,anxiety
+P0017548,depression
+P0017549,Parkinson
+P0017552,anxiety
+P0017552,dementia
+P0017552,mild cognitive impairment
+P0017554,surgical training
+P0017564,anxiety
+P0017564,depression
+P0017566,pain
+P0017567,surgical skill
+P0017572,Parkinson
+P0017587,anxiety
+P0017587,pain
+P0017589,Parkinson
+P0017589,stroke
+P0017590,anxiety
+P0017590,dementia
+P0017591,stroke
+P0017592,Parkinson
+P0017601,mild cognitive impairment
+P0017606,anxiety
+P0017606,fear
+P0017608,cancer
+P0017617,anxiety
+P0017629,cancer
+P0017633,anxiety
+P0017633,depression
+P0017637,stroke
+P0017638,mild cognitive impairment
+P0017645,Alzheimer
+P0017645,mild cognitive impairment
+P0017646,cancer
+P0017656,pain
+P0017660,pain
+P0017662,anxiety
+P0017663,depression
+P0017663,pain
+P0017674,multiple sclerosis
+P0017677,dementia
+P0017678,Alzheimer
+P0017678,dementia
+P0017678,mild cognitive impairment
+P0017700,cancer
+P0017705,Parkinson
+P0017706,stroke
+P0017707,cancer
+P0017707,depression
+P0017709,anxiety
+P0017709,psychosis
+P0017710,surgical training
+P0017714,stroke
+P0017726,dementia
+P0017743,depression
+P0017745,fear
+P0017754,depression
+P0017757,pain
+P0017760,anxiety
+P0017760,cancer
+P0017762,stroke
+P0017770,anxiety
+P0017777,stroke
+P0017779,cancer
+P0017784,pain
+P0017786,fear
+P0017789,anxiety
+P0017790,anxiety
+P0017790,cancer
+P0017790,depression
+P0017790,pain
+P0017791,Parkinson
+P0017791,dementia
+P0017795,dementia
+P0017795,mild cognitive impairment
+P0017797,Parkinson
+P0017798,Parkinson
+P0017798,stroke
+P0017803,dementia
+P0017803,depression
+P0017822,anxiety
+P0017822,depression
+P0017823,anxiety
+P0017823,cancer
+P0017823,depression
+P0017823,pain
+P0017827,laparoscopic skill
+P0017827,surgical skill
+P0017832,fear
+P0017832,stroke
+P0017838,PTSD
+P0017838,dementia
+P0017838,depression
+P0017839,mild cognitive impairment
+P0017846,anxiety
+P0017846,multiple sclerosis
+P0017846,pain
+P0017849,surgical simulation
+P0017858,anxiety
+P0017858,fear
+P0017876,anxiety
+P0017876,depression
+P0017878,Alzheimer
+P0017889,PTSD
+P0017891,fear
+P0017898,stroke
+P0017907,anxiety
+P0017907,depression
+P0017915,cancer
+P0017918,pain
+P0017921,anxiety
+P0017921,depression
+P0017927,dementia
+P0017928,anxiety
+P0017933,surgical training
+P0017934,anxiety
+P0017938,pain
+P0017939,stroke
+P0017940,depression
+P0017942,pain
+P0017943,pain
+P0017944,surgical skill
+P0017950,anxiety
+P0017950,pain
+P0017951,anxiety
+P0017951,pain
+P0017953,anxiety
+P0017955,anxiety
+P0017955,depression
+P0017955,fear
+P0017957,anxiety
+P0017957,depression
+P0017959,depression
+P0017959,pain
+P0017965,stroke
+P0017966,anxiety
+P0017966,cancer
+P0017973,multiple sclerosis
+P0017974,depression
+P0017974,stroke
+P0017979,pain
+P0017983,pain
+P0017985,anxiety
+P0017987,anxiety
+P0018000,pain
+P0018003,anxiety
+P0018003,fear
+P0018003,pain
+P0018004,pain
+P0018006,anxiety
+P0018006,depression
+P0018009,Parkinson
+P0018011,Alzheimer
+P0018011,dementia
+P0018011,mild cognitive impairment
+P0018014,anxiety
+P0018014,pain
+P0018018,anxiety
+P0018018,depression
+P0018025,anxiety
+P0018025,cancer
+P0018025,depression
+P0018032,anxiety
+P0018033,surgical simulation
+P0018034,anxiety
+P0018037,pain
+P0018042,anxiety
+P0018043,stroke
+P0018045,cerebral palsy
+P0018052,traumatic brain injury
+P0018063,stroke
+P0018074,pain
+P0018082,anxiety
+P0018082,depression
+P0018084,multiple sclerosis
+P0018086,PTSD
+P0018088,surgical skill
+P0018089,cancer
+P0018096,cancer
+P0018111,fear
+P0018116,pain
+P0018117,PTSD
+P0018117,anxiety
+P0018119,anxiety
+P0018119,depression
+P0018126,PTSD
+P0018126,anxiety
+P0018126,depression
+P0018126,pain
+P0018133,stroke
+P0018135,Alzheimer
+P0018135,dementia
+P0018138,Parkinson
+P0018138,stroke
+P0018140,Parkinson
+P0018154,fear
+P0018159,depression
+P0018159,fear
+P0018160,anxiety
+P0018160,depression
+P0018164,anxiety
+P0018170,Parkinson
+P0018174,anxiety
+P0018175,Parkinson
+P0018176,anxiety
+P0018176,fear
+P0018188,Alzheimer
+P0018188,Parkinson
+P0018188,dementia
+P0018189,PTSD
+P0018189,anxiety
+P0018189,fear
+P0018190,multiple sclerosis
+P0018194,Parkinson
+P0018199,Alzheimer
+P0018201,stroke
+P0018218,surgical training
+P0018219,anxiety
+P0018219,pain
+P0018220,dementia
+P0018221,depression
+P0018221,multiple sclerosis
+P0018222,dementia
+P0018222,mild cognitive impairment
+P0018223,anxiety
+P0018223,dementia
+P0018223,depression
+P0018228,anxiety
+P0018228,depression
+P0018243,cancer
+P0018244,Parkinson
+P0018253,surgical training
+P0018254,pain
+P0018257,stroke
+P0018262,Parkinson
+P0018264,stroke
+P0018267,anxiety
+P0018267,depression
+P0018269,obesity
+P0018270,anxiety
+P0018270,depression
+P0018272,depression
+P0018275,surgical training
+P0018280,anxiety
+P0018280,depression
+P0018283,pain
+P0018291,depression
+P0018291,pain
+P0018294,mild cognitive impairment
+P0018295,depression
+P0018305,PTSD
+P0018310,depression
+P0018313,anxiety
+P0018313,depression
+P0018313,pain
+P0018314,depression
+P0018316,Parkinson
+P0018317,pain
+P0018321,PTSD
+P0018321,fear
+P0018330,anxiety
+P0018333,fear
+P0018338,multiple sclerosis
+P0018339,Alzheimer
+P0018339,dementia
+P0018340,stroke
+P0018349,fear
+P0018350,traumatic brain injury
+P0018351,depression
+P0018351,stroke
+P0018353,cerebral palsy
+P0018359,pain
+P0018364,Parkinson
+P0018370,cerebral palsy
+P0018371,cancer
+P0018378,surgical skill
+P0018379,traumatic brain injury
+P0018382,anxiety
+P0018382,fear
+P0018387,surgical skill
+P0018389,Parkinson
+P0018395,Alzheimer
+P0018395,mild cognitive impairment
+P0018405,anxiety
+P0018405,fear
+P0018407,dementia
+P0018407,mild cognitive impairment
+P0018412,anxiety
+P0018412,depression
+P0018416,cancer
+P0018427,anxiety
+P0018427,pain
+P0018428,anxiety
+P0018428,fear
+P0018429,pain
+P0018437,anxiety
+P0018438,stroke
+P0018444,stroke
+P0018454,anxiety
+P0018460,stroke
+P0018462,cerebral palsy
+P0018465,anxiety
+P0018465,depression
+P0018467,psychosis
+P0018469,Parkinson
+P0018475,fear
+P0018476,anxiety
+P0018486,Parkinson
+P0018487,anxiety
+P0018487,pain
+P0018489,psychosis
+P0018490,stroke
+P0018491,surgical training
+P0018492,anxiety
+P0018492,pain
+P0018493,depression
+P0018493,multiple sclerosis
+P0018495,stroke
+P0018497,mild cognitive impairment
+P0018498,anxiety
+P0018498,depression
+P0018498,fear
+P0018506,anxiety
+P0018507,surgical skill
+P0018507,surgical training
+P0018508,stroke
+P0018516,cancer
+P0018537,surgical skill
+P0018550,stroke
+P0018551,pain
+P0018554,anxiety
+P0018562,anxiety
+P0018562,depression
+P0018562,fear
+P0018562,pain
+P0018563,anxiety
+P0018563,depression
+P0018563,fear
+P0018567,anxiety
+P0018567,fear
+P0018572,pain
+P0018573,anxiety
+P0018578,PTSD
+P0018580,stroke
+P0018585,dementia
+P0018585,mild cognitive impairment
+P0018592,pain
+P0018599,surgical training
+P0018604,anxiety
+P0018604,depression
+P0018604,obesity
+P0018610,dementia
+P0018611,depression
+P0018614,Parkinson
+P0018614,fear
+P0018624,mild cognitive impairment
+P0018626,dementia
+P0018630,cancer
+P0018631,anxiety
+P0018631,pain
+P0018637,pain
+P0018640,depression
+P0018642,pain
+P0018643,anxiety
+P0018643,depression
+P0018643,fear
+P0018652,pain
+P0018655,pain
+P0018655,surgical simulation
+P0018659,psychosis
+P0018664,fear
+P0018671,Parkinson
+P0018674,cancer
+P0018688,multiple sclerosis
+P0018688,pain
+P0018693,anxiety
+P0018701,cancer
+P0018707,dementia
+P0018707,mild cognitive impairment
+P0018708,dementia
+P0018708,mild cognitive impairment
+P0018710,surgical skill
+P0018710,surgical training
+P0018711,stroke
+P0018712,stroke
+P0018715,PTSD
+P0018715,anxiety
+P0018715,depression
+P0018717,PTSD
+P0018717,depression
+P0018722,pain
+P0018729,mild cognitive impairment
+P0018729,obesity
+P0018733,dementia
+P0018735,depression
+P0018737,anxiety
+P0018737,fear
+P0018738,multiple sclerosis
+P0018739,pain
+P0018740,Parkinson
+P0018748,mild cognitive impairment
+P0018754,anxiety
+P0018755,surgical simulation
+P0018755,surgical skill
+P0018759,pain
+P0018761,pain
+P0018768,anxiety
+P0018768,pain
+P0018773,mild cognitive impairment
+P0018776,anxiety
+P0018776,dementia
+P0018778,anxiety
+P0018778,depression
+P0018781,stroke
+P0018786,pain
+P0018787,anxiety
+P0018787,depression
+P0018787,pain
+P0018790,Parkinson
+P0018790,dementia
+P0018790,mild cognitive impairment
+P0018792,stroke
+P0018799,Alzheimer
+P0018799,dementia
+P0018806,Parkinson
+P0018810,anxiety
+P0018814,cancer
+P0018819,Alzheimer
+P0018819,mild cognitive impairment
+P0018823,dementia
+P0018840,pain
+P0018852,pain
+P0018882,surgical simulation
+P0018882,surgical training
+P0018884,cerebral palsy
+P0018885,multiple sclerosis
+P0018886,Parkinson
+P0018896,stroke
+P0018897,cancer
+P0018910,stroke
+P0018918,Alzheimer
+P0018918,anxiety
+P0018918,depression
+P0018919,dementia
+P0018919,depression
+P0018921,surgical training
+P0018922,anxiety
+P0018927,obesity
+P0018928,dementia
+P0018928,mild cognitive impairment
+P0018929,anxiety
+P0018929,depression
+P0018929,pain
+P0018936,anxiety
+P0018936,depression
+P0018937,anxiety
+P0018941,PTSD
+P0018950,stroke
+P0018952,dementia
+P0018952,pain
+P0018960,surgical training
+P0018963,surgical skill
+P0018963,surgical training
+P0018965,multiple sclerosis
+P0018970,pain
+P0018972,anxiety
+P0018973,mild cognitive impairment
+P0018974,surgical simulation
+P0018974,surgical skill

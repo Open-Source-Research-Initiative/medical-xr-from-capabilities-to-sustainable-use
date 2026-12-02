@@ -1,0 +1,2 @@
+scope,core_groups,noncore_groups,core_n_observed,noncore_n_observed,core_cpp,noncore_cpp,core_minus_noncore,welch_t,welch_df,p_two_sided,method
+2021-2025,3570,6707,3013,5637,15.451045469631596,13.87812666311868,1.5729188065129165,1.0237824571541578,6849.130554719796,0.30597419537671117,Two-sided Welch two-sample t test of observed citations by the project's Bradford source-title groups. Yeung specified a two-sample t test without a variance convention. Exported source titles can include proceedings.
