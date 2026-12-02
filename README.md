@@ -10,7 +10,7 @@ The intended contribution is a traceable map connecting technologies, medical ta
 
 This question is locked. The work synthesizes published evidence and technology histories; it recruits no patients and delivers no care.
 
-**Status | Full-text review paused after Wave 55.** Both original passes and provisional adjudication cover all 18,976 publication groups. The next phase assessed 5,500 of 7,873 queued IDs and reached substantive full text for 3,678. [Full-text methods and checkpoint](docs/full-text-review.md) · [26 November screening closure](docs/active-screening.md#26-november-local-screening-closure) · [November 13 evidence release](docs/checkpoint.md)
+**Status | First assessments sealed through Wave 81.** Both original passes and provisional adjudication cover 18,976 publication groups. All 7,873 queued IDs have a first full-text assessment, including 5,177 substantive reads. Full-text access remains incomplete for 2,696 reports, and human verification is pending. [Full-text methods and checkpoint](docs/full-text-review.md) · [26 November screening closure](docs/active-screening.md#26-november-local-screening-closure) · [November 13 evidence release](docs/checkpoint.md)
 
 ## Start here
 

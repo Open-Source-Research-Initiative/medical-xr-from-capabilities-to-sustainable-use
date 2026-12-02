@@ -6,9 +6,13 @@ The [B0229 checkpoint](https://github.com/Open-Source-Research-Initiative/medica
 
 Cole first authorized resumption from B0183/source audit 0217 on 15 November, including a new Sol actor with documented provenance. The November 17 instructions govern bounded issue work and checked provisional integration. Scientific conclusions, deeper extraction and eligibility-method changes require separate decisions.
 
+## 1 December full-text checkpoint
+
+All 81 waves of the first-assessment queue are sealed. The original exact-source review resumed after an evidence-packet trial and produced a first assessment for all 7,873 assigned IDs. Reviewers reached substantive full text for 5,177, with 1,039 still unresolved on eligibility. Another 2,696 have incomplete source coverage. The decisions remain provisional and human verification is pending. [Methods and access limits](full-text-review.md) · [Aggregate receipt](../data/runs/2026-12-01/full-text-checkpoint.json)
+
 ## 30 November full-text checkpoint
 
-The full-text review is paused after Wave 55. The sealed ledger contains 5,500 assessments of 7,873 queued publication IDs, including 3,678 substantive full-text reads. [Methods, limits and handoff](full-text-review.md)
+The full-text review paused after Wave 55. The sealed ledger contains 5,500 assessments of 7,873 queued publication IDs, including 3,678 substantive full-text reads. [Methods, limits and handoff](full-text-review.md)
 
 Fable 5.2 supplied a scientific recommendation and two addenda on 29 November. The recommendation supports a descriptive map of the inherited export, with provisional includes and uncertain records separate and unresolved report pairs handled by a conservative counting rule. Formal maintainer acceptance, report-level human verification and feasibility extraction are separate pending steps. [Scientific review tracker](https://github.com/Open-Source-Research-Initiative/medical-xr-from-capabilities-to-sustainable-use/issues/22)
 

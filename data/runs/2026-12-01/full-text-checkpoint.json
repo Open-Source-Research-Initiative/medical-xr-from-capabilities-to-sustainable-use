@@ -1,0 +1,32 @@
+{
+  "checkpoint_date": "2026-12-01",
+  "status": "FIRST_ASSESSMENTS_SEALED",
+  "unit": "original publication ID",
+  "last_sealed_wave": 81,
+  "queue_by_lane": {
+    "provisional_include_gpt_6_2_sol": 4038,
+    "empirical_uncertain_gpt_6_1_terra": 3835
+  },
+  "total_queued": 7873,
+  "assessed": 7873,
+  "awaiting_first_assessment": 0,
+  "full_text_read": 5177,
+  "assessed_without_full_text": 2696,
+  "incomplete_source_access": {
+    "ABSTRACT_ONLY": 2340,
+    "PARTIAL": 330,
+    "UNAVAILABLE": 26
+  },
+  "full_text_read_but_decision_unresolved": 1039,
+  "remaining_full_text_reads": 2696,
+  "decision_counts": {
+    "UNRESOLVED": 3735,
+    "EXCLUDE": 678,
+    "ADVANCE": 3460
+  },
+  "human_verified": 0,
+  "verified_receipts": {
+    "waves": 81,
+    "recoveries": 52
+  }
+}
